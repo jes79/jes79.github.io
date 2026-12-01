@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESTEAM · East Sea Team</title>
-<meta name="description" content="ESTEAM(East Sea Team) — Dylan Jeong(jes79)의 게임 · 테크 아트 · AI 바이브 코딩 작업물 스토어. 전부 무료.">
-<meta property="og:title" content="ESTEAM · East Sea Team">
-<meta property="og:description" content="동해에서 만든 작업물, 전부 무료 🌊">
+<title>ESTEAM · 작업물 쇼케이스</title>
+<meta name="description" content="ESTEAM(East Sea Team) — 게임 개발 · 테크 아트 · AI 제작 실험을 작업물 중심으로 보여 주는 포트폴리오.">
+<meta property="og:title" content="ESTEAM · 작업물 쇼케이스">
+<meta property="og:description" content="게임 개발, 테크 아트, AI 제작 실험. 최근 작업물부터 확인하세요.">
 <meta property="og:image" content="https://github.com/jes79.png">
 <meta name="theme-color" content="#171a21">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23171a21' stroke='%2366c0f4' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%2366c0f4' stroke-width='9' stroke-linecap='round'/></svg>">
@@ -28,6 +28,27 @@ button{font:inherit;cursor:pointer;border:0}
 .en{font-family:Manrope,"Noto Sans KR",sans-serif}
 .mono{font-family:"DM Mono",monospace}
 .w{width:min(1060px,100% - 32px);margin-inline:auto}
+.intro{margin:34px 0 42px;padding:42px 44px 38px;background:
+  linear-gradient(115deg,rgba(18,31,48,.98),rgba(12,20,31,.9) 58%,rgba(41,26,63,.92));
+  border:1px solid rgba(102,192,244,.24);box-shadow:0 18px 42px rgba(0,0,0,.22);
+  position:relative;overflow:hidden}
+.intro::after{content:"";position:absolute;right:-90px;top:-120px;width:330px;height:330px;
+  border:1px solid rgba(102,192,244,.24);border-radius:50%;box-shadow:0 0 0 28px rgba(102,192,244,.035),0 0 0 56px rgba(102,192,244,.02)}
+.intro .eyebrow{font:500 11px "DM Mono",monospace;letter-spacing:.18em;color:var(--blue);text-transform:uppercase;margin-bottom:13px}
+.intro h1{max-width:720px;color:#fff;font:900 clamp(30px,5vw,58px)/1.12 "Noto Serif KR",serif;letter-spacing:-.045em;margin-bottom:16px}
+.intro h1 span{color:var(--blue)}
+.intro p{max-width:670px;color:#b8c9d8;font-size:15px;line-height:1.8}
+.intro .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;color:#8fa9bd;font:500 11px "DM Mono",monospace}
+.intro .meta b{color:#fff;font-weight:500}
+@media(max-width:600px){.intro{padding:30px 24px 28px}.intro h1{font-size:32px}}
+.section-note{color:#9bb0c1;font-size:13px;margin-top:6px}
+.sh h2{font-weight:700}
+.sh h2::after{content:"";display:inline-block;width:34px;height:2px;background:var(--blue);margin:0 0 4px 12px}
+.sh a{border-color:rgba(102,192,244,.42);color:var(--blue)}
+.sh a:hover{background:rgba(102,192,244,.12)}
+.offers .offer{box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.profile .btn.blue{background:rgba(102,192,244,.12);border:1px solid rgba(102,192,244,.42)}
+.profile .btn.blue:hover{background:linear-gradient(90deg,#06bfff,#2d73ff)}
 
 /* top bar */
 .top{background:var(--top);position:sticky;top:0;z-index:40}
@@ -247,37 +268,44 @@ footer .fl a:hover{color:#fff}
       <span><b>ESTEAM</b><small>EAST SEA TEAM</small></span>
     </a>
     <nav class="mainnav">
-      <a class="on" href="#">상점</a><a href="#profile">개발자</a><a href="https://the6inch.tistory.com/" target="_blank" rel="noopener">커뮤니티</a><a href="https://github.com/jes79" target="_blank" rel="noopener">지원</a>
+      <a class="on" href="#">작업물</a><a href="#profile">소개</a><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a>
     </nav>
     <div class="acct">
-      <a class="install" href="#profile">⇩ ESTEAM 소개</a>
-      <a class="me" href="#profile"><img src="https://github.com/jes79.png" alt=""><span><b>jes79</b><i>₩ ∞ · 전부 무료</i></span></a>
+      <a class="install" href="#featured">최근 작업물 보기</a>
+      <a class="me" href="#profile"><img src="https://github.com/jes79.png" alt=""><span><b>jes79</b><i>Game · AI · Tech Art</i></span></a>
     </div>
   </div>
 </div>
 
 <main class="w">
   <div class="storenav">
-    <a class="keep" href="#featured">추천</a><a href="#offers">특별 할인</a><a href="#cats">카테고리</a><a href="#list">신규 및 인기</a><a href="#soon">출시 예정</a>
+    <a class="keep" href="#featured">최근 작업물</a><a href="#offers">대표 프로젝트</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#soon">개발 중</a>
     <label class="search"><input id="q" placeholder="작업물 검색" aria-label="작업물 검색"><i>⌕</i></label>
   </div>
 
-  <div class="sh" id="featured"><h2>추천 및 특집</h2></div>
+  <section class="intro" aria-labelledby="intro-title">
+    <div class="eyebrow">PORTFOLIO / EAST SEA TEAM</div>
+    <h1 id="intro-title">만든 것을 보여 주고,<br><span>다음 작업으로 이어갑니다.</span></h1>
+    <p>게임 개발, 테크 아트, AI를 활용한 제작 실험을 작업물 중심으로 기록합니다. 최근에 직접 만들고 다듬은 결과부터 확인해 보세요.</p>
+    <div class="meta"><span><b>최근 업데이트</b> 2026 · 12</span><span><b>주요 분야</b> Unity · AI · 3D</span><span><b>공개 방식</b> GitHub · Web</span></div>
+  </section>
+
+  <div class="sh" id="featured"><h2>최근 작업물</h2><span class="section-note">가장 최근에 업데이트한 프로젝트부터</span></div>
   <div class="feat" id="feat"></div>
   <div class="dots" id="dots"></div>
 
-  <div class="sh" id="offers"><h2>특별 할인</h2><a href="#list">더 보기</a></div>
+  <div class="sh" id="offers"><h2>대표 프로젝트</h2><span class="section-note">작업의 방향과 깊이를 보여 주는 결과물</span></div>
   <div class="offers" id="offerGrid"></div>
 
-  <div class="sh" id="cats"><h2>카테고리별 탐색</h2></div>
+  <div class="sh" id="cats"><h2>분야별 작업</h2></div>
   <div class="cats" id="catGrid"></div>
 
   <div class="tablist" id="list">
     <div>
       <div class="tabs" id="tabs">
         <button class="on" data-t="new">최근 업데이트</button>
-        <button data-t="top">인기 작업물</button>
-        <button data-t="learn">무료 강의 자료</button>
+        <button data-t="top">대표 작업물</button>
+        <button data-t="learn">강의·실습 자료</button>
       </div>
       <div class="rows" id="rows"></div>
       <div class="empty" id="empty">검색 결과가 없습니다. 🌊</div>
@@ -285,7 +313,7 @@ footer .fl a:hover{color:#fff}
     <aside class="preview" id="preview"></aside>
   </div>
 
-  <div class="sh" id="soon"><h2>출시 예정</h2></div>
+  <div class="sh" id="soon"><h2>개발 중인 작업</h2></div>
   <section class="soon">
     <div class="art type" data-p="rings" style="--a:#f5b971;--b:#9d4edd;background:radial-gradient(circle at 78% 26%,#ffe7b8 0 5%,#f5b97155 5.5%,transparent 16%),radial-gradient(90% 70% at 0% 100%,#9d4edd66,transparent 60%),linear-gradient(170deg,#140c26,#2a1640 55%,#0b1220)"><span class="k">Coming Soon</span><span class="m">ESTEAM</span><span class="n" style="font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(28px,11cqw,84px);letter-spacing:.04em">심상공화전</span></div>
     <div class="sb">
@@ -301,7 +329,7 @@ footer .fl a:hover{color:#fff}
     </div>
   </section>
 
-  <div class="sh" id="profile"><h2>개발자 프로필</h2><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub에서 보기</a></div>
+  <div class="sh" id="profile"><h2>만든 사람</h2><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub에서 보기</a></div>
   <section class="profile">
     <div class="av"><img src="https://github.com/jes79.png" alt="Dylan Jeong 아바타"></div>
     <div>
@@ -320,13 +348,13 @@ footer .fl a:hover{color:#fff}
       <div class="lt">레벨 <span class="ring">79</span></div>
       <div class="xp"><div></div></div>
       <div class="xpt">다음 레벨까지 XP: 배우고 기록하기</div>
-      <a class="btn blue" href="https://the6inch.tistory.com/" target="_blank" rel="noopener">블로그 방문</a>
+      <a class="btn blue" href="https://github.com/jes79" target="_blank" rel="noopener">GitHub 작업물 보기</a>
     </div>
     <div class="pstats">
       <div><b id="sGames">0</b><span>공개 작업물</span></div>
-      <div><b>182</b><span>AI 용어 예제 씬</span></div>
+      <div><b>182</b><span>AI 예제 씬</span></div>
       <div><b>2</b><span>사용 엔진</span></div>
-      <div><b>₩0</b><span>총 결제 금액</span></div>
+      <div><b>∞</b><span>다음 아이디어</span></div>
     </div>
   </section>
 </main>
@@ -336,9 +364,9 @@ footer .fl a:hover{color:#fff}
 <footer>
   <div class="w">
     <span class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#8f98a0" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#8f98a0" stroke-width="8" stroke-linecap="round"/></svg><span><b style="color:#8f98a0">ESTEAM</b></span></span>
-    <p>© <span id="yr"></span> East Sea Team · Dylan Jeong. 모든 작업물은 무료입니다.<br>
+    <p>© <span id="yr"></span> East Sea Team · Dylan Jeong. 작업물과 제작 과정을 기록합니다.<br>
       ESTEAM은 개인 포트폴리오용 패러디 사이트이며 Valve Corporation 및 Steam과 관련이 없습니다.
-      <span class="fl"><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a><a href="https://the6inch.tistory.com/" target="_blank" rel="noopener">Tistory</a><a href="https://jes79.github.io/project-grimoire/#world" target="_blank" rel="noopener">Grimoire</a></span>
+      <span class="fl"><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a><a href="https://jes79.github.io/project-grimoire/#world" target="_blank" rel="noopener">Grimoire</a></span>
     </p>
   </div>
 </footer>
@@ -347,10 +375,10 @@ footer .fl a:hover{color:#fff}
 const P=[
  {id:"uifx",t:"UI Effects Playground",k:"UI · Shader FX",a:"#8b5cf6",b:"#22d3ee",pt:"scan",tags:["셰이더","UI FX","Unity 6"],c:["art"],r:"UI-Effects-Playground",d:"아이콘 아웃라인 펄스, 스켈레톤 로딩 쉬머 등 게임 UI 셰이더와 연출 효과 모음. 데모 씬 빌더로 바로 확인할 수 있습니다.",u:"2026-10-10",rev:"압도적으로 긍정적",feat:1},
  {id:"gloss",t:"Unity AI Glossary Playground",k:"182 Scenes",a:"#38bdf8",b:"#6366f1",pt:"grid",img:"img/0415_Hologram.jpg",shots:["img/0522_VFXGraph.jpg","img/1013_GPUInstancing.jpg","img/0516_AuraBuff.jpg","img/0706_FieldOfView.jpg"],tags:["AI","URP","학습"],c:["ai","learn"],r:"Unity-AI-Glossary-Playground",d:"유니티 AI 요청 용어집 182개 용어를 각각 동작하는 예제 씬으로 구현한 Unity 6 URP 학습 프로젝트.",u:"2026-10-10",rev:"압도적으로 긍정적",feat:1},
- {id:"grim",t:"Grimoire : Once Upon a Crime",k:"Art Book",a:"#e11d48",b:"#7c3aed",pt:"rings",img:"img/grimoire-cover.jpg",shots:["img/grimoire-hero.jpg","img/grimoire-rouge.jpg","img/grimoire-dorothy.jpg","img/grimoire-cover.jpg"],tags:["포트폴리오","3D 캐릭터","월드"],c:["web","art"],r:"project-grimoire",live:"https://jes79.github.io/project-grimoire/#world",d:"게임 환경과 월드, 3D 캐릭터 제작 과정을 아트북 형식으로 정리한 포트폴리오 웹 프로젝트.",u:"2026-08-11",rev:"압도적으로 긍정적",feat:1},
+ {id:"grim",t:"Grimoire : Once Upon a Crime",k:"Art Book",a:"#e11d48",b:"#7c3aed",pt:"rings",img:"img/grimoire-cover.jpg",shots:["img/grimoire-hero.jpg","img/grimoire-rouge.jpg","img/grimoire-dorothy.jpg","img/grimoire-cover.jpg"],tags:["포트폴리오","3D 캐릭터","월드"],c:["web","art"],r:"project-grimoire",live:"https://jes79.github.io/project-grimoire/#world",d:"게임 환경과 월드, 3D 캐릭터 제작 과정을 아트북 형식으로 정리한 포트폴리오 웹 프로젝트.",u:"2026-08-11",rev:"압도적으로 긍정적"},
  {id:"pipe",t:"AI-assisted Environment Pipeline",k:"AI · Tech Art",a:"#10b981",b:"#0ea5e9",pt:"dots",tags:["AI","파이프라인","테크 아트"],c:["ai","art"],r:"unity-ai-assisted-environment-pipeline",d:"AI를 개발 보조 도구로 활용하여 제작한 Unity 자동 배경 생성 및 테크니컬 아트 파이프라인.",u:"2026-07-20",rev:"매우 긍정적",feat:1},
  {id:"cyber",t:"Cyberpunk BG Template",k:"Unity 6.3 · URP",a:"#f43f5e",b:"#06b6d4",pt:"lines",tags:["환경","URP","템플릿"],c:["art"],r:"unity-cyberpunk-bg-template",d:"Unity 6.3 URP 사이버펑크 배경 제작 템플릿.",u:"2026-10-06",rev:"매우 긍정적",feat:1},
- {id:"vam",t:"LikeVamSur3D",k:"Survival Action",a:"#f97316",b:"#dc2626",pt:"lines",tags:["액션","서바이벌","Unity 6"],c:["game"],r:"LikeVamSur3D",d:"[Unity 6] 함께 만들어가는 3D 서바이벌 게임 개발 프로젝트.",u:"2026-08-30",rev:"긍정적"},
+ {id:"vam",t:"LikeVamSur3D",k:"Survival Action",a:"#f97316",b:"#dc2626",pt:"lines",tags:["액션","서바이벌","Unity 6"],c:["game"],r:"LikeVamSur3D",d:"[Unity 6] 함께 만들어가는 3D 서바이벌 게임 개발 프로젝트.",u:"2026-08-30",rev:"긍정적",feat:1},
  {id:"shader",t:"Shader StartUp",k:"Shader 101",a:"#facc15",b:"#f97316",pt:"rings",tags:["셰이더","입문"],c:["art","learn"],r:"ShaderStartUp_fin",d:"셰이더 입문 실습 프로젝트.",u:"2026-10-07",rev:"긍정적"},
  {id:"turn",t:"Simple Turn Game",k:"Turn-based",a:"#60a5fa",b:"#a78bfa",pt:"grid",tags:["턴제","C#","예제"],c:["game","learn"],r:"SimpleTuneGame",d:"간단한 턴제 게임 예제.",u:"2026-10-05",rev:"긍정적"},
  {id:"base",t:"Unity Base",k:"Unity 기초",a:"#94a3b8",b:"#38bdf8",pt:"grid",tags:["Unity","기초","강의"],c:["learn"],r:"01_Unity_Base_fin",d:"유니티 핵심 기능 기초 학습.",u:"2026-09-26",rev:"매우 긍정적"},
@@ -366,7 +394,7 @@ const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&
 const art=(p,cls="")=>p.img
   ?`<div class="art img ${cls}" style="background-image:url('${p.img}')"><span class="ttl">${esc(p.t)}</span></div>`
   :`<div class="art type ${cls}" data-p="${p.pt}" style="--a:${p.a};--b:${p.b}"><span class="k">${esc(p.k)}</span><span class="m">ESTEAM</span><span class="n">${esc(p.t)}</span></div>`;
-const price=(disc)=>disc?`<div class="pr"><span class="disc">-100%</span><span class="vals"><s>₩∞</s><b>무료</b></span></div>`:`<div class="pr"><span class="free">무료</span></div>`;
+const price=()=>`<div class="pr"><span class="free">공개 링크</span></div>`;
 const url=p=>p.live||`https://github.com/jes79/${p.r}`;
 const fmt=d=>{const [y,m,dd]=d.split("-");return `${y}년 ${+m}월 ${+dd}일`};
 
@@ -375,7 +403,7 @@ const F=P.filter(p=>p.feat);let fi=0,timer;
 $("#feat").innerHTML=F.map((p,i)=>`<div class="cap${i?"":" on"}" data-id="${p.id}">${art(p)}
   <div class="info"><h3>${esc(p.t)}</h3>
   ${p.shots?`<div class="shots">${p.shots.map(s=>`<div style="background-image:url('${s}')"></div>`).join("")}</div>`:`<p class="desc">${esc(p.d)}</p>`}
-  <div class="avail">지금 이용 가능</div>
+  <div class="avail">공개 링크에서 확인</div>
   <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
   <div class="price"><span class="os">${p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub"}</span>${price(1)}</div></div></div>`).join("")+
   `<button class="arrow l" aria-label="이전">‹</button><button class="arrow r" aria-label="다음">›</button>`;
@@ -386,7 +414,7 @@ document.querySelectorAll("#dots button").forEach((d,i)=>d.onclick=()=>go(i));go
 
 // offers
 const O=["gloss","pipe","cyber","vam"].map(id=>P.find(p=>p.id===id));
-$("#offerGrid").innerHTML=O.map(p=>`<div class="offer" data-id="${p.id}">${art(p)}<div class="ob"><div class="lbl">평생 할인</div><div class="sub">오늘도, 내일도 무료</div>${price(1)}</div></div>`).join("");
+$("#offerGrid").innerHTML=O.map(p=>`<div class="offer" data-id="${p.id}">${art(p)}<div class="ob"><div class="lbl">대표 결과물</div><div class="sub">제작 과정과 결과를 함께 보기</div>${price()}</div></div>`).join("");
 
 // categories
 const C=[["ai","AI Vibe Coding","AI 바이브 코딩","#10b981","#0ea5e9","dots"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["game","Games","게임","#f97316","#dc2626","grid"],["learn","Courseware","강의 자료","#60a5fa","#94a3b8","rings"],["web","Web","웹","#38bdf8","#6366f1","scan"]];
@@ -422,7 +450,7 @@ function openPage(id){const p=P.find(x=>x.id===id);
   <div class="pg">${art(p)}<div class="side">${art(p)}<p>${esc(p.d)}</p>
     <dl><dt>사용자 평가</dt><dd>${p.rev}</dd><dt>최근 업데이트</dt><dd>${fmt(p.u)}</dd><dt>개발자</dt><dd>East Sea Team (jes79)</dd><dt>배급사</dt><dd>GitHub</dd></dl>
     <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>
-  <div class="buy"><h3>${esc(p.t)} 받기</h3><div class="acts">${price(1)}<a class="btn" href="${url(p)}" target="_blank" rel="noopener">${p.live?"지금 플레이":"라이브러리에 추가"}</a></div></div>`;
+  <div class="buy"><h3>${esc(p.t)} 확인하기</h3><div class="acts">${price()}<a class="btn" href="${url(p)}" target="_blank" rel="noopener">${p.live?"작업물 열기":"GitHub에서 보기"}</a></div></div>`;
   $("#modal").classList.add("on");document.body.style.overflow="hidden";}
 function shut(){$("#modal").classList.remove("on");document.body.style.overflow=""}
 document.addEventListener("click",e=>{
