@@ -171,7 +171,7 @@ button{font:inherit;cursor:pointer;border:0}
 .offer .ob .sub{color:#a9b8ae;line-height:1.5}
 .art.img{background-position:center;background-size:cover}
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 @media (max-width:860px){.cats{grid-template-columns:repeat(2,1fr)}}
 .catt{height:120px;border-radius:3px;cursor:pointer;transition:transform .15s,filter .15s}.catt:hover{transform:translateY(-3px);filter:brightness(1.15)}.catt .n{font-size:clamp(15px,10cqw,22px)}
 
@@ -291,7 +291,7 @@ footer .fl a:hover{color:#fff}
       <a class="on" href="#">작업물</a><a href="#profile">소개</a><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a>
     </nav>
     <div class="acct">
-      <a class="install" href="#featured">최근 작업물 보기</a>
+      <a class="install" href="#featured">작업물 보기</a>
       <a class="me" href="#profile"><img src="https://github.com/jes79.png" alt=""><span><b>jes79</b><i>Game · AI · Tech Art</i></span></a>
     </div>
   </div>
@@ -299,23 +299,20 @@ footer .fl a:hover{color:#fff}
 
 <main class="w">
   <div class="storenav">
-    <a class="keep" href="#featured">최근 작업물</a><a href="#offers">대표 프로젝트</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#soon">대표 게임</a>
+    <a class="keep" href="#featured">대표 작업물</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#profile">소개</a>
     <label class="search"><input id="q" placeholder="작업물 검색" aria-label="작업물 검색"><i>⌕</i></label>
   </div>
 
   <section class="intro" aria-labelledby="intro-title">
     <div class="eyebrow">PORTFOLIO / EAST SEA TEAM</div>
     <h1 id="intro-title">만든 것을 보여 주고,<br><span>다음 작업으로 이어갑니다.</span></h1>
-    <p>게임을 만들고, 화면과 시스템을 다듬고, 다음 이야기를 준비합니다. 공개할 수 있는 작업물만 골라 제작 과정과 결과를 기록합니다.</p>
-    <div class="meta"><span><b>대표 장르</b> 모바일 · 캐주얼 · 액션</span><span><b>주요 도구</b> Unity · C# · 2D</span><span><b>공개 기록</b> GitHub · Web</span></div>
+    <p>아케이드 게임과 모바일 게임, 셰이더와 엔진 실험까지. 직접 만들고 다듬은 작업물을 모았습니다.</p>
+    <div class="meta"><span><b>대표 장르</b> 아케이드 · 모바일</span><span><b>주요 도구</b> Unity · Unreal Engine</span><span><b>공개 기록</b> GitHub</span></div>
   </section>
 
-  <div class="sh" id="featured"><h2>최근 작업물</h2><span class="section-note">가장 최근에 업데이트한 프로젝트부터</span></div>
+  <div class="sh" id="featured"><h2>대표 작업물</h2><span class="section-note">GenreArcade부터 순서대로</span></div>
   <div class="feat" id="feat"></div>
   <div class="dots" id="dots"></div>
-
-  <div class="sh" id="offers"><h2>대표 프로젝트</h2><span class="section-note">작업의 방향과 깊이를 보여 주는 결과물</span></div>
-  <div class="offers" id="offerGrid"></div>
 
   <div class="sh" id="cats"><h2>분야별 작업</h2></div>
   <div class="cats" id="catGrid"></div>
@@ -323,8 +320,7 @@ footer .fl a:hover{color:#fff}
   <div class="tablist" id="list">
     <div>
       <div class="tabs" id="tabs">
-        <button class="on" data-t="new">최근 작업물</button>
-        <button data-t="top">대표 작업물</button>
+        <button class="on" data-t="new">전체 작업물</button>
       </div>
       <div class="rows" id="rows"></div>
       <div class="empty" id="empty">검색 결과가 없습니다. 🌊</div>
@@ -332,32 +328,16 @@ footer .fl a:hover{color:#fff}
     <aside class="preview" id="preview"></aside>
   </div>
 
-  <div class="sh" id="soon"><h2>대표 게임</h2><span class="section-note">오늘 하루도, 한 집씩</span></div>
-  <section class="soon">
-    <div class="art img" style="background-image:url('img/haru-delivers.svg')"><span class="ttl">하루 배달합니다</span></div>
-    <div class="sb">
-      <span class="badge">HARU DELIVERS · MOBILE GAME</span>
-      <h3>하루 배달합니다</h3>
-      <p>작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모읍니다. 한 손으로 즐기는 세로형 배달 게임입니다.</p>
-      <dl>
-        <dt>장르</dt><dd>세로 한 손 반방치 배달 게임</dd>
-        <dt>플랫폼</dt><dd>Android</dd>
-        <dt>제작</dt><dd>Unity · 2D 일러스트 · EastSea Studio</dd>
-      </dl>
-      <span class="btn dark">개발 기록 정리 중</span>
-    </div>
-  </section>
-
   <div class="sh" id="profile"><h2>만든 사람</h2><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub에서 보기</a></div>
   <section class="profile">
     <div class="av"><img src="https://github.com/jes79.png" alt="Dylan Jeong 아바타"></div>
     <div>
       <div class="pname">Dylan Jeong <small>jes79 · 🇰🇷 동해 · East Sea Team</small></div>
-      <p class="psum">게임을 기획하고, 플레이 감각과 화면의 완성도를 함께 다듬습니다. 아이디어가 작은 프로토타입에서 실제로 플레이할 수 있는 결과물로 이어지는 과정을 기록합니다.</p>
+      <p class="psum">게임을 기획하고, 플레이 감각과 화면의 완성도를 함께 다듬습니다. Unity와 Unreal Engine으로 아이디어를 실제로 돌아가는 결과물로 만듭니다.</p>
       <div class="badges">
         <span class="bdg"><i>🎮</i>Game Development</span>
         <span class="bdg"><i>🛵</i>Mobile Games</span>
-        <span class="bdg"><i>⚙️</i>Unity 6</span>
+        <span class="bdg"><i>⚙️</i>Unity · Unreal</span>
         <span class="bdg"><i>✦</i>Tech Art</span>
       </div>
     </div>
@@ -368,10 +348,10 @@ footer .fl a:hover{color:#fff}
       <a class="btn blue" href="https://github.com/jes79" target="_blank" rel="noopener">GitHub 작업물 보기</a>
     </div>
     <div class="pstats">
-      <div><b id="sGames">5</b><span>공개 작업물</span></div>
-      <div><b>1</b><span>대표 게임</span></div>
-      <div><b>Unity</b><span>주요 엔진</span></div>
-      <div><b>∞</b><span>다음 이야기</span></div>
+      <div><b id="sGames">6</b><span>작업물</span></div>
+      <div><b>2</b><span>대표 게임</span></div>
+      <div><b>2</b><span>사용 엔진</span></div>
+      <div><b>369</b><span>AI 예제 씬·레벨</span></div>
     </div>
   </section>
 </main>
@@ -390,10 +370,12 @@ footer .fl a:hover{color:#fff}
 
 <script>
 const P=[
+ {id:"genre",t:"GenreArcade",k:"Arcade Game",a:"#f2b84b",b:"#5a2a14",pt:"lines",img:"img/genre-arcade.svg",tags:["아케이드","게임","Unity"],c:["game"],nolink:1,d:"아케이드 장르 게임을 제작하는 대표 게임 프로젝트.",u:"2026-12-01",rev:"제작 중",feat:1},
  {id:"haru",t:"하루 배달합니다",k:"Haru Delivers",a:"#f2b84b",b:"#315c4e",pt:"rings",img:"img/haru-delivers.svg",tags:["모바일","배달","Unity"],c:["game"],nolink:1,d:"작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모으는 세로형 한 손 배달 게임.",u:"2026-11-10",rev:"개발 중",feat:1},
- {id:"pipe",t:"AI-assisted Environment Pipeline",k:"AI · Tech Art",a:"#10b981",b:"#0ea5e9",pt:"dots",tags:["AI","파이프라인","테크 아트"],c:["ai","art"],r:"unity-ai-assisted-environment-pipeline",d:"AI를 개발 보조 도구로 활용하여 제작한 Unity 자동 배경 생성 및 테크니컬 아트 파이프라인.",u:"2026-07-20",rev:"매우 긍정적",feat:1},
- {id:"nyang",t:"nyang Bakery",k:"Casual Game",a:"#fbbf24",b:"#fb7185",pt:"dots",tags:["캐주얼","게임"],c:["game"],r:"nyangBakery",d:"고양이 베이커리 게임 프로젝트.",u:"2026-09-25",rev:"긍정적",feat:1},
- {id:"quick",t:"quickdesk",k:"Web Tool",a:"#38bdf8",b:"#94a3b8",pt:"dots",tags:["웹","HTML"],c:["web"],r:"quickdesk",d:"웹 기반 미니 프로젝트.",u:"2026-08-23",rev:"긍정적"}
+ {id:"uifx",t:"UI Effects Playground",k:"UI · Shader FX",a:"#7fe0c8",b:"#1f3a33",pt:"scan",img:"img/ui-effects.svg",tags:["셰이더","UI FX","Unity 6"],c:["art"],r:"UI-Effects-Playground",d:"아이콘 아웃라인 펄스, 스켈레톤 로딩 쉬머 등 게임 UI 셰이더와 연출 효과 모음.",u:"2026-11-02",rev:"공개",feat:1},
+ {id:"gloss",t:"Unity AI Glossary Playground",k:"182 Scenes",a:"#38bdf8",b:"#6366f1",pt:"grid",img:"img/0415_Hologram.jpg",shots:["img/0522_VFXGraph.jpg","img/1013_GPUInstancing.jpg","img/0516_AuraBuff.jpg","img/0706_FieldOfView.jpg"],tags:["AI","URP","Unity 6"],c:["ai"],r:"Unity-AI-Glossary-Playground",d:"유니티 AI 요청 용어 182개를 각각 동작하는 예제 씬으로 구현한 Unity 6 URP 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
+ {id:"unreal",t:"Unreal AI Glossary Playground",k:"187 Levels · UE 5.8",a:"#9fe3f5",b:"#17303a",pt:"grid",img:"img/unreal-glossary.svg",tags:["AI","Unreal","C++"],c:["ai"],r:"Unreal-AI-Glossary-Playground",d:"언리얼 AI 요청 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
+ {id:"shader",t:"Shader StartUp",k:"Shader",a:"#f2b84b",b:"#5c3d12",pt:"rings",img:"img/shader-startup.svg",tags:["셰이더","Unity"],c:["art"],r:"ShaderStartUp_fin",d:"셰이더 기초부터 직접 구현해 본 Unity 셰이더 실습 프로젝트.",u:"2026-10-07",rev:"공개",feat:1}
 ];
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const art=(p,cls="")=>p.img
@@ -418,11 +400,8 @@ $(".arrow.l").onclick=()=>go(fi-1);$(".arrow.r").onclick=()=>go(fi+1);
 document.querySelectorAll("#dots button").forEach((d,i)=>d.onclick=()=>go(i));go(0);
 
 // offers
-const O=["haru","nyang","pipe"].map(id=>P.find(p=>p.id===id));
-$("#offerGrid").innerHTML=O.map(p=>`<div class="offer" data-id="${p.id}">${art(p)}<div class="ob"><div class="lbl">대표 작업물</div><div class="sub">${esc(p.d)}</div>${price(p)}</div></div>`).join("");
-
 // categories
-const C=[["game","Games","게임","#f97316","#dc2626","grid"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["ai","AI Pipeline","AI 제작","#10b981","#0ea5e9","dots"],["web","Web","웹","#38bdf8","#6366f1","scan"]];
+const C=[["game","Games","게임","#f2b84b","#c2410c","grid"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["ai","AI · Engine","AI 용어집","#10b981","#0ea5e9","dots"]];
 $("#catGrid").innerHTML=C.map(([k,en,n,a,b,pt])=>`<div class="catt art type" data-c="${k}" data-p="${pt}" style="--a:${a};--b:${b}"><span class="k">${en}</span><span class="n">${n}</span></div>`).join("");
 
 // list
