@@ -3,459 +3,639 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESTEAM · 작업물 쇼케이스</title>
-<meta name="description" content="ESTEAM(East Sea Team) — 게임 개발 · 테크 아트 · AI 제작 실험을 작업물 중심으로 보여 주는 포트폴리오.">
-<meta property="og:title" content="ESTEAM · 작업물 쇼케이스">
-<meta property="og:description" content="게임 개발, 테크 아트, AI 제작 실험. 최근 작업물부터 확인하세요.">
-<meta property="og:image" content="https://github.com/jes79.png">
-<meta name="theme-color" content="#0e1512">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%230e1512' stroke='%23f2b84b' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%23f2b84b' stroke-width='9' stroke-linecap='round'/></svg>">
+<title>ESTEAM · Dylan Jeong — Game Developer · Technical Artist</title>
+<meta name="description" content="ESTEAM(East Sea Team) Dylan Jeong의 포트폴리오. Unity·Unreal 게임 개발, 테크 아트, 1,400시간 게임 개발 과정 설계.">
+<meta property="og:title" content="ESTEAM · Dylan Jeong">
+<meta property="og:description" content="장르 모작 18편, 엔진 예제 369개, 1,400시간 커리큘럼. 플레이 가능한 결과물로 보여 줍니다.">
+<meta property="og:image" content="https://jes79.github.io/img/ga-all.jpg">
+<meta name="theme-color" content="#07111f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%2307111f' stroke='%23ffa21f' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%23ffa21f' stroke-width='9' stroke-linecap='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@900&family=Manrope:wght@500;700;800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
-  --top:#0e1512; --bg:#14201c; --bg2:#101a17; --panel:#0d1512; --blue:#f2b84b; --blue2:#ffd37a;
-  --text:#d8e0d9; --white:#fff; --muted:#9aa89f; --dim:#556772;
-  --green:#a4d007; --green-bg:#4c6b22; --btn:#5c7e10; --btn2:#75b022;
+  --navy:#07111f; --navy2:#0a1828; --panel:#0b1a2cdb; --panel2:#0e2136;
+  --line:#3fd8ff2e; --line2:#3fd8ff59;
+  --cyan:#3fd8ff; --amber:#ffa21f; --orange:#ff8a1e; --teal:#2fd6b5; --red:#ff4b4b;
+  --txt:#e6eef7; --mut:#93b0c4; --dim:#7f97ab;
+  --cut:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+  --cut-s:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+  --ko:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --hud:"Chakra Petch","Pretendard Variable",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:14px/1.6 "Noto Sans KR",Arial,sans-serif;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 500px at 50% -120px,rgba(242,184,75,.22),transparent 70%),linear-gradient(180deg,#14201c 0,#14201c 60%,#101a17)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--ko);background:var(--navy);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+  background:radial-gradient(900px 600px at 12% -10%,#ffa21f1c,transparent 60%),radial-gradient(900px 700px at 100% 40%,#3fd8ff14,transparent 60%),var(--navy)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(#3fd8ff0a 1px,transparent 1px),linear-gradient(90deg,#3fd8ff0a 1px,transparent 1px);background-size:48px 48px;
+  mask-image:linear-gradient(#000,transparent 85%)}
 a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0}
-.en{font-family:Manrope,"Noto Sans KR",sans-serif}
-.mono{font-family:"DM Mono",monospace}
-.w{width:min(1060px,100% - 32px);margin-inline:auto}
-.intro{margin:34px 0 42px;padding:42px 44px 38px;background:
-  linear-gradient(115deg,rgba(20,34,29,.98),rgba(13,21,18,.9) 58%,rgba(58,42,20,.92));
-  border:1px solid rgba(242,184,75,.24);box-shadow:0 18px 42px rgba(0,0,0,.22);
-  position:relative;overflow:hidden}
-.intro::after{content:"";position:absolute;right:-90px;top:-120px;width:330px;height:330px;
-  border:1px solid rgba(242,184,75,.24);border-radius:50%;box-shadow:0 0 0 28px rgba(242,184,75,.035),0 0 0 56px rgba(242,184,75,.02)}
-.intro .eyebrow{font:500 11px "DM Mono",monospace;letter-spacing:.18em;color:var(--blue);text-transform:uppercase;margin-bottom:13px}
-.intro h1{max-width:720px;color:#fff;font:900 clamp(30px,5vw,58px)/1.12 "Noto Serif KR",serif;letter-spacing:-.045em;margin-bottom:16px}
-.intro h1 span{color:var(--blue)}
-.intro p{max-width:670px;color:#c4cfc6;font-size:15px;line-height:1.8}
-.intro .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;color:#a9b8ae;font:500 11px "DM Mono",monospace}
-.intro .meta b{color:#fff;font-weight:500}
-@media(max-width:600px){.intro{padding:30px 24px 28px}.intro h1{font-size:32px}}
-.section-note{color:#a9b8ae;font-size:13px;margin-top:6px}
-.sh h2{font-weight:700}
-.sh h2::after{content:"";display:inline-block;width:34px;height:2px;background:var(--blue);margin:0 0 4px 12px}
-.sh a{border-color:rgba(242,184,75,.42);color:var(--blue)}
-.sh a:hover{background:rgba(242,184,75,.12)}
-.offers .offer{box-shadow:0 12px 26px rgba(0,0,0,.18)}
-.profile .btn.blue{background:rgba(242,184,75,.12);border:1px solid rgba(242,184,75,.42)}
-.profile .btn.blue:hover{background:linear-gradient(90deg,#f2b84b,#c98a1e)}
-.install{color:#1a1405}
-.profile .btn.blue{color:#f2d792}
-.profile .btn.blue:hover{color:#1a1405}
+img{display:block;max-width:100%}
+.w{width:min(1240px,100% - 40px);margin:0 auto}
+.cs{font-family:var(--hud);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.cs.am{color:var(--amber)}
+.ic{width:22px;height:22px;flex:none}
+.ic g{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:square;stroke-linejoin:miter}
 
 /* top bar */
-.top{background:var(--top);position:sticky;top:0;z-index:40}
-.top .w{display:flex;align-items:center;gap:40px;height:72px}
-.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.brand svg{width:40px;height:40px}
-.brand b{display:block;font:800 22px/1 Manrope,sans-serif;letter-spacing:3px;color:var(--white)}
-.brand small{display:block;font:500 9px/1 "DM Mono",monospace;letter-spacing:2.4px;color:var(--muted);margin-top:4px}
-.mainnav{display:flex;gap:28px;font:700 15px Manrope,"Noto Sans KR",sans-serif;text-transform:uppercase;letter-spacing:.5px}
-.mainnav a{color:#dcdedf;padding:24px 0;border-bottom:3px solid transparent}
-.mainnav a.on{color:var(--blue);border-color:var(--blue)}
-.mainnav a:hover{color:#fff}
-.acct{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12px}
-.install{display:flex;align-items:center;gap:6px;background:#5c7e10;background:linear-gradient(90deg,#f2b84b,#c98a1e);color:#fff;padding:6px 12px;border-radius:2px;font-weight:700}
-.me{display:flex;align-items:center;gap:8px;padding:3px 10px 3px 3px;background:rgba(255,255,255,.06);border-radius:2px}
-.me img{width:30px;height:30px;border:2px solid #f2b84b;border-radius:2px}
-.me span b{display:block;color:#f2b84b;font-size:12px;line-height:1.2}
-.me span i{font-style:normal;color:var(--muted);font-size:11px}
-@media (max-width:860px){.mainnav{display:none}.install{display:none}}
+header{position:sticky;top:0;z-index:50;background:#07111fe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:34px;height:34px}
+.brand b{font-family:var(--hud);font-size:20px;letter-spacing:.18em;display:block;line-height:1}
+.brand small{font-family:var(--hud);font-size:10px;letter-spacing:.3em;color:var(--mut)}
+nav{display:flex;gap:4px;margin-left:12px}
+nav a{font-family:var(--hud);font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--mut);padding:8px 12px;border:1px solid transparent;transition:color .15s,border-color .15s}
+nav a:hover,nav a.on{color:var(--txt);border-color:var(--line)}
+nav a i{font-style:normal;color:var(--amber);margin-right:6px;font-size:11px}
+.sys{margin-left:auto;display:flex;align-items:center;gap:16px}
+.status{font-family:var(--mono);font-size:11px;color:var(--teal);display:flex;align-items:center;gap:8px}
+.status::before{content:"";width:7px;height:7px;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:blink 2.4s infinite}
+@keyframes blink{50%{opacity:.35}}
+.gh{display:flex;align-items:center;gap:8px;font-family:var(--hud);font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--txt);border:1px solid var(--line2);padding:7px 12px;clip-path:var(--cut-s);transition:background .15s}
+.gh:hover{background:#3fd8ff1a}
 
-/* store nav */
-.storenav{margin:22px auto 0;display:flex;align-items:center;gap:2px;height:40px;background:linear-gradient(90deg,rgba(62,103,150,.92) 11%,rgba(58,120,177,.8) 25%,rgb(15,33,110));box-shadow:0 0 3px rgba(0,0,0,.4);border-radius:2px;padding-right:6px}
-.storenav a{padding:0 14px;height:100%;display:flex;align-items:center;color:#e5e5e5;font-size:13px;white-space:nowrap}
-.storenav a:hover{background:linear-gradient(90deg,#d2e885,#b4d76b);color:#111}
-.storenav .search{margin-left:auto;display:flex;align-items:center;background:#316282;border-radius:3px;border:1px solid rgba(0,0,0,.3);box-shadow:inset 1px 1px 0 rgba(0,0,0,.2)}
-.storenav input{background:transparent;border:0;outline:0;color:#fff;padding:6px 10px;width:200px;font:inherit;font-size:13px}
-.storenav input::placeholder{color:#a3c4d8;font-style:italic}
-.storenav .search i{padding:0 10px;color:#a3c4d8;font-style:normal}
-@media (max-width:720px){.storenav a:not(.keep){display:none}.storenav input{width:140px}}
+/* hero */
+.hero{padding:64px 0 40px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.18;font-weight:800;letter-spacing:-.02em;margin:18px 0 20px;word-break:keep-all}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.lead{color:var(--mut);font-size:17px;max-width:520px;word-break:keep-all}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.roles span{font-family:var(--hud);font-size:12px;font-weight:600;letter-spacing:.12em;padding:6px 10px;border:1px solid var(--line);color:var(--txt);background:#0b1a2c99}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:16px 0 14px;border-right:1px solid var(--line);padding-left:14px}
+.stats div:first-child{padding-left:0}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--hud);font-size:clamp(24px,2.6vw,34px);font-weight:700;color:var(--txt);line-height:1.1}
+.stats b small{font-size:.55em;color:var(--amber);margin-left:2px}
+.stats span{font-family:var(--hud);font-size:11px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
 
-/* section heads */
-.sh{display:flex;justify-content:space-between;align-items:flex-end;margin:46px 0 10px}
-.sh h2{font:500 14px "Noto Sans KR",sans-serif;letter-spacing:.06em;color:#fff;text-transform:uppercase}
-.sh a{font-size:12px;color:#fff;border:1px solid rgba(255,255,255,.4);padding:2px 12px;border-radius:2px}
-.sh a:hover{background:rgba(255,255,255,.1)}
+.screen{position:relative;aspect-ratio:16/9;background:var(--line2);padding:1px;clip-path:var(--cut);cursor:pointer}
+.screen .in{position:relative;height:100%;clip-path:var(--cut);overflow:hidden;background:#000}
+.screen .sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity .9s,transform 6s linear}
+.screen .sl.on{opacity:1;transform:scale(1)}
+.screen .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#00000024 3px 4px);pointer-events:none}
+.screen .hudl{position:absolute;left:16px;top:14px;right:16px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.tagbox{font-family:var(--hud);font-size:11px;letter-spacing:.16em;font-weight:600;background:#07111fcc;border:1px solid var(--line2);padding:5px 9px;color:var(--cyan)}
+.tagbox.am{color:var(--amber);border-color:#ffa21f66}
+.screen .cap{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 16px;background:linear-gradient(transparent,#07111fee);display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.screen .cap h3{font-size:22px;font-weight:800;line-height:1.2}
+.screen .cap p{color:var(--mut);font-size:13px}
+.screen .cap .go{font-family:var(--hud);font-size:12px;letter-spacing:.14em;font-weight:600;color:var(--amber);white-space:nowrap}
+.corner{position:absolute;width:18px;height:18px;border-color:var(--amber);border-style:solid;pointer-events:none;z-index:2}
+.corner.tl{left:-6px;top:-6px;border-width:2px 0 0 2px}
+.corner.br{right:-6px;bottom:-6px;border-width:0 2px 2px 0}
+.heroart{position:relative}
+.pips{display:flex;gap:6px;margin-top:12px;justify-content:flex-end}
+.pips button{width:26px;height:4px;border:0;background:var(--line2);cursor:pointer}
+.pips button.on{background:var(--amber)}
 
-/* art */
-.art{position:relative;overflow:hidden;color:#fff;isolation:isolate;container-type:size;background:#0b1017}
-.art.img{background-size:cover;background-position:center}
-.art.img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6));z-index:1}
-.art.img .ttl{position:absolute;left:14px;right:14px;bottom:10px;z-index:2;font:800 15px/1.25 Manrope,"Noto Sans KR",sans-serif;text-shadow:0 2px 8px #000}
-.art.type{background:
-  radial-gradient(110% 90% at 88% 0%,color-mix(in srgb,var(--a) 70%,transparent),transparent 62%),
-  radial-gradient(90% 80% at 0% 100%,color-mix(in srgb,var(--b) 55%,transparent),transparent 60%),
-  linear-gradient(160deg,#0d131c,#06090e)}
-.art.type::before{content:"";position:absolute;inset:0;z-index:0;opacity:.5;mix-blend-mode:overlay;-webkit-mask:linear-gradient(120deg,transparent 15%,#000 70%);mask:linear-gradient(120deg,transparent 15%,#000 70%)}
-.art.type[data-p=grid]::before{background:linear-gradient(#fff3 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,#fff3 1px,transparent 1px) 0 0/22px 22px}
-.art.type[data-p=lines]::before{background:repeating-linear-gradient(-45deg,#fff4 0 1px,transparent 1px 9px)}
-.art.type[data-p=dots]::before{background:radial-gradient(#fff6 1.2px,transparent 1.6px) 0 0/14px 14px}
-.art.type[data-p=rings]::before{background:repeating-radial-gradient(circle at 85% 15%,#fff4 0 1px,transparent 1px 16px)}
-.art.type[data-p=scan]::before{background:repeating-linear-gradient(0deg,#fff3 0 1px,transparent 1px 5px)}
-.art.type::after{content:"";position:absolute;right:-12cqw;top:-30cqh;width:60cqw;height:60cqw;border-radius:50%;border:1px solid color-mix(in srgb,var(--a) 60%,#fff 10%);opacity:.35;z-index:0}
-.art .k{position:absolute;left:7cqw;top:9cqh;z-index:2;font:500 max(9px,2.6cqw)/1 "DM Mono",monospace;letter-spacing:.22em;color:color-mix(in srgb,var(--a) 55%,#fff);text-transform:uppercase}
-.art .n{position:absolute;left:7cqw;right:7cqw;bottom:11cqh;z-index:2;font:800 clamp(13px,8.4cqw,64px)/1 Manrope,"Noto Sans KR",sans-serif;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 4px 24px rgba(0,0,0,.5)}
-.art .n::after{content:"";display:block;width:12cqw;height:3px;margin-top:3.4cqh;background:linear-gradient(90deg,var(--a),var(--b))}
-.art .m{position:absolute;right:7cqw;top:9cqh;z-index:2;font:800 max(8px,2.2cqw)/1 Manrope,sans-serif;letter-spacing:.3em;color:#ffffff59}
-.art.sm .k,.art.sm .m,.art.sm .n::after,.art.sm .ttl,.cap .art.img .ttl,.pv.img .ttl{display:none}
-.art.sm .n{font-size:11.5cqw;bottom:auto;top:50%;transform:translateY(-50%);left:8cqw;right:8cqw}
+/* sections */
+section{padding:72px 0 24px}
+.sh{display:flex;align-items:flex-end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.sh h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.01em;line-height:1.2;margin-top:6px}
+.sh .bar{flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent);margin-bottom:12px;min-width:40px}
+.sh p{color:var(--mut);font-size:14px;max-width:420px;word-break:keep-all}
 
-/* featured */
-.feat{position:relative}
-.cap{display:none;grid-template-columns:63% 37%;height:353px;box-shadow:0 0 7px #000;background:var(--panel)}
-.cap.on{display:grid;animation:fade .5s}
-@keyframes fade{from{opacity:0}}
-.cap .art{height:100%;cursor:pointer}
-.cap .info{padding:14px 14px 12px;display:flex;flex-direction:column;background:linear-gradient(180deg,#101a17,#0d1512);cursor:pointer}
-.cap .info h3{font:400 24px/1.25 Manrope,"Noto Sans KR",sans-serif;color:#fff;margin-bottom:10px}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
-.desc{font-size:13px;color:#acb2b8;margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-.shots div{height:70px;border-radius:1px;opacity:.8;transition:opacity .2s;background-size:cover;background-position:center}
-.shots div:hover{opacity:1}
-.avail{font-size:20px;color:#fff;margin-bottom:4px}
-.tags{display:flex;flex-wrap:wrap;gap:4px}
-.tag{font-size:11px;background:rgba(255,255,255,.2);color:#fff;padding:1px 7px;border-radius:2px}
-.price{margin-top:auto;display:flex;align-items:center;justify-content:space-between}
-.price .os{color:var(--muted);font-size:12px}
-.pr{display:flex;align-items:center;height:30px}
-.pr .disc{background:var(--green-bg);color:#beee11;font:800 20px/30px Manrope;padding:0 8px}
-.pr .vals{background:#2a3a33;padding:0 8px;font-size:11px;line-height:1.1;text-align:right;height:100%;display:flex;flex-direction:column;justify-content:center}
-.pr .vals s{color:#738895}
-.pr .vals b{color:#beee11;font-size:14px}
-.pr .free{background:#2a3a33;color:#fff;padding:0 10px;line-height:30px;font-size:13px}
-.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:100px;background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(0,0,0,.05));color:#fff;font-size:30px;z-index:5}
-.arrow.l{left:-56px}.arrow.r{right:-56px;background:linear-gradient(-90deg,rgba(0,0,0,.3),rgba(0,0,0,.05))}
-.arrow:hover{background:linear-gradient(90deg,rgba(171,218,244,.3),rgba(171,218,244,.05))}
-@media (max-width:1180px){.arrow.l{left:4px}.arrow.r{right:4px}.arrow{height:60px;width:32px}}
-.dots{display:flex;justify-content:center;gap:4px;margin-top:12px}
-.dots button{width:15px;height:9px;background:hsla(202,60%,100%,.2);border-radius:2px}
-.dots button.on{background:hsla(202,60%,100%,.4)}
-@media (max-width:760px){.cap{grid-template-columns:1fr;height:auto}.cap .art{height:220px}.shots{display:none}}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font-family:var(--hud);font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--mut);background:transparent;border:1px solid var(--line);padding:8px 14px;cursor:pointer;clip-path:var(--cut-s);transition:all .15s}
+.filters button:hover{color:var(--txt);border-color:var(--line2)}
+.filters button.on{color:var(--navy);background:var(--amber);border-color:var(--amber)}
+.filters button b{font-weight:600;opacity:.6;margin-left:6px}
 
-/* offers */
-.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-@media (max-width:860px){.offers{grid-template-columns:1fr 1fr}}
-.offer{background:linear-gradient(135deg,#2b4c6e,#1b2f45);box-shadow:0 0 6px rgba(0,0,0,.5);cursor:pointer;transition:transform .15s}
-.offer:hover{transform:translateY(-3px);filter:brightness(1.12)}
-.offer .art{height:150px}
-.offer .ob{padding:10px}
-.offer .ob .lbl{font-size:11px;text-transform:uppercase;color:#fff;letter-spacing:.04em;margin-bottom:2px}
-.offer .ob .sub{font-size:11px;color:var(--blue);margin-bottom:8px}
+/* works grid */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--line);padding:1px;clip-path:var(--cut);cursor:pointer;transition:background .2s,transform .2s}
+.card:hover{background:var(--amber);transform:translateY(-3px)}
+.card .in{clip-path:var(--cut);background:var(--panel2);height:100%;display:flex;flex-direction:column}
+.card .th{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+.card .th div{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .5s}
+.card:hover .th div{transform:scale(1.05)}
+.card .th .tagbox{position:absolute;left:12px;top:12px}
+.card .th .num{position:absolute;right:12px;top:10px;font-family:var(--hud);font-weight:700;font-size:13px;letter-spacing:.12em;color:#fff;text-shadow:0 1px 6px #000}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .en{font-family:var(--hud);font-size:11px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+.card h3{font-size:19px;font-weight:800;line-height:1.3}
+.card p{color:var(--mut);font-size:14px;word-break:keep-all;flex:1}
+.card .ft{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{font-family:var(--hud);font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--mut);border:1px solid var(--line);padding:2px 7px}
+.metric{text-align:right;line-height:1}
+.metric b{font-family:var(--hud);font-size:26px;font-weight:700;color:var(--amber)}
+.metric span{display:block;font-family:var(--hud);font-size:10px;letter-spacing:.16em;color:var(--mut);margin-top:4px}
+.card.big{grid-column:span 2;grid-row:span 2}
+.card.big .th{aspect-ratio:auto;flex:1;min-height:340px}
+.card.big h3{font-size:26px}
 
-.storenav{background:rgba(14,22,21,.82);border:1px solid rgba(242,184,75,.18);box-shadow:none;border-radius:4px}
-.storenav a{color:#b8c4bb;font-size:12px;transition:color .2s,background .2s}
-.storenav a:hover,.storenav a:focus-visible{background:rgba(242,184,75,.1);color:#fff}
-.storenav .search{background:#16231e;border-color:rgba(242,184,75,.22);box-shadow:none}
-.storenav input::placeholder{color:#8c9c92}
-.cap{border:1px solid rgba(242,184,75,.2);box-shadow:0 18px 38px rgba(0,0,0,.24)}
-.cap .info{padding:24px 26px 22px}
-.cap .info h3{font-size:26px;letter-spacing:-.02em}
-.offers{gap:14px;grid-template-columns:repeat(3,1fr)}
-@media (max-width:860px){.offers{grid-template-columns:1fr}}
-.offer{background:#15231e;border:1px solid rgba(242,184,75,.16);box-shadow:0 14px 28px rgba(0,0,0,.22)}
-.offer:hover{transform:translateY(-4px);filter:none;border-color:rgba(242,184,75,.48)}
-.offer .art{height:172px}
-.offer .ob{padding:16px}
-.offer .ob .lbl{font-size:12px;letter-spacing:.08em}
-.offer .ob .sub{color:#a9b8ae;line-height:1.5}
-.art.img{background-position:center;background-size:cover}
-/* categories */
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-@media (max-width:860px){.cats{grid-template-columns:repeat(2,1fr)}}
-.catt{height:120px;border-radius:3px;cursor:pointer;transition:transform .15s,filter .15s}.catt:hover{transform:translateY(-3px);filter:brightness(1.15)}.catt .n{font-size:clamp(15px,10cqw,22px)}
+/* engine log */
+.eng{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+.engs{display:grid;gap:12px}
+.ecard{background:var(--line);padding:1px;clip-path:var(--cut)}
+.ecard .in{clip-path:var(--cut);background:var(--panel2);padding:18px 20px}
+.ecard .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ecard h4{font-family:var(--hud);font-size:20px;font-weight:700;letter-spacing:.06em}
+.ecard .n{font-family:var(--hud);font-size:30px;font-weight:700;color:var(--amber);line-height:1}
+.ecard .n small{font-size:12px;color:var(--mut);letter-spacing:.14em;margin-left:4px}
+.ecard p{color:var(--mut);font-size:13px;margin-top:8px;word-break:keep-all}
+.meter{height:4px;background:#ffffff12;margin-top:12px}
+.meter i{display:block;height:100%;background:var(--cyan)}
+.log{background:var(--line);padding:1px;clip-path:var(--cut)}
+.log .in{clip-path:var(--cut);background:var(--panel2);overflow-x:auto}
+.log table{width:100%;border-collapse:collapse;font-size:14px}
+.log th{font-family:var(--hud);font-size:11px;letter-spacing:.16em;color:var(--dim);text-align:left;font-weight:600;padding:14px 16px;border-bottom:1px solid var(--line2)}
+.log td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.log tr:last-child td{border-bottom:0}
+.log tbody tr{transition:background .15s}
+.log tbody tr:hover{background:#3fd8ff0d}
+.log tbody tr[data-id]{cursor:pointer}
+.log .d{font-family:var(--mono);font-size:12px;color:var(--mut);white-space:nowrap}
+.log .e{font-family:var(--hud);font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.log .e.un{color:var(--cyan)} .log .e.ue{color:var(--amber)} .log .e.hd{color:var(--teal)}
+.log .p b{font-weight:700}
+.log .p span{display:block;color:var(--mut);font-size:13px;word-break:keep-all}
+.log .r{font-family:var(--hud);font-weight:700;color:var(--txt);white-space:nowrap;text-align:right}
 
-/* tabs list */
-.tablist{display:grid;grid-template-columns:minmax(0,1fr) 308px;gap:0;margin-top:46px}
-@media (max-width:860px){.tablist{grid-template-columns:minmax(0,1fr)}.preview{display:none}}
-.tabs{display:flex;gap:2px;overflow-x:auto}.tabs button{white-space:nowrap}
-.tabs button{background:transparent;color:#d9b25e;padding:8px 14px;font-size:14px;border-radius:3px 3px 0 0}
-.tabs button.on{background:#24372f;color:#fff}
-.tabs button:hover{color:#fff}
-.rows{background:#24372f;padding:4px 0}
-.row{display:flex;align-items:center;gap:12px;margin:5px 0 5px 4px;background:rgba(0,0,0,.2);height:69px;cursor:pointer;transition:background .15s}
-.row:hover,.row.on{background:#e8d9b0;color:#10171e}
-.row.on{margin-right:-4px}
-.row .art{width:184px;height:69px;flex-shrink:0}
-.row .rb{flex:1;min-width:0}
-.row h4{font:400 15px "Noto Sans KR",sans-serif;color:#d8e0d9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.row:hover h4,.row.on h4{color:#10171e}
-.row .rt{font-size:11px;color:#6b6140;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.row .rt{color:#a9b8ae}.row:hover .rt,.row.on .rt{color:#6b6140}
-.row .pr{margin-right:12px;flex-shrink:0}
-@media (max-width:560px){.row .art{width:110px}}
-.preview{background:#e8d9b0;padding:14px 16px;color:#2b2a1f}
-.preview h3{font:400 21px/1.2 Manrope,"Noto Sans KR",sans-serif;color:#2b2a1f;margin-bottom:6px}
-.preview .rev{font-size:12px;margin-bottom:6px}
-.preview .rev b{color:#8a5d12}
-.preview .tags .tag{background:rgba(38,54,69,.2);color:#2b2a1f}
-.preview .pv{height:120px;margin:10px 0}
-.preview p{font-size:12px;line-height:1.55}
-.row.hide{display:none}
-.empty{padding:30px;text-align:center;color:#d8e0d9;display:none}
-
-/* coming soon */
-.soon{display:grid;grid-template-columns:1.2fr 1fr;background:linear-gradient(110deg,#101a17,#26193a);box-shadow:0 0 7px #000;overflow:hidden}
-@media (max-width:760px){.soon{grid-template-columns:1fr}}
-.soon .art{min-height:280px}
-.soon .sb{padding:26px}
-.badge{display:inline-block;font:700 11px "DM Mono",monospace;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,#c34c8a,#6b3fd1);padding:3px 10px;border-radius:2px;margin-bottom:12px}
-.soon h3{font:900 30px/1.2 "Noto Sans KR",sans-serif;color:#fff;margin-bottom:10px}
-.soon p{color:#c4cfc6;margin-bottom:14px}
-.soon dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:12px;margin-bottom:18px}
-.soon dt{color:var(--dim);text-transform:uppercase}
-.soon dd{color:var(--blue)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:0 16px;height:36px;border-radius:2px;font-size:14px;color:#d2efa9;background:linear-gradient(90deg,#6fa720 5%,#588a1b 95%);transition:filter .15s}
-.btn:hover{filter:brightness(1.15);color:#fff}
-.btn.blue{background:linear-gradient(90deg,#47bfff 5%,#1a44c2 60%);color:#fff}
-.btn.dark{background:rgba(103,193,245,.2);color:#67c1f5}
-.btn.dark:hover{background:linear-gradient(90deg,#f2b84b,#c98a1e);color:#fff}
-.btn.wished{background:linear-gradient(90deg,#c34c8a,#6b3fd1);color:#fff}
+/* curriculum */
+.cur{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.mods{display:grid;gap:12px}
+.mod{background:var(--line);padding:1px;clip-path:var(--cut)}
+.mod .in{clip-path:var(--cut);background:var(--panel2);padding:18px 20px;display:grid;grid-template-columns:64px 1fr auto;gap:4px 16px;align-items:center}
+.mod .k{font-family:var(--hud);font-size:30px;font-weight:700;grid-row:span 2;line-height:1}
+.mod h4{font-size:17px;font-weight:800}
+.mod .h{font-family:var(--hud);font-size:20px;font-weight:700;text-align:right;grid-row:span 2}
+.mod .h small{font-size:11px;color:var(--mut);letter-spacing:.14em}
+.mod p{color:var(--mut);font-size:13px;word-break:keep-all}
+.mod .parts{grid-column:1/-1;display:flex;height:6px;gap:2px;margin-top:10px}
+.mod .parts i{display:block;height:100%}
+.curside .screen{cursor:default}
+.deliv{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.deliv div{border:1px solid var(--line);padding:12px 14px;background:#0b1a2c99}
+.deliv b{font-family:var(--hud);font-size:22px;color:var(--amber);display:block;line-height:1.1}
+.deliv span{font-size:13px;color:var(--mut);word-break:keep-all}
 
 /* profile */
-.profile{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15));box-shadow:0 0 7px rgba(0,0,0,.5);padding:24px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:start}
-@media (max-width:760px){.profile{grid-template-columns:1fr}}
-.av{width:164px;height:164px;padding:3px;background:linear-gradient(135deg,#f2b84b,#c98a1e)}
-.av img{width:100%;height:100%;display:block}
-.pname{font:400 24px "Noto Sans KR",sans-serif;color:#fff}
-.pname small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
-.psum{margin:12px 0;color:#c4cfc6;max-width:520px}
-.badges{display:flex;flex-wrap:wrap;gap:8px}
-.bdg{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.25);padding:6px 10px 6px 6px;border-radius:3px;font-size:12px}
-.bdg i{font-style:normal;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 30%,#4d7ea8,#1b2f45);font-size:16px}
-.lvl{text-align:center;min-width:170px}
-.lvl .ring{display:inline-grid;place-items:center;width:44px;height:44px;border:2px solid #c02942;border-radius:50%;font:800 18px Manrope;color:#fff;margin-left:8px}
-.lvl .lt{font-size:22px;color:#fff;display:flex;align-items:center;justify-content:center}
-.lvl .xp{height:6px;background:#0d1512;margin:12px 0 4px;border-radius:3px;overflow:hidden}
-.lvl .xp div{height:100%;width:79%;background:linear-gradient(90deg,#f2b84b,#c98a1e)}
-.lvl .xpt{font-size:11px;color:var(--muted)}
-.lvl .btn{margin-top:14px;width:100%;justify-content:center}
-.pstats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:6px}
-@media (max-width:760px){.pstats{grid-template-columns:1fr 1fr}}
-.pstats div{background:rgba(0,0,0,.25);padding:12px;text-align:center}
-.pstats b{display:block;font:800 24px Manrope;color:var(--blue)}
-.pstats span{font-size:12px;color:var(--muted)}
+.prof{background:var(--line);padding:1px;clip-path:var(--cut)}
+.prof>.in{clip-path:var(--cut);background:var(--panel2);padding:32px;display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.av{position:relative;aspect-ratio:1;background:var(--amber);padding:2px;clip-path:var(--cut)}
+.av img{width:100%;height:100%;object-fit:cover;clip-path:var(--cut)}
+.prof h3{font-size:28px;font-weight:800;line-height:1.2}
+.prof .id{font-family:var(--hud);font-size:12px;letter-spacing:.16em;color:var(--mut);margin:6px 0 14px}
+.prof .sum{color:var(--mut);font-size:15px;word-break:keep-all}
+.caps{display:grid;gap:10px}
+.cap{display:grid;grid-template-columns:28px 120px 1fr;gap:12px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cap:last-child{border-bottom:0}
+.cap .ic{color:var(--cyan);margin-top:2px}
+.cap b{font-family:var(--hud);font-size:13px;letter-spacing:.12em;font-weight:700;padding-top:3px}
+.cap span{font-size:14px;color:var(--mut);word-break:keep-all}
+.prof .gh{margin-top:20px;display:inline-flex}
 
-/* modal */
-.modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.75);display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px}
-.modal.on{display:flex}
-.page{width:min(940px,100%);background:var(--bg);box-shadow:0 0 30px #000;animation:fade .25s}
-.page .ph{padding:18px 20px 10px;background:linear-gradient(180deg,#101a17,var(--bg))}
-.crumb{font-size:12px;color:#9aa89f;margin-bottom:4px}
-.page h2{font:400 26px "Noto Sans KR",sans-serif;color:#fff}
-.pg{display:grid;grid-template-columns:1fr 324px;gap:16px;padding:0 20px 20px}
-@media (max-width:760px){.pg{grid-template-columns:1fr}}
-.pg .art{height:300px}
-.side .art{height:151px;margin-bottom:10px}
-.side p{font-size:13px;color:#c6d4df;margin-bottom:10px}
-.side dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:12px;margin:10px 0}
-.side dt{color:var(--dim);text-transform:uppercase}
-.side dd{color:var(--blue)}
-.buy{margin:0 20px 20px;background:linear-gradient(-60deg,rgba(226,244,255,.3) 5%,rgba(84,107,115,.3) 95%);padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.buy h3{font:400 20px "Noto Sans KR",sans-serif;color:#fff}
-.buy .acts{display:flex;align-items:center;gap:6px;background:#000;padding:2px 2px 2px 0;border-radius:2px}
-.buy .acts .pr{height:32px}
-.close{float:right;background:transparent;color:#fff;font-size:26px;line-height:1}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--dim);font-size:12px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .cs{color:var(--dim)}
 
-/* footer */
-footer{margin-top:70px;background:#0e1512;padding:30px 0 40px;font-size:12px;color:#9aa89f}
-footer .w{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
-footer .brand b{font-size:18px}
-footer p{flex:1;min-width:260px}
-footer .fl{display:flex;gap:16px;margin-top:10px}
-footer .fl a{color:#c6d4df}
-footer .fl a:hover{color:#fff}
+/* case study modal */
+.modal{position:fixed;inset:0;z-index:100;background:#030912e6;backdrop-filter:blur(6px);display:none;overflow-y:auto;padding:32px 20px}
+.modal.on{display:block}
+.case{width:min(1180px,100%);margin:0 auto;background:var(--line2);padding:1px;clip-path:var(--cut)}
+.case>.in{clip-path:var(--cut);background:var(--navy2)}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.ch .cs{flex:1}
+.x{width:36px;height:36px;border:1px solid var(--line2);background:transparent;color:var(--txt);font-size:20px;cursor:pointer;clip-path:var(--cut-s)}
+.x:hover{background:var(--amber);color:var(--navy)}
+.cb{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;padding:24px 22px 28px}
+.viewer{position:relative;background:#000;aspect-ratio:16/9;clip-path:var(--cut);overflow:hidden}
+.viewer img{width:100%;height:100%;object-fit:contain}
+.viewer .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:56px;border:1px solid var(--line2);background:#07111fcc;color:var(--txt);font-size:20px;cursor:pointer}
+.viewer .nav:hover{background:var(--amber);color:var(--navy)}
+.viewer .nav.l{left:10px}.viewer .nav.r{right:10px}
+.viewer .cnt{position:absolute;right:12px;bottom:10px;font-family:var(--mono);font-size:11px;color:var(--mut);background:#07111fcc;padding:2px 8px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px;margin-top:8px}
+.thumbs button{aspect-ratio:16/9;border:1px solid var(--line);background-size:cover;background-position:center;cursor:pointer;opacity:.55;transition:opacity .15s}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--amber)}
+.info h2{font-size:30px;font-weight:800;line-height:1.2;margin:6px 0 4px}
+.info .en{font-family:var(--hud);font-size:13px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.info .sum{color:#c9d7e4;font-size:15px;margin:16px 0;word-break:keep-all}
+.mets{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-bottom:18px}
+.mets div{padding:12px 14px;border-right:1px solid var(--line)}
+.mets div:last-child{border-right:0}
+.mets b{font-family:var(--hud);font-size:24px;font-weight:700;color:var(--amber);display:block;line-height:1.1}
+.mets span{font-size:12px;color:var(--mut)}
+.blk{margin-bottom:16px}
+.blk .cs{display:block;margin-bottom:8px;color:var(--dim)}
+.blk ul{list-style:none;display:grid;gap:8px}
+.blk li{position:relative;padding-left:18px;font-size:14px;color:#c9d7e4;word-break:keep-all}
+.blk li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:2px;background:var(--amber)}
+.blk .role{font-size:14px;color:#c9d7e4}
+.titles{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:13px}
+.titles span{color:var(--mut);display:flex;gap:8px}
+.titles span i{font-style:normal;font-family:var(--mono);color:var(--dim);font-size:11px;padding-top:2px}
+.access{display:flex;align-items:center;gap:10px;border:1px dashed var(--line2);padding:10px 12px;font-size:13px;color:var(--mut)}
+.access .ic{color:var(--amber);width:20px;height:20px}
+.access b{font-family:var(--hud);letter-spacing:.14em;color:var(--txt);font-size:12px}
 
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rv.in-view{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.screen .sl{transition:none}}
+
+@media (max-width:1020px){
+  .hero .w,.eng,.cur,.cb{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.big{grid-column:span 2;grid-row:auto}
+  .card.big .th{aspect-ratio:16/9;min-height:0}
+  .prof>.in{grid-template-columns:140px 1fr}
+  .caps{grid-column:1/-1}
+  nav{display:none}
+}
+@media (max-width:640px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .card.big{grid-column:auto}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(3){padding-left:0}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+  .prof>.in{grid-template-columns:minmax(0,1fr);padding:22px}
+  .av{width:120px}
+  .cap{grid-template-columns:24px 1fr}.cap span{grid-column:2}
+  .log .hide-s{display:none}
+  .titles{grid-template-columns:1fr}
+  .status{display:none}
+  .modal{padding:0}
+  .mets b{font-size:20px}
+}
 </style>
 </head>
 <body>
 
-<div class="top">
+<header>
   <div class="w">
-    <a class="brand" href="#">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0e1512" stroke="#f2b84b" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#f2b84b" stroke-width="8" stroke-linecap="round"/><path d="M24 70c8-7 16-7 24 0s16 7 28 0" fill="none" stroke="#f2b84b" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="32" r="8" fill="#f2b84b"/></svg>
+    <a class="brand" href="#top" aria-label="ESTEAM 처음으로">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#07111f" stroke="#ffa21f" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#ffa21f" stroke-width="8" stroke-linecap="round"/><path d="M24 70c8-7 16-7 24 0s16 7 28 0" fill="none" stroke="#3fd8ff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="32" r="8" fill="#ffa21f"/></svg>
       <span><b>ESTEAM</b><small>EAST SEA TEAM</small></span>
     </a>
-    <nav class="mainnav">
-      <a class="on" href="#">작업물</a><a href="#profile">소개</a><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a>
+    <nav aria-label="섹션">
+      <a href="#works"><i>01</i>WORKS</a>
+      <a href="#engine"><i>02</i>ENGINE LOG</a>
+      <a href="#curriculum"><i>03</i>CURRICULUM</a>
+      <a href="#profile"><i>04</i>PROFILE</a>
     </nav>
-    <div class="acct">
-      <a class="install" href="#featured">작업물 보기</a>
-      <a class="me" href="#profile"><img src="https://github.com/jes79.png" alt=""><span><b>jes79</b><i>Game · AI · Tech Art</i></span></a>
+    <div class="sys">
+      <span class="status">SYS ONLINE</span>
+      <a class="gh" href="https://github.com/jes79" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g data-i="github"></g></svg>GITHUB</a>
     </div>
   </div>
-</div>
+</header>
 
-<main class="w">
-  <div class="storenav">
-    <a class="keep" href="#featured">대표 작업물</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#profile">소개</a>
-    <label class="search"><input id="q" placeholder="작업물 검색" aria-label="작업물 검색"><i>⌕</i></label>
+<main id="top">
+  <div class="hero">
+    <div class="w">
+      <div class="rv">
+        <span class="cs am">EAST SEA TEAM // PORTFOLIO 2026</span>
+        <h1>기획부터 빌드까지,<br><em>플레이되는 결과물</em>로<br>보여 줍니다.</h1>
+        <p class="lead">Unity와 Unreal Engine으로 게임과 엔진 예제를 만들고, 셰이더와 연출을 다듬습니다. 그 제작 과정을 1,400시간짜리 게임 개발 과정으로 설계해 가르칩니다.</p>
+        <div class="roles"><span>GAME DEVELOPER</span><span>TECHNICAL ARTIST</span><span>CURRICULUM DESIGNER</span></div>
+        <div class="stats">
+          <div><b>18</b><span>Genre Remakes</span></div>
+          <div><b>369</b><span>Engine Demos</span></div>
+          <div><b>40</b><span>UI FX Scenes</span></div>
+          <div><b>1,400<small>h</small></b><span>Curriculum</span></div>
+        </div>
+      </div>
+      <div class="heroart rv">
+        <span class="corner tl"></span><span class="corner br"></span>
+        <div class="screen" id="heroScreen" role="button" tabindex="0" aria-label="대표 작업 자세히 보기">
+          <div class="in" id="heroIn"><div class="scan"></div>
+            <div class="hudl"><span></span><span class="tagbox" id="heroEng"></span></div>
+            <div class="cap"><div><span class="tagbox am" id="heroTag" style="display:inline-block;margin-bottom:8px"></span><h3 id="heroT"></h3><p id="heroD"></p></div><span class="go">VIEW CASE ›</span></div>
+          </div>
+        </div>
+        <div class="pips" id="heroPips"></div>
+      </div>
+    </div>
   </div>
 
-  <section class="intro" aria-labelledby="intro-title">
-    <div class="eyebrow">PORTFOLIO / EAST SEA TEAM</div>
-    <h1 id="intro-title">만든 것을 보여 주고,<br><span>다음 작업으로 이어갑니다.</span></h1>
-    <p>아케이드 게임과 모바일 게임, 셰이더와 엔진 실험까지. 직접 만들고 다듬은 작업물을 모았습니다.</p>
-    <div class="meta"><span><b>대표 장르</b> 아케이드 · 모바일</span><span><b>주요 도구</b> Unity · Unreal Engine</span><span><b>공개 기록</b> GitHub</span></div>
+  <section id="works">
+    <div class="w">
+      <div class="sh rv"><div><span class="cs">Section 01 // Works</span><h2>대표 작업</h2></div><span class="bar"></span><p>카드를 누르면 개요 · 역할 · 핵심 구현 · 수치를 볼 수 있습니다.</p></div>
+      <div class="filters rv" id="filters" role="tablist"></div>
+      <div class="grid" id="grid"></div>
+    </div>
   </section>
 
-  <div class="sh" id="featured"><h2>대표 작업물</h2><span class="section-note">GenreArcade부터 순서대로</span></div>
-  <div class="feat" id="feat"></div>
-  <div class="dots" id="dots"></div>
-
-  <div class="sh" id="cats"><h2>분야별 작업</h2></div>
-  <div class="cats" id="catGrid"></div>
-
-  <div class="tablist" id="list">
-    <div>
-      <div class="tabs" id="tabs">
-        <button class="on" data-t="new">전체 작업물</button>
-      </div>
-      <div class="rows" id="rows"></div>
-      <div class="empty" id="empty">검색 결과가 없습니다. 🌊</div>
-    </div>
-    <aside class="preview" id="preview"></aside>
-  </div>
-
-  <div class="sh" id="profile"><h2>만든 사람</h2><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub에서 보기</a></div>
-  <section class="profile">
-    <div class="av"><img src="https://github.com/jes79.png" alt="Dylan Jeong 아바타"></div>
-    <div>
-      <div class="pname">Dylan Jeong <small>jes79 · 🇰🇷 동해 · East Sea Team</small></div>
-      <p class="psum">게임을 기획하고, 플레이 감각과 화면의 완성도를 함께 다듬습니다. Unity와 Unreal Engine으로 아이디어를 실제로 돌아가는 결과물로 만듭니다.</p>
-      <div class="badges">
-        <span class="bdg"><i>🎮</i>Game Development</span>
-        <span class="bdg"><i>🛵</i>Mobile Games</span>
-        <span class="bdg"><i>⚙️</i>Unity · Unreal</span>
-        <span class="bdg"><i>✦</i>Tech Art</span>
+  <section id="engine">
+    <div class="w">
+      <div class="sh rv"><div><span class="cs">Section 02 // Engine Log</span><h2>엔진 기록</h2></div><span class="bar"></span><p>어떤 엔진과 버전으로 무엇을 만들었는지, 저장소 기록 기준으로 정리했습니다.</p></div>
+      <div class="eng">
+        <div class="engs rv" id="engs"></div>
+        <div class="log rv"><div class="in"><table>
+          <thead><tr><th>DATE</th><th>ENGINE</th><th>PROJECT</th><th class="hide-s" style="text-align:right">RECORD</th></tr></thead>
+          <tbody id="logRows"></tbody>
+        </table></div></div>
       </div>
     </div>
-    <div class="lvl">
-      <div class="lt">Game Dev</div>
-      <div class="xp"><div></div></div>
-      <div class="xpt">작업 기록은 GitHub에서 이어집니다</div>
-      <a class="btn blue" href="https://github.com/jes79" target="_blank" rel="noopener">GitHub 작업물 보기</a>
+  </section>
+
+  <section id="curriculum">
+    <div class="w">
+      <div class="sh rv"><div><span class="cs">Section 03 // Curriculum</span><h2>AI 시대 게임 개발 과정 · 1,400시간</h2></div><span class="bar"></span><p>국비 KDT 33주 과정을 기획 · 개발 · 팀 프로젝트 · 아트 · 포트폴리오 순서로 다시 짜고, 수업 자료와 실습 프로젝트를 직접 만들었습니다.</p></div>
+      <div class="cur">
+        <div class="mods rv" id="mods"></div>
+        <div class="curside rv">
+          <div class="screen"><div class="in"><div class="sl on" style="background-image:url('img/course-m2-cover.jpg')"></div><div class="scan"></div>
+            <div class="hudl"><span class="tagbox am">M2 LAB // FPS</span><span class="tagbox">UNITY 6000.6.7f1</span></div>
+            <div class="cap"><div><h3>M2 실습 프로젝트 실제 화면</h3><p>수업에서 학생이 단계별로 완성하는 FPS 실습. 적 처치 · 승패 판정 · HUD까지.</p></div></div>
+          </div></div>
+          <div class="deliv">
+            <div><b>21<small style="font-size:.5em">일</small></b><span>M1 일별 슬라이드 · 실습지 · 강사 준비 자료</span></div>
+            <div><b>5<small style="font-size:.5em">종</small></b><span>M2 실습 프로젝트: FPS · 플랫포머 · RPG · 2인 네트워크 · VR</span></div>
+            <div><b>10<small style="font-size:.5em">문항</small></b><span>M3 팀 프로젝트 평가 기준과 팀 운영 틀</span></div>
+            <div><b>8<small style="font-size:.5em">개</small></b><span>M4 아트 서브모듈과 유닛 구성</span></div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="pstats">
-      <div><b id="sGames">6</b><span>작업물</span></div>
-      <div><b>2</b><span>대표 게임</span></div>
-      <div><b>2</b><span>사용 엔진</span></div>
-      <div><b>369</b><span>AI 예제 씬·레벨</span></div>
+  </section>
+
+  <section id="profile">
+    <div class="w">
+      <div class="sh rv"><div><span class="cs">Section 04 // Profile</span><h2>만든 사람</h2></div><span class="bar"></span></div>
+      <div class="prof rv"><div class="in">
+        <div class="av"><img src="https://github.com/jes79.png" alt="Dylan Jeong 프로필 사진" loading="lazy"></div>
+        <div>
+          <span class="cs am">OPERATOR // JES79</span>
+          <h3>Dylan Jeong</h3>
+          <div class="id">EAST SEA TEAM · KOREA</div>
+          <p class="sum">게임 개발자이자 게임 개발 강사입니다. 직접 만든 게임과 예제를 교재로 쓰고, AI 도구를 제작 과정에 넣어 짧은 기간에 플레이할 수 있는 결과물을 만드는 방식을 씁니다. 레벨 · 에셋 · 캡처를 코드로 자동 생성하는 파이프라인을 선호합니다.</p>
+          <a class="gh" href="https://github.com/jes79" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g data-i="github"></g></svg>GITHUB · JES79</a>
+        </div>
+        <div class="caps" id="caps"></div>
+      </div></div>
     </div>
   </section>
 </main>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="page" id="page"></div></div>
-
 <footer>
   <div class="w">
-    <span class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#9aa89f" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#9aa89f" stroke-width="8" stroke-linecap="round"/></svg><span><b style="color:#9aa89f">ESTEAM</b></span></span>
-    <p>© <span id="yr"></span> East Sea Team · Dylan Jeong. 작업물과 제작 과정을 기록합니다.<br>
-      ESTEAM은 개인 포트폴리오용 패러디 사이트이며 Valve Corporation 및 Steam과 관련이 없습니다.
-      <span class="fl"><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a></span>
-    </p>
+    <span class="cs">ESTEAM // EAST SEA TEAM</span>
+    <span>© <span id="yr"></span> East Sea Team · Dylan Jeong. 게임 화면은 각 프로젝트의 실제 실행 화면입니다. ESTEAM은 Valve Corporation 및 Steam과 관련이 없습니다.</span>
   </div>
 </footer>
 
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle"><div class="in" id="case"></div></div>
+</div>
+
 <script>
-const P=[
- {id:"genre",t:"GenreArcade",k:"Arcade Game",a:"#f2b84b",b:"#5a2a14",pt:"lines",img:"img/genre-cover.jpg",shots:["img/genre-td.jpg","img/genre-farm.jpg","img/genre-rhythm.jpg","img/genre-rail.jpg"],tags:["장르 모작 18선","Unity 6","2D · 3D"],c:["genre"],nolink:1,os:"🖥️ Windows · Unity",d:"장르 대표작 18개를 2~3일에 하나씩 모작한 Unity 6 프로젝트. 서바이버, 플랫포머, 카트 레이싱, 덱빌딩, 타워 디펜스, 농장 시뮬레이션까지 하나의 프레임워크로 만들었습니다.",u:"2026-10-29",rev:"비공개 저장소",feat:1},
- {id:"haru",t:"하루 배달합니다",k:"Haru Delivers",a:"#f2b84b",b:"#315c4e",pt:"rings",img:"img/haru-cover.jpg",shots:["img/haru-title.jpg","img/haru-call.jpg","img/haru-garage.jpg","img/haru-cafe.jpg"],tags:["모바일","배달","Unity"],c:["game"],nolink:1,d:"작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모으는 세로형 한 손 배달 게임.",u:"2026-11-10",rev:"개발 중",feat:1},
- {id:"uifx",t:"UI Effects Playground",k:"UI · Shader FX",a:"#7fe0c8",b:"#1f3a33",pt:"scan",img:"img/ui-cover.jpg",shots:["img/ui-dissolve.jpg","img/ui-shimmer.jpg","img/ui-glow.jpg","img/ui-skeleton.jpg"],tags:["셰이더","UI FX","Unity 6"],c:["art"],r:"UI-Effects-Playground",d:"홀로그램, 디졸브, 글리치, 액체 채움 등 게임 UI 셰이더와 연출 효과를 씬 40개로 정리한 모음.",u:"2026-11-02",rev:"공개",feat:1},
- {id:"gloss",t:"Unity AI Glossary Playground",k:"182 Scenes",a:"#38bdf8",b:"#6366f1",pt:"grid",img:"img/0415_Hologram.jpg",shots:["img/0522_VFXGraph.jpg","img/1013_GPUInstancing.jpg","img/0516_AuraBuff.jpg","img/0706_FieldOfView.jpg"],tags:["AI","URP","Unity 6"],c:["engine"],r:"Unity-AI-Glossary-Playground",d:"유니티 AI 요청 용어 182개를 각각 동작하는 예제 씬으로 구현한 Unity 6 URP 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
- {id:"unreal",t:"Unreal AI Glossary Playground",k:"187 Levels · UE 5.8",a:"#9fe3f5",b:"#17303a",pt:"grid",img:"img/unreal-0000_Hub.jpg",shots:["img/unreal-0501.jpg","img/unreal-0518.jpg","img/unreal-1001.jpg","img/unreal-0412.jpg"],tags:["AI","Unreal","C++"],c:["engine"],r:"Unreal-AI-Glossary-Playground",d:"언리얼 AI 요청 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
- {id:"shader",t:"Shader StartUp",k:"Shader",a:"#f2b84b",b:"#5c3d12",pt:"rings",img:"img/shader-cover.jpg",shots:["img/shader-sil.jpg","img/shader-sunset.jpg","img/shader-dissolve.jpg","img/shader-robot.jpg"],tags:["셰이더","Unity"],c:["art"],r:"ShaderStartUp_fin",d:"물 표면, 불, 실루엣, 디졸브까지 셰이더를 단계별로 직접 구현한 Unity 실습 프로젝트.",u:"2026-10-07",rev:"공개",feat:1},
- {id:"blender",t:"Blender Tutorial Course",k:"Blender · Character Modeling",a:"#f59e0b",b:"#1e3a8a",pt:"rings",img:"img/blender-34.jpg",shots:["img/blender-front.jpg","img/blender-side.jpg","img/blender-back.jpg","img/blender-clay.jpg"],tags:["Blender","캐릭터 모델링","교안"],c:["blender"],nolink:1,os:"🧊 Blender 5.2 · 교안",d:"치비 캐릭터 베이스 메시를 단계별로 따라 만드는 Blender 모델링 교안. 슬라이더 실습과 2주 커리큘럼으로 구성했고, 이미지는 직접 만든 캐릭터를 렌더한 것입니다.",u:"2026-11-16",rev:"제작 중",feat:1},
- {id:"m1",t:"M1 · 기획",k:"164h · 21일",a:"#f2b84b",b:"#3a2a0c",pt:"lines",img:"img/course-m1.jpg",tags:["교안","M1 기획","164시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"콘텐츠 레벨 디자인 80h, 시스템 기획 50h, 메타버스 게임 플랫폼 32h로 21일 교안을 짰습니다. 일마다 슬라이드, 실습지, 강사 준비 자료를 만들었습니다.",u:"2026-12-01",rev:"제작 중"},
- {id:"m2",t:"M2 · 개발",k:"400h · 5개 서브모듈",a:"#38bdf8",b:"#0c2a3a",pt:"grid",img:"img/course-m2-cover.jpg",shots:["img/course-m2.jpg","img/course-m2-a32-after.jpg","img/course-m2-a34-lose.jpg","img/course-m2-a32-before.jpg"],tags:["교안","M2 개발","400시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"엔진 기초 120h, 게임 프로그래밍 168h, 그래픽 40h, 서버·네트워크 32h, VR·마무리 40h. FPS, 플랫포머, RPG, 2인 네트워크, VR 실습 프로젝트를 직접 만들어 수업에 씁니다.",u:"2026-11-27",rev:"제작 중",feat:1},
- {id:"m3",t:"M3 · 팀 프로젝트 VR",k:"225h",a:"#10b981",b:"#0a2e22",pt:"scan",img:"img/course-m3.jpg",tags:["교안","M3 팀 프로젝트","225시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"HMD 실습 17h, VR 팀별 프로젝트 200h, 취업 특강 8h. 팀 운영 틀과 평가 기준을 정리한 지도까지 마쳤고, 날별 교안은 다음 단계입니다.",u:"2026-11-26",rev:"설계 중"},
- {id:"m4",t:"M4 · 아트",k:"390h · 8개 서브모듈",a:"#e11d48",b:"#3a0c1a",pt:"dots",img:"img/course-m4.jpg",tags:["교안","M4 아트","390시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"2D 컨셉, 픽셀 아트, 3D 모델링·텍스처·애니메이션, AI 아트 활용, 스타일 통일까지 8개 서브모듈의 시수와 유닛을 설계했습니다.",u:"2026-11-20",rev:"설계 중"}
+const ICON={
+ frame:'<path d="M5 1.5H19L22.5 5V19L19 22.5H5L1.5 19V5Z" opacity=".55"/>',
+ arcade:'<path d="M6 14h12v4H6zM12 14V9M10 7l2-2 2 2-2 2zM15 16h.1M8 16h2"/>',
+ cube:'<path d="M12 6l6 3v6l-6 3-6-3V9ZM6 9l6 3 6-3M12 12v6"/>',
+ spark:'<path d="M12 5l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM18 5v2M17 6h2"/>',
+ training:'<path d="M5 9l7-3 7 3-7 3zM8 11v4l4 2 4-2v-4M19 9v6M6 17h4M14 17h4"/>',
+ monitor:'<path d="M5 6h14v10H5zM12 16v3M8 19h8M5 13h14"/>',
+ github:'<path d="M8 6l4 2 4-2 2 5-1 5-3 2v2M10 20v-2l-3-2-1-5zM9 12h.1M15 12h.1M5 17l3 1"/>',
+ chart:'<path d="M6 6v12h12M9 15v-4M13 15V8M17 15v-6"/>',
+ robot:'<path d="M6 8h12v10H6zM12 5v3M9 11v2M15 11v2M9 15h6M4 11v4M20 11v4"/>',
+ lock:'<path d="M7 11h10v7H7ZM9 11V8a3 3 0 0 1 6 0v3M12 14v2"/>',
+ tools:'<path d="M7 6l4 4-2 2-4-4v4l3 2 8 5 3-3-5-8-2-3h-4l4 4"/>'
+};
+const icon=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g>${ICON.frame}${ICON[n]}</g></svg>`;
+document.querySelectorAll("g[data-i]").forEach(g=>g.innerHTML=ICON.frame+ICON[g.dataset.i]);
+
+const CAT={game:"GAME",engine:"ENGINE",art:"TECH ART",tool:"TOOL",edu:"CURRICULUM"};
+const W=[
+ {id:"genre",n:"W-01",cat:"game",big:1,t:"GenreArcade",en:"18 Genre Remakes · Unity 6",eng:"UNITY 6000.6",
+  img:"img/ga-07.jpg",hero:"img/ga-14.jpg",
+  d:"장르 대표작 18편의 핵심 재미를 한 편씩 다시 만든 Unity 6 프로젝트. 하나의 공통 프레임워크 위에 서바이버부터 소울라이크 보스전까지 얹었습니다.",
+  goal:"장르마다 무엇이 재미의 핵심인지 플레이 가능한 형태로 빠르게 재현하고, 기획 수업의 비교 시연 자료로 씁니다.",
+  m:["18","GAMES"],chips:["Unity 6","C#","URP","2D · 3D"],
+  gal:["img/ga-all.jpg","img/ga-14.jpg","img/ga-07.jpg","img/ga-09.jpg","img/ga-04.jpg","img/ga-08.jpg","img/ga-12.jpg","img/ga-15.jpg","img/ga-02.jpg","img/ga-13.jpg","img/ga-10.jpg","img/ga-01.jpg","img/ga-17.jpg"],
+  mets:[["18","편 장르 모작"],["1","통합 Windows 빌드"],["9 · 8 · 1","2D · 3D · 2.5D"]],
+  role:"기획 · 게임플레이 프로그래밍 · 공통 프레임워크 설계 · 빌드",
+  hi:["공통 프레임워크(Services · EventBus · Fx · Sound · 입력 · 세션)를 먼저 만들고, 게임마다 별도 어셈블리로 분리해 서로 영향을 주지 않게 구성",
+      "스토리 · 대사 · 카메라 연출은 코드가 아닌 ScenarioAsset 데이터로 관리",
+      "서드파티 패키지 없이 Unity 기본 기능만 쓰고, 프레임당 할당 금지와 생성 오브젝트 풀링을 공통 규칙으로 적용",
+      "18편을 하나의 Windows 빌드로 묶고, 실행 인자로 원하는 게임을 바로 시작"],
+  titles:[["Survivor Knight","서바이버 액션"],["Star Wing","레일 슈팅"],["Summit Dash","플랫포머"],["Underworld Run","액션 로그라이크"],["Melon Merge","머지 퍼즐"],["Spire Deck","덱빌딩"],["Turbo Kart","카트 레이싱"],["Kingdom Defense","타워 디펜스"],["Monster Battle","턴제 몬스터 RPG"],["Danmaku Spell","탄막 슈팅"],["Ash Boss","소울라이크 보스전"],["Harvest Valley","농장 시뮬레이션"],["Elemental Fantasy","오픈필드 액션 RPG"],["Neon Strike","히어로 슈터"],["Beat Rush","리듬"],["Cold Hallway","1인칭 호러"],["Hollow Deeps","메트로배니아"],["Island Town","마을 꾸미기"]]},
+ {id:"unreal",n:"W-02",cat:"engine",t:"Unreal AI Glossary",en:"187 Levels · UE 5.8 C++",eng:"UNREAL 5.8",
+  img:"img/unreal-0501.jpg",hero:"img/unreal-0518.jpg",
+  d:"게임 개발 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트. 레벨과 에셋을 모두 코드로 생성합니다.",
+  goal:"용어만으로는 전달되지 않는 엔진 기능을 켜고 끄며 비교하는 레벨로 만들어, AI에게 정확하게 요청하는 법을 가르칩니다.",
+  m:["187","LEVELS"],chips:["UE 5.8","C++","Niagara","GAS"],
+  gal:["img/unreal-0000_Hub.jpg","img/unreal-0501.jpg","img/unreal-0518.jpg","img/unreal-0503.jpg","img/unreal-0211.jpg","img/unreal-1001.jpg","img/unreal-1007.jpg","img/unreal-0412.jpg","img/unreal-0404.jpg","img/unreal-1012.jpg","img/unreal-1018.jpg","img/unreal-0703.jpg","img/unreal-0609.jpg"],
+  mets:[["187","예제 레벨"],["11","분야"],["0","손으로 만든 레벨"]],
+  role:"C++ 프레임워크 · 레벨/에셋 생성 빌더 · 강의 모드 설계",
+  hi:["레벨 · 머티리얼 · Niagara · 사운드 · Behavior Tree · StateTree · Level Sequence를 C++ 빌더가 생성",
+      "Lumen · Nanite · Enhanced Input · GAS · PCG · MetaSounds · Chaos Destruction 등 엔진 기능을 레벨 단위로 비교 시연",
+      "에디터 전용 기능이 필요한 14개는 Motion Matching 포즈 DB, World Partition 스트리밍 규칙 등으로 직접 구현",
+      "강의 모드: 단계별 설명 오버레이, 프레젠터 리모컨 대응, 레벨 간 진행 유지"]},
+ {id:"unity",n:"W-03",cat:"engine",t:"Unity AI Glossary",en:"182 Scenes · Unity 6 URP",eng:"UNITY 6000.6",
+  img:"img/0415_Hologram.jpg",hero:"img/0522_VFXGraph.jpg",
+  d:"Unity 용어 182개를 켜기/끄기 비교가 되는 예제 씬으로 만든 Unity 6 URP 프로젝트. 씬 · 텍스처 · 사운드까지 에디터 스크립트로 생성합니다.",
+  goal:"AI에게 기능을 요청할 때 필요한 용어 182개를, 바로 실행해 차이를 확인할 수 있는 씬으로 만듭니다.",
+  m:["182","SCENES"],chips:["Unity 6","URP 17.6","HLSL","VFX"],
+  gal:["img/unity-0000_Hub.jpg","img/0415_Hologram.jpg","img/0522_VFXGraph.jpg","img/unity-0501_ParticleSystem.jpg","img/0516_AuraBuff.jpg","img/1013_GPUInstancing.jpg","img/unity-0615_Minimap.jpg","img/0706_FieldOfView.jpg","img/unity-0711_AStar.jpg"],
+  mets:[["182","예제 씬"],["163","런타임 데모"],["11","분야"]],
+  role:"씬 빌더 · 데모 스크립트 · 셰이더 · 검증 도구",
+  hi:["Build All Scenes 한 번으로 씬 · 머티리얼 · 생성 에셋 전체를 다시 만들고 Build Settings까지 등록",
+      "셰이더 컴파일 오류 · Missing Script · 분홍 머티리얼을 잡는 일괄 검증 도구",
+      "자동 스크린샷 플레이어로 문서 이미지를 생성하고, 정보 패널이 데모를 가리는지 자동 점검",
+      "GPU 입자 5만 개 포탈, GPU Instancing 나무 1,000그루, A* 길찾기 등 기능별 실측 데모"]},
+ {id:"haru",n:"W-04",cat:"game",t:"하루 배달합니다",en:"Haru Delivers · Mobile",eng:"UNITY 6000.6",
+  img:"img/haru-cover.jpg",hero:"img/haru-cover.jpg",
+  d:"작은 카페를 열려는 하루가 한 집씩 배달하며 창업자금을 모으는 안드로이드용 세로 한 손 반방치 배달 게임.",
+  goal:"짧게 켜서 한 손으로 즐기는 모바일 게임에서, 직접 배달하는 손맛과 켜 두기만 해도 쌓이는 보상을 함께 설계합니다.",
+  m:["6","CAFE STAGES"],chips:["Unity 6","Android","2D","UI/UX"],
+  gal:["img/haru-cover.jpg","img/haru-title.jpg","img/haru-call.jpg","img/haru-map.jpg","img/haru-packer.jpg","img/haru-garage.jpg","img/haru-towns.jpg","img/haru-cafe.jpg"],
+  mets:[["6단계","카페 창업 성장"],["10명","단골 손님 도감"],["8시간","오프라인 수익"]],
+  role:"게임 기획 · 클라이언트 프로그래밍 · UI 설계 · 수익 모델 설계",
+  hi:["배달 앱 같은 콜 창: 자동 배차(완전 방치)와 일반 배차(직접 배달) 전환, 밀어서 수락, 묶음 콜과 집 순서 보너스",
+      "공동현관 비밀번호, 배달 요청 퍼즐, 문 앞 사진 등 짧은 손맛 이벤트",
+      "창업자금이 쌓일 때마다 가게가 한 단계씩 완성되는 6단계 카페 성장과 개업 카드",
+      "보상형 광고와 광고 제거 구매만 쓰는 비강제 수익 모델"]},
+ {id:"uifx",n:"W-05",cat:"art",t:"UI Effects Playground",en:"40 UI Motion & Shader Scenes",eng:"UNITY 6 URP",
+  img:"img/ui-cover.jpg",hero:"img/ui-cover.jpg",
+  d:"게임 UI 연출 40가지를 씬 하나씩으로 만든 모음. 애니메이션 22종은 DOTween으로, 셰이더 18종은 커스텀 UI 셰이더로 구현했습니다.",
+  goal:"게임 UI에 자주 쓰는 연출을 씬 단위 레시피로 정리해, 다른 프로젝트에 바로 옮겨 쓸 수 있게 합니다.",
+  m:["40","SCENES"],chips:["Unity 6","Shader Graph","HLSL","DOTween"],
+  gal:["img/ui-cover.jpg","img/ui-dissolve.jpg","img/ui-shimmer.jpg","img/ui-glow.jpg","img/ui-skeleton.jpg"],
+  mets:[["22","모션 연출"],["18","UI 셰이더"],["40","데모 씬"]],
+  role:"UI 셰이더 · 연출 스크립트 · 씬 빌더",
+  hi:["홀로그램 스캔라인, 디졸브, 글리치, 액체 채움, 유리 굴절, 크로매틱 애버레이션 등 UI 전용 셰이더",
+      "셰이더 파라미터를 DOTween으로 트윈하는 제어 스크립트 구조로 연출과 셰이더를 분리",
+      "20번 이후 씬은 에디터 스크립트로 다시 만들 수 있고, 데모용 이미지도 코드로 생성"]},
+ {id:"companion",n:"W-06",cat:"tool",t:"강의 동반자",en:"Lecture Companion · Desktop App",eng:"UNITY 6000.6",
+  img:"img/comp-break.jpg",hero:"img/comp-break.jpg",
+  d:"수업 중 화면 위를 걸어 다니다 쉬는 시간과 점심을 알려 주는 Unity 데스크톱 앱. 오리지널 마스코트 3종을 고를 수 있고, 강의실 화면에 띄워 두는 용도로 만들었습니다.",
+  goal:"강사가 시계를 보지 않아도 쉬는 시간 · 점심이 자연스럽게 안내되게 합니다.",
+  m:["3","SKINS"],chips:["Unity 6","Windows","Desktop","Pixel Anim"],
+  gal:["img/comp-break.jpg","img/comp-mascot.jpg","img/comp-kitten.jpg","img/comp-panel.jpg"],
+  mets:[["3종","오리지널 마스코트"],["21","포즈 애니메이션"],["Win64","데스크톱 빌드"]],
+  role:"기획 · Unity 데스크톱 클라이언트 · 캐릭터 애니메이션 · 배포 검증",
+  hi:["투명 창 위 마스코트가 작업 표시줄을 걷고, 쉬는 시간 · 점심에는 큰 그림과 알림으로 전환",
+      "첫 수업 시각 · 수업/휴식 분 · 교시 · 점심을 설정하는 시간표 관리 창",
+      "걷기 · 하품 · 털 고르기 등 포즈 21종을 크기별 스프라이트로 제작",
+      "검증을 통과한 빌드만 실행되도록 EXE/DLL 해시를 확인하는 배포 구조"]},
+ {id:"shader",n:"W-07",cat:"art",t:"Shader StartUp",en:"Shader Fundamentals · ShaderLab",eng:"UNITY 6000.6",
+  img:"img/shader-cover.jpg",hero:"img/shader-cover.jpg",
+  d:"물 표면, 불, 실루엣, 디졸브, 버텍스 컬러 마스크까지 셰이더를 단계별로 직접 작성한 실습 프로젝트.",
+  goal:"노드 없이 코드로 셰이더를 쓰며 UV · 노멀 · 라이팅 같은 렌더링 기초를 손에 익힙니다.",
+  m:["13","SHADER SCENES"],chips:["ShaderLab","HLSL","Surface Shader"],
+  gal:["img/shader-cover.jpg","img/shader-sil.jpg","img/shader-sunset.jpg","img/shader-dissolve.jpg","img/shader-robot.jpg"],
+  mets:[["13","실습 씬"],["Lerp · UV","기초부터"],["Water","최종 실습"]],
+  role:"셰이더 작성 · 실습 단계 설계",
+  hi:["텍스처 Lerp, UV 흐름, 노이즈 기반 불꽃, 버텍스 컬러 마스크 순서로 쌓아 올린 단계형 구성",
+      "노멀 맵 두 장을 흘려 만든 물 표면과 반사로 마무리",
+      "MatCap · 림 라이트 · 디졸브를 캐릭터 모델에 적용해 비교"]},
+ {id:"course",n:"W-08",cat:"edu",t:"AI 시대 게임 개발 과정",en:"1,400h Curriculum Design",eng:"UNITY · AI",
+  img:"img/course-m2-cover.jpg",hero:"img/course-m2-cover.jpg",
+  d:"33주 1,400시간 국비 과정을 AI 도구를 쓰는 제작 흐름에 맞춰 다시 설계했습니다. 일별 수업 자료와 실습 프로젝트를 직접 만듭니다.",
+  goal:"AI 도구를 쓰는 제작 흐름에 맞춰, 수료할 때 학생마다 포트폴리오가 남는 과정을 만듭니다.",
+  m:["1,400","HOURS"],chips:["교육 설계","Unity","AI 활용"],
+  gal:["img/course-m2-cover.jpg","img/course-m2-a32-after.jpg","img/course-m2-a34-lose.jpg"],
+  mets:[["1,400h","전체 과정"],["5종","M2 실습 게임"],["21일","M1 일별 자료"]],
+  role:"과정 설계 · 교안 · 실습 프로젝트 제작 · 평가 기준 설계",
+  hi:["기획(M1) → 개발(M2) → 팀 프로젝트 · VR(M3) → 아트(M4) → 팀 프로젝트 2 · 포트폴리오(M5) 순서로 공식 과목 시수에 맞춰 재구성",
+      "M1 21일치 슬라이드 · 실습지 · 강사 준비 자료",
+      "M2 실습 게임 5종(FPS · 플랫포머 · RPG · 2인 네트워크 · VR)을 시작판과 완성판으로 제작",
+      "M3 팀 프로젝트 평가 10문항을 Git 기록 · 기획서 · 시연 증거와 연결"],
+  link:"#curriculum"}
 ];
+
+const MODS=[
+ {k:"M1",t:"기획",h:164,c:"#ffa21f",d:"콘텐츠 레벨 디자인 · 시스템 기획 · 메타버스 게임 플랫폼",p:[80,50,32,2]},
+ {k:"M2",t:"개발",h:400,c:"#3fd8ff",d:"엔진 기초 · 게임 프로그래밍 · 그래픽 · 서버/네트워크 · VR",p:[120,168,40,32,40]},
+ {k:"M3",t:"팀 프로젝트 · VR",h:225,c:"#2fd6b5",d:"HMD 실습 · VR 팀별 프로젝트 · 취업 특강",p:[17,200,8]},
+ {k:"M4",t:"아트",h:390,c:"#ff4b6e",d:"2D 컨셉 · 픽셀 아트 · 3D 모델링/텍스처/애니메이션 · AI 아트 · 스타일 통일",p:[40,80,40,70,40,40,50,30]},
+ {k:"M5",t:"팀 프로젝트 2 · 포트폴리오",h:221,c:"#b07cff",d:"에셋 확정 · 제작 스프린트 · 포트폴리오 패키징 · 출시 · 발표",p:[20,100,60,40]}
+];
+
+const LOG=[
+ ["2026-11-27","un","Unity 6000.6.7f1 · URP","M2 실습 프로젝트","FPS · 플랫포머 · RPG · 2인 네트워크 · VR","5 LABS","course"],
+ ["2026-11-21","un","Unity 6000.6.7f1 · Win64","강의 동반자","투명 데스크톱 창 · 해시 검증 배포","3 SKINS","companion"],
+ ["2026-11-13","un","Unity 6000.6.7f1 · Android","하루 배달합니다","세로 모바일 · 카페 창업 성장","6 STAGES","haru"],
+ ["2026-11-02","un","Unity 6000.6 · URP","UI Effects Playground","Shader Graph · HLSL · DOTween","40 SCENES","uifx"],
+ ["2026-10-29","un","Unity 6000.6.4f1","GenreArcade","장르 모작 프레임워크 · Windows 빌드","18 GAMES","genre"],
+ ["2026-10-29","hd","Unity 6000.6 · HDRP 17.6","HDRP Study","시네마틱 연출 · Cinemachine · Timeline · Recorder","CINEMATIC",null],
+ ["2026-10-29","un","Unity 6000.6.7f1 · URP","AI Skills Lab","AI 코딩 플러그인 사용 전후 비교 예제","LAB",null],
+ ["2026-10-28","ue","Unreal Engine 5.8 · C++","Unreal AI Glossary","Lumen · Nanite · Niagara · GAS · PCG","187 LEVELS","unreal"],
+ ["2026-10-28","un","Unity 6000.6.4f1 · URP 17.6","Unity AI Glossary","VFX Graph · Cinemachine · AI Navigation","182 SCENES","unity"],
+ ["2026-10-28","un","Unity · URP","SemiReal Ink Character Shader","세미리얼 + 먹 아웃라인 · 피부 SSS · 재질 판별","SHADER",null],
+ ["2026-10-18","un","Unity 6 · NGO 2.13","Network Lesson","Netcode 접속 · 예측 · 보정 · Relay","NETCODE",null],
+ ["2026-10-07","un","Unity 6000.6.0f1","Shader StartUp","ShaderLab · Surface Shader","13 SCENES","shader"],
+ ["2026-10-06","un","Unity 6.3 · URP","Cyberpunk BG Template","사이버펑크 배경 제작 템플릿","TEMPLATE",null]
+];
+
+const ENG=[
+ {t:"UNITY 6",n:12,u:"PROJECTS",p:"6000.6.x · URP · HDRP · Android · Win64. 게임, 예제, 셰이더, 데스크톱 앱, 네트워크.",c:"var(--cyan)",w:92},
+ {t:"UNREAL 5.8",n:1,u:"PROJECT",p:"C++ · 187 레벨 · 에셋 코드 생성. Lumen · Nanite · Niagara · GAS · PCG.",c:"var(--amber)",w:40},
+ {t:"LANGUAGES",n:4,u:"",p:"C# · C++ · HLSL/ShaderLab · Python(빌드 · 캡처 자동화)",c:"var(--teal)",w:60}
+];
+
+const CAPS=[
+ ["arcade","GAMEPLAY","Unity C# 2D · 3D · 모바일, 장르별 핵심 루프 구현, 풀링 · 이벤트 기반 구조"],
+ ["cube","ENGINE","Unreal 5 C++, GAS · StateTree · Niagara · PCG, 에디터 빌더와 커맨드렛"],
+ ["spark","TECH ART","HLSL · Shader Graph · URP/HDRP, UI 셰이더, VFX · 포스트 프로세싱"],
+ ["robot","PIPELINE","AI 활용 제작, 씬 · 에셋 · 스크린샷 자동 생성, 배치 빌드 · 검증"],
+ ["training","EDUCATION","1,400시간 과정 설계, 실습 프로젝트 · 평가 기준 · 강의 도구 제작"]
+];
+
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const art=(p,cls="")=>p.img
-  ?`<div class="art img ${cls}" style="background-image:url('${p.img}')"><span class="ttl">${esc(p.t)}</span></div>`
-  :`<div class="art type ${cls}" data-p="${p.pt}" style="--a:${p.a};--b:${p.b}"><span class="k">${esc(p.k)}</span><span class="m">ESTEAM</span><span class="n">${esc(p.t)}</span></div>`;
-const price=p=>`<div class="pr"><span class="free">${p&&p.nolink?"준비 중":"공개 링크"}</span></div>`;
-const url=p=>p.live||`https://github.com/jes79/${p.r}`;
-const fmt=d=>{const [y,m,dd]=d.split("-");return `${y}년 ${+m}월 ${+dd}일`};
 
-// featured carousel
-const F=P.filter(p=>p.feat);let fi=0,timer;
-$("#feat").innerHTML=F.map((p,i)=>`<div class="cap${i?"":" on"}" data-id="${p.id}">${art(p)}
-  <div class="info"><h3>${esc(p.t)}</h3>
-  ${p.shots?`<div class="shots">${p.shots.map(s=>`<div style="background-image:url('${s}')"></div>`).join("")}</div>`:`<p class="desc">${esc(p.d)}</p>`}
-  <div class="avail">${p.nolink?"공개 준비 중":"공개 링크에서 확인"}</div>
-  <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-  <div class="price"><span class="os">${p.os||(p.nolink?"🎮 Android · Unity":p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub")}</span>${price(p)}</div></div></div>`).join("")+
-  `<button class="arrow l" aria-label="이전">‹</button><button class="arrow r" aria-label="다음">›</button>`;
-$("#dots").innerHTML=F.map((_,i)=>`<button class="${i?"":"on"}" aria-label="${i+1}번"></button>`).join("");
-function go(n){fi=(n+F.length)%F.length;document.querySelectorAll(".cap").forEach((c,i)=>c.classList.toggle("on",i===fi));document.querySelectorAll("#dots button").forEach((d,i)=>d.classList.toggle("on",i===fi));clearInterval(timer);timer=setInterval(()=>go(fi+1),6000)}
-$(".arrow.l").onclick=()=>go(fi-1);$(".arrow.r").onclick=()=>go(fi+1);
-document.querySelectorAll("#dots button").forEach((d,i)=>d.onclick=()=>go(i));go(0);
+/* hero rotator */
+const HERO=["genre","unreal","haru","unity","uifx"].map(id=>W.find(w=>w.id===id));
+const hin=$("#heroIn");
+hin.insertAdjacentHTML("afterbegin",HERO.map((w,i)=>`<div class="sl${i?"":" on"}" style="background-image:url('${w.hero}')"></div>`).join(""));
+$("#heroPips").innerHTML=HERO.map((w,i)=>`<button class="${i?"":"on"}" aria-label="${esc(w.t)}"></button>`).join("");
+let hi=0,ht;
+function hero(n){hi=(n+HERO.length)%HERO.length;const w=HERO[hi];
+  hin.querySelectorAll(".sl").forEach((s,i)=>s.classList.toggle("on",i===hi));
+  $("#heroPips").querySelectorAll("button").forEach((b,i)=>b.classList.toggle("on",i===hi));
+  $("#heroTag").textContent=`${w.n} // ${CAT[w.cat]}`;$("#heroEng").textContent=w.eng;
+  $("#heroT").textContent=w.t;$("#heroD").textContent=w.en;
+  clearTimeout(ht);ht=setTimeout(()=>hero(hi+1),5200);}
+$("#heroPips").querySelectorAll("button").forEach((b,i)=>b.onclick=e=>{e.stopPropagation();hero(i)});
+$("#heroScreen").onclick=()=>openCase(HERO[hi].id);
+$("#heroScreen").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openCase(HERO[hi].id)}};
+hero(0);
 
-// offers
-// categories
-const C=[["game","Games","게임","#f2b84b","#c2410c","grid"],["genre","Genre Remakes","장르 모작","#f97316","#7c2d12","lines"],["engine","Engine","엔진","#10b981","#0ea5e9","dots"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["blender","Blender","블렌더","#f59e0b","#1e3a8a","rings"],["course","Course","교안","#a78bfa","#4338ca","grid"]].filter(([k])=>P.some(p=>p.c.includes(k)));
-$("#catGrid").innerHTML=C.map(([k,en,n,a,b,pt])=>`<div class="catt art type" data-c="${k}" data-p="${pt}" style="--a:${a};--b:${b}"><span class="k">${en}</span><span class="n">${n}</span></div>`).join("");
+/* filters + grid */
+const cats=["all",...Object.keys(CAT).filter(k=>W.some(w=>w.cat===k))];
+let cur="all";
+$("#filters").innerHTML=cats.map(k=>`<button role="tab" data-k="${k}" aria-selected="${k==="all"}" tabindex="${k==="all"?0:-1}" class="${k==="all"?"on":""}">${k==="all"?"ALL":CAT[k]}<b>${k==="all"?W.length:W.filter(w=>w.cat===k).length}</b></button>`).join("");
+function pick(b){cur=b.dataset.k;$("#filters").querySelectorAll("button").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1});grid()}
+$("#filters").onclick=e=>{const b=e.target.closest("button");if(b)pick(b)};
+$("#filters").onkeydown=e=>{const bs=[...$("#filters").querySelectorAll("button")],i=bs.indexOf(document.activeElement);if(i<0)return;let n=null;if(e.key==="ArrowRight")n=(i+1)%bs.length;if(e.key==="ArrowLeft")n=(i-1+bs.length)%bs.length;if(e.key==="Home")n=0;if(e.key==="End")n=bs.length-1;if(n===null)return;e.preventDefault();bs[n].focus();pick(bs[n])};
+function grid(){const L=W.filter(w=>cur==="all"||w.cat===cur);
+  $("#grid").innerHTML=L.map(w=>`<article class="card${w.big&&cur==="all"?" big":""}" data-id="${w.id}" tabindex="0" role="button" aria-label="${esc(w.t)} 자세히 보기"><div class="in">
+    <div class="th"><div style="background-image:url('${w.img}')"></div><span class="tagbox">${CAT[w.cat]}</span><span class="num">${w.n}</span></div>
+    <div class="bd"><span class="en">${esc(w.en)}</span><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p>
+    <div class="ft"><div class="chips">${w.chips.map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="metric"><b>${w.m[0]}</b><span>${w.m[1]}</span></div></div></div></div></article>`).join("");}
+grid();
+$("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openCase(c.dataset.id)});
+const act=e=>e.key==="Enter"||e.key===" ";
+$("#grid").addEventListener("keydown",e=>{const c=e.target.closest(".card");if(c&&act(e)){e.preventDefault();openCase(c.dataset.id)}});
 
-// list
-let tab="new",cat=null;
-function render(){
-  const q=$("#q").value.trim().toLowerCase();
-  let L=[...P];
-  if(tab==="new")L.sort((a,b)=>b.u.localeCompare(a.u));
-  if(tab==="top")L=L.filter(p=>p.feat);
-  if(cat)L=L.filter(p=>p.c.includes(cat));
-  if(q)L=L.filter(p=>(p.t+p.tags.join(" ")+p.d).toLowerCase().includes(q));
-  $("#rows").innerHTML=L.map(p=>`<div class="row" data-id="${p.id}">${art(p,"sm")}<div class="rb"><h4>${esc(p.t)}</h4><div class="rt">${p.tags.map(esc).join(", ")} · ${fmt(p.u)}</div></div>${price(p)}</div>`).join("");
-  $("#empty").style.display=L.length?"none":"block";
-  if(L[0])show(L[0].id);else $("#preview").innerHTML="";
-}
-function show(id){const p=P.find(x=>x.id===id);
-  document.querySelectorAll(".row").forEach(r=>r.classList.toggle("on",r.dataset.id===id));
-  $("#preview").innerHTML=`<h3>${esc(p.t)}</h3><div class="rev">상태: <b>${p.rev}</b></div><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${art(p,"pv")}<p>${esc(p.d)}</p>`;}
-$("#rows").addEventListener("mouseover",e=>{const r=e.target.closest(".row");if(r)show(r.dataset.id)});
-$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;cat=null;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));render()});
-$("#q").addEventListener("input",()=>{render();});
-$("#q").addEventListener("keydown",e=>{if(e.key==="Enter")$("#list").scrollIntoView()});
-$("#catGrid").addEventListener("click",e=>{const t=e.target.closest(".catt");if(!t)return;cat=t.dataset.c;tab="all";document.querySelectorAll("#tabs button").forEach(x=>x.classList.remove("on"));render();$("#list").scrollIntoView()});
-render();
+/* engine log */
+$("#engs").innerHTML=ENG.map(e=>`<div class="ecard"><div class="in"><div class="row"><h4>${e.t}</h4><span class="n">${e.n}<small>${e.u}</small></span></div><p>${e.p}</p><div class="meter"><i style="width:${e.w}%;background:${e.c}"></i></div></div></div>`).join("");
+$("#logRows").innerHTML=LOG.map(([d,k,e,p,s,r,id])=>`<tr${id?` data-id="${id}" tabindex="0" role="button" aria-label="${esc(p)} 자세히 보기"`:""}><td class="d">${d}</td><td class="e ${k}">${esc(e)}</td><td class="p"><b>${esc(p)}</b><span>${esc(s)}</span></td><td class="r hide-s">${r}</td></tr>`).join("");
+$("#logRows").addEventListener("click",e=>{const r=e.target.closest("tr[data-id]");if(r)openCase(r.dataset.id)});
+$("#logRows").addEventListener("keydown",e=>{const r=e.target.closest("tr[data-id]");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openCase(r.dataset.id)}});
 
-// modal store page
-function openPage(id){const p=P.find(x=>x.id===id);
-  $("#page").innerHTML=`<div class="ph"><button class="close" aria-label="닫기">×</button><div class="crumb">모든 작업물 › ${esc(p.tags[0])} › ${esc(p.t)}</div><h2>${esc(p.t)}</h2></div>
-  <div class="pg">${art(p)}<div class="side">${art(p)}<p>${esc(p.d)}</p>
-    <dl><dt>상태</dt><dd>${p.rev}</dd><dt>최근 업데이트</dt><dd>${fmt(p.u)}</dd><dt>제작</dt><dd>East Sea Team (jes79)</dd><dt>공개</dt><dd>${p.nolink?"준비 중":"GitHub"}</dd></dl>
-    <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>
-  <div class="buy"><h3>${esc(p.t)}</h3><div class="acts">${price(p)}${p.nolink?`<span class="btn dark">공개 준비 중</span>`:`<a class="btn" href="${url(p)}" target="_blank" rel="noopener">${p.live?"작업물 열기":"GitHub에서 보기"}</a>`}</div></div>`;
-  $("#modal").classList.add("on");document.body.style.overflow="hidden";}
-function shut(){$("#modal").classList.remove("on");document.body.style.overflow=""}
-document.addEventListener("click",e=>{
-  const t=e.target.closest(".cap .art,.cap .info,.offer,.row");if(t){openPage((t.closest("[data-id]")).dataset.id);return}
-  if(e.target.id==="modal"||e.target.closest(".close"))shut();});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
+/* curriculum */
+$("#mods").innerHTML=MODS.map(m=>{const t=m.p.reduce((a,b)=>a+b,0);return `<div class="mod"><div class="in">
+  <span class="k" style="color:${m.c}">${m.k}</span><h4>${m.t}</h4><span class="h">${m.h}<small> H</small></span><p>${m.d}</p>
+  <div class="parts">${m.p.map((h,i)=>`<i style="flex:${h};background:${m.c};opacity:${1-i*.09}" title="${h}h"></i>`).join("")}</div></div></div>`}).join("");
 
-// wishlist
-const wish=$("#wish");
-if(wish){
-  let wished=false;try{wished=localStorage.getItem("esteam-wish")==="1"}catch(e){}
-  const paint=()=>{wish.classList.toggle("wished",wished);wish.textContent=wished?"개발 목록에 있음":"개발 목록에 추가"};paint();
-  wish.onclick=()=>{wished=!wished;try{localStorage.setItem("esteam-wish",wished?"1":"0")}catch(e){}paint()};
-}
+/* profile caps */
+$("#caps").innerHTML=CAPS.map(([i,t,d])=>`<div class="cap">${icon(i)}<b>${t}</b><span>${d}</span></div>`).join("");
 
-// counters
-$("#sGames").textContent=P.length;
+/* case study */
+let gi=0,gw=null,back=null;
+function openCase(id){const w=W.find(x=>x.id===id);if(!w)return;gw=w;gi=0;back=document.activeElement;
+  $("#case").innerHTML=`<div class="ch"><span class="cs am">${w.n} // ${CAT[w.cat]} // ${esc(w.eng)}</span><button class="x" aria-label="닫기">×</button></div>
+  <div class="cb">
+    <div><div class="viewer"><img id="vImg" alt=""><button class="nav l" aria-label="이전 이미지">‹</button><button class="nav r" aria-label="다음 이미지">›</button><span class="cnt" id="vCnt"></span></div>
+      <div class="thumbs">${w.gal.map((g,i)=>`<button data-i="${i}" style="background-image:url('${g}')" aria-label="이미지 ${i+1}"></button>`).join("")}</div>
+      ${w.titles?`<div class="blk" style="margin-top:20px"><span class="cs">TITLES // 18</span><div class="titles">${w.titles.map((t,i)=>`<span><i>${String(i+1).padStart(2,"0")}</i>${esc(t[0])} · ${esc(t[1])}</span>`).join("")}</div></div>`:""}
+    </div>
+    <div class="info">
+      <span class="en">${esc(w.en)}</span><h2 id="caseTitle">${esc(w.t)}</h2>
+      <p class="sum">${esc(w.d)}</p>
+      <div class="mets">${w.mets.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("")}</div>
+      ${w.goal?`<div class="blk"><span class="cs">GOAL</span><p class="role">${esc(w.goal)}</p></div>`:""}
+      <div class="blk"><span class="cs">ROLE</span><p class="role">${esc(w.role)}</p></div>
+      <div class="blk"><span class="cs">KEY IMPLEMENTATION</span><ul>${w.hi.map(h=>`<li>${esc(h)}</li>`).join("")}</ul></div>
+      <div class="blk"><span class="cs">STACK</span><div class="chips">${w.chips.map(c=>`<span>${esc(c)}</span>`).join("")}</div></div>
+      ${w.link?`<a class="gh" href="${w.link}" data-close>과정 구성 보기 ›</a>`:`<div class="access">${icon("lock")}<span><b>PRIVATE BUILD</b> · 소스와 빌드는 비공개입니다. 시연은 요청 시 진행합니다.</span></div>`}
+    </div>
+  </div>`;
+  show(0);
+  $("#modal").classList.add("on");$("#modal").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("#case .x").focus();}
+function show(i){const g=gw.gal;gi=(i+g.length)%g.length;$("#vImg").src=g[gi];$("#vImg").alt=`${gw.t} 화면 ${gi+1}`;$("#vCnt").textContent=`${String(gi+1).padStart(2,"0")} / ${String(g.length).padStart(2,"0")}`;
+  document.querySelectorAll(".thumbs button").forEach((b,j)=>b.classList.toggle("on",j===gi));}
+function shut(){$("#modal").classList.remove("on");$("#modal").setAttribute("aria-hidden","true");document.body.style.overflow="";if(back&&back.focus)back.focus()}
+$("#modal").addEventListener("click",e=>{
+  if(e.target.id==="modal"||e.target.closest(".x")||e.target.closest("[data-close]")){shut();return}
+  const t=e.target.closest(".thumbs button");if(t){show(+t.dataset.i);return}
+  if(e.target.closest(".nav.l"))show(gi-1);if(e.target.closest(".nav.r"))show(gi+1);});
+document.addEventListener("keydown",e=>{if(!$("#modal").classList.contains("on"))return;
+  if(e.key==="Escape")shut();if(e.key==="ArrowLeft")show(gi-1);if(e.key==="ArrowRight")show(gi+1);
+  if(e.key==="Tab"){const f=[...$("#case").querySelectorAll("button,a[href]")];const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+
+/* nav highlight + reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in-view");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const secs=["works","engine","curriculum","profile"].map(id=>document.getElementById(id));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(s=>so.observe(s));
 $("#yr").textContent=new Date().getFullYear();
 </script>
 </body>
