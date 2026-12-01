@@ -8,63 +8,50 @@
 <meta property="og:title" content="ESTEAM · 작업물 쇼케이스">
 <meta property="og:description" content="게임 개발, 테크 아트, AI 제작 실험. 최근 작업물부터 확인하세요.">
 <meta property="og:image" content="https://github.com/jes79.png">
-<meta name="theme-color" content="#171a21">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23171a21' stroke='%2366c0f4' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%2366c0f4' stroke-width='9' stroke-linecap='round'/></svg>">
+<meta name="theme-color" content="#0e1512">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%230e1512' stroke='%23f2b84b' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%23f2b84b' stroke-width='9' stroke-linecap='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@900&family=Manrope:wght@500;700;800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --top:#171a21; --bg:#1b2838; --bg2:#16202d; --panel:#0e1621; --blue:#66c0f4; --blue2:#1a9fff;
-  --text:#c7d5e0; --white:#fff; --muted:#8f98a0; --dim:#556772;
+  --top:#0e1512; --bg:#14201c; --bg2:#101a17; --panel:#0d1512; --blue:#f2b84b; --blue2:#ffd37a;
+  --text:#d8e0d9; --white:#fff; --muted:#9aa89f; --dim:#556772;
   --green:#a4d007; --green-bg:#4c6b22; --btn:#5c7e10; --btn2:#75b022;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:14px/1.6 "Noto Sans KR",Arial,sans-serif;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 500px at 50% -120px,rgba(102,192,244,.22),transparent 70%),linear-gradient(180deg,#1b2838 0,#1b2838 60%,#16202d)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 500px at 50% -120px,rgba(242,184,75,.22),transparent 70%),linear-gradient(180deg,#14201c 0,#14201c 60%,#101a17)}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0}
 .en{font-family:Manrope,"Noto Sans KR",sans-serif}
 .mono{font-family:"DM Mono",monospace}
 .w{width:min(1060px,100% - 32px);margin-inline:auto}
 .intro{margin:34px 0 42px;padding:42px 44px 38px;background:
-  linear-gradient(115deg,rgba(18,31,48,.98),rgba(12,20,31,.9) 58%,rgba(41,26,63,.92));
-  border:1px solid rgba(102,192,244,.24);box-shadow:0 18px 42px rgba(0,0,0,.22);
+  linear-gradient(115deg,rgba(20,34,29,.98),rgba(13,21,18,.9) 58%,rgba(58,42,20,.92));
+  border:1px solid rgba(242,184,75,.24);box-shadow:0 18px 42px rgba(0,0,0,.22);
   position:relative;overflow:hidden}
 .intro::after{content:"";position:absolute;right:-90px;top:-120px;width:330px;height:330px;
-  border:1px solid rgba(102,192,244,.24);border-radius:50%;box-shadow:0 0 0 28px rgba(102,192,244,.035),0 0 0 56px rgba(102,192,244,.02)}
+  border:1px solid rgba(242,184,75,.24);border-radius:50%;box-shadow:0 0 0 28px rgba(242,184,75,.035),0 0 0 56px rgba(242,184,75,.02)}
 .intro .eyebrow{font:500 11px "DM Mono",monospace;letter-spacing:.18em;color:var(--blue);text-transform:uppercase;margin-bottom:13px}
 .intro h1{max-width:720px;color:#fff;font:900 clamp(30px,5vw,58px)/1.12 "Noto Serif KR",serif;letter-spacing:-.045em;margin-bottom:16px}
 .intro h1 span{color:var(--blue)}
-.intro p{max-width:670px;color:#b8c9d8;font-size:15px;line-height:1.8}
-.intro .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;color:#8fa9bd;font:500 11px "DM Mono",monospace}
+.intro p{max-width:670px;color:#c4cfc6;font-size:15px;line-height:1.8}
+.intro .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:24px;color:#a9b8ae;font:500 11px "DM Mono",monospace}
 .intro .meta b{color:#fff;font-weight:500}
 @media(max-width:600px){.intro{padding:30px 24px 28px}.intro h1{font-size:32px}}
-.section-note{color:#9bb0c1;font-size:13px;margin-top:6px}
+.section-note{color:#a9b8ae;font-size:13px;margin-top:6px}
 .sh h2{font-weight:700}
 .sh h2::after{content:"";display:inline-block;width:34px;height:2px;background:var(--blue);margin:0 0 4px 12px}
-.sh a{border-color:rgba(102,192,244,.42);color:var(--blue)}
-.sh a:hover{background:rgba(102,192,244,.12)}
+.sh a{border-color:rgba(242,184,75,.42);color:var(--blue)}
+.sh a:hover{background:rgba(242,184,75,.12)}
 .offers .offer{box-shadow:0 12px 26px rgba(0,0,0,.18)}
-.profile .btn.blue{background:rgba(102,192,244,.12);border:1px solid rgba(102,192,244,.42)}
-.profile .btn.blue:hover{background:linear-gradient(90deg,#06bfff,#2d73ff)}
-.storenav{background:rgba(14,22,33,.82);border:1px solid rgba(102,192,244,.18);box-shadow:none;border-radius:4px}
-.storenav a{color:#aebdca;font-size:12px;transition:color .2s,background .2s}
-.storenav a:hover,.storenav a:focus-visible{background:rgba(102,192,244,.1);color:#fff}
-.storenav .search{background:#111c29;border-color:rgba(102,192,244,.22);box-shadow:none}
-.storenav input::placeholder{color:#7890a3}
-.cap{border:1px solid rgba(102,192,244,.2);box-shadow:0 18px 38px rgba(0,0,0,.24)}
-.cap .info{padding:24px 26px 22px}
-.cap .info h3{font-size:26px;letter-spacing:-.02em}
-.offers{gap:14px}
-.offer{background:#101a27;border:1px solid rgba(102,192,244,.16);box-shadow:0 14px 28px rgba(0,0,0,.22)}
-.offer:hover{transform:translateY(-4px);filter:none;border-color:rgba(102,192,244,.48)}
-.offer .art{height:172px}
-.offer .ob{padding:16px}
-.offer .ob .lbl{font-size:12px;letter-spacing:.08em}
-.offer .ob .sub{color:#9bb0c1;line-height:1.5}
-.art.img{background-position:center;background-size:cover}
+.profile .btn.blue{background:rgba(242,184,75,.12);border:1px solid rgba(242,184,75,.42)}
+.profile .btn.blue:hover{background:linear-gradient(90deg,#f2b84b,#c98a1e)}
+.install{color:#1a1405}
+.profile .btn.blue{color:#f2d792}
+.profile .btn.blue:hover{color:#1a1405}
 
 /* top bar */
 .top{background:var(--top);position:sticky;top:0;z-index:40}
@@ -78,10 +65,10 @@ button{font:inherit;cursor:pointer;border:0}
 .mainnav a.on{color:var(--blue);border-color:var(--blue)}
 .mainnav a:hover{color:#fff}
 .acct{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12px}
-.install{display:flex;align-items:center;gap:6px;background:#5c7e10;background:linear-gradient(90deg,#06bfff,#2d73ff);color:#fff;padding:6px 12px;border-radius:2px;font-weight:700}
+.install{display:flex;align-items:center;gap:6px;background:#5c7e10;background:linear-gradient(90deg,#f2b84b,#c98a1e);color:#fff;padding:6px 12px;border-radius:2px;font-weight:700}
 .me{display:flex;align-items:center;gap:8px;padding:3px 10px 3px 3px;background:rgba(255,255,255,.06);border-radius:2px}
-.me img{width:30px;height:30px;border:2px solid #57cbde;border-radius:2px}
-.me span b{display:block;color:#57cbde;font-size:12px;line-height:1.2}
+.me img{width:30px;height:30px;border:2px solid #f2b84b;border-radius:2px}
+.me span b{display:block;color:#f2b84b;font-size:12px;line-height:1.2}
 .me span i{font-style:normal;color:var(--muted);font-size:11px}
 @media (max-width:860px){.mainnav{display:none}.install{display:none}}
 
@@ -130,7 +117,7 @@ button{font:inherit;cursor:pointer;border:0}
 .cap.on{display:grid;animation:fade .5s}
 @keyframes fade{from{opacity:0}}
 .cap .art{height:100%;cursor:pointer}
-.cap .info{padding:14px 14px 12px;display:flex;flex-direction:column;background:linear-gradient(180deg,#0f1922,#0b141c);cursor:pointer}
+.cap .info{padding:14px 14px 12px;display:flex;flex-direction:column;background:linear-gradient(180deg,#101a17,#0d1512);cursor:pointer}
 .cap .info h3{font:400 24px/1.25 Manrope,"Noto Sans KR",sans-serif;color:#fff;margin-bottom:10px}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
 .desc{font-size:13px;color:#acb2b8;margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
@@ -143,10 +130,10 @@ button{font:inherit;cursor:pointer;border:0}
 .price .os{color:var(--muted);font-size:12px}
 .pr{display:flex;align-items:center;height:30px}
 .pr .disc{background:var(--green-bg);color:#beee11;font:800 20px/30px Manrope;padding:0 8px}
-.pr .vals{background:#344654;padding:0 8px;font-size:11px;line-height:1.1;text-align:right;height:100%;display:flex;flex-direction:column;justify-content:center}
+.pr .vals{background:#2a3a33;padding:0 8px;font-size:11px;line-height:1.1;text-align:right;height:100%;display:flex;flex-direction:column;justify-content:center}
 .pr .vals s{color:#738895}
 .pr .vals b{color:#beee11;font-size:14px}
-.pr .free{background:#344654;color:#fff;padding:0 10px;line-height:30px;font-size:13px}
+.pr .free{background:#2a3a33;color:#fff;padding:0 10px;line-height:30px;font-size:13px}
 .arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:100px;background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(0,0,0,.05));color:#fff;font-size:30px;z-index:5}
 .arrow.l{left:-56px}.arrow.r{right:-56px;background:linear-gradient(-90deg,rgba(0,0,0,.3),rgba(0,0,0,.05))}
 .arrow:hover{background:linear-gradient(90deg,rgba(171,218,244,.3),rgba(171,218,244,.05))}
@@ -166,24 +153,25 @@ button{font:inherit;cursor:pointer;border:0}
 .offer .ob .lbl{font-size:11px;text-transform:uppercase;color:#fff;letter-spacing:.04em;margin-bottom:2px}
 .offer .ob .sub{font-size:11px;color:var(--blue);margin-bottom:8px}
 
-.storenav{background:rgba(14,22,33,.82);border:1px solid rgba(102,192,244,.18);box-shadow:none;border-radius:4px}
-.storenav a{color:#aebdca;font-size:12px;transition:color .2s,background .2s}
-.storenav a:hover,.storenav a:focus-visible{background:rgba(102,192,244,.1);color:#fff}
-.storenav .search{background:#111c29;border-color:rgba(102,192,244,.22);box-shadow:none}
-.storenav input::placeholder{color:#7890a3}
-.cap{border:1px solid rgba(102,192,244,.2);box-shadow:0 18px 38px rgba(0,0,0,.24)}
+.storenav{background:rgba(14,22,21,.82);border:1px solid rgba(242,184,75,.18);box-shadow:none;border-radius:4px}
+.storenav a{color:#b8c4bb;font-size:12px;transition:color .2s,background .2s}
+.storenav a:hover,.storenav a:focus-visible{background:rgba(242,184,75,.1);color:#fff}
+.storenav .search{background:#16231e;border-color:rgba(242,184,75,.22);box-shadow:none}
+.storenav input::placeholder{color:#8c9c92}
+.cap{border:1px solid rgba(242,184,75,.2);box-shadow:0 18px 38px rgba(0,0,0,.24)}
 .cap .info{padding:24px 26px 22px}
 .cap .info h3{font-size:26px;letter-spacing:-.02em}
-.offers{gap:14px}
-.offer{background:#101a27;border:1px solid rgba(102,192,244,.16);box-shadow:0 14px 28px rgba(0,0,0,.22)}
-.offer:hover{transform:translateY(-4px);filter:none;border-color:rgba(102,192,244,.48)}
+.offers{gap:14px;grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.offers{grid-template-columns:1fr}}
+.offer{background:#15231e;border:1px solid rgba(242,184,75,.16);box-shadow:0 14px 28px rgba(0,0,0,.22)}
+.offer:hover{transform:translateY(-4px);filter:none;border-color:rgba(242,184,75,.48)}
 .offer .art{height:172px}
 .offer .ob{padding:16px}
 .offer .ob .lbl{font-size:12px;letter-spacing:.08em}
-.offer .ob .sub{color:#9bb0c1;line-height:1.5}
+.offer .ob .sub{color:#a9b8ae;line-height:1.5}
 .art.img{background-position:center;background-size:cover}
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media (max-width:860px){.cats{grid-template-columns:repeat(2,1fr)}}
 .catt{height:120px;border-radius:3px;cursor:pointer;transition:transform .15s,filter .15s}.catt:hover{transform:translateY(-3px);filter:brightness(1.15)}.catt .n{font-size:clamp(15px,10cqw,22px)}
 
@@ -191,39 +179,39 @@ button{font:inherit;cursor:pointer;border:0}
 .tablist{display:grid;grid-template-columns:minmax(0,1fr) 308px;gap:0;margin-top:46px}
 @media (max-width:860px){.tablist{grid-template-columns:minmax(0,1fr)}.preview{display:none}}
 .tabs{display:flex;gap:2px;overflow-x:auto}.tabs button{white-space:nowrap}
-.tabs button{background:transparent;color:#4f94bc;padding:8px 14px;font-size:14px;border-radius:3px 3px 0 0}
-.tabs button.on{background:#2a475e;color:#fff}
+.tabs button{background:transparent;color:#d9b25e;padding:8px 14px;font-size:14px;border-radius:3px 3px 0 0}
+.tabs button.on{background:#24372f;color:#fff}
 .tabs button:hover{color:#fff}
-.rows{background:#2a475e;padding:4px 0}
+.rows{background:#24372f;padding:4px 0}
 .row{display:flex;align-items:center;gap:12px;margin:5px 0 5px 4px;background:rgba(0,0,0,.2);height:69px;cursor:pointer;transition:background .15s}
-.row:hover,.row.on{background:#95bbd2;color:#10171e}
+.row:hover,.row.on{background:#e8d9b0;color:#10171e}
 .row.on{margin-right:-4px}
 .row .art{width:184px;height:69px;flex-shrink:0}
 .row .rb{flex:1;min-width:0}
-.row h4{font:400 15px "Noto Sans KR",sans-serif;color:#c7d5e0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row h4{font:400 15px "Noto Sans KR",sans-serif;color:#d8e0d9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .row:hover h4,.row.on h4{color:#10171e}
-.row .rt{font-size:11px;color:#384959;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.row .rt{color:#8ba3b5}.row:hover .rt,.row.on .rt{color:#384959}
+.row .rt{font-size:11px;color:#6b6140;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .rt{color:#a9b8ae}.row:hover .rt,.row.on .rt{color:#6b6140}
 .row .pr{margin-right:12px;flex-shrink:0}
 @media (max-width:560px){.row .art{width:110px}}
-.preview{background:#95bbd2;padding:14px 16px;color:#263645}
-.preview h3{font:400 21px/1.2 Manrope,"Noto Sans KR",sans-serif;color:#263645;margin-bottom:6px}
+.preview{background:#e8d9b0;padding:14px 16px;color:#2b2a1f}
+.preview h3{font:400 21px/1.2 Manrope,"Noto Sans KR",sans-serif;color:#2b2a1f;margin-bottom:6px}
 .preview .rev{font-size:12px;margin-bottom:6px}
-.preview .rev b{color:#2a5e86}
-.preview .tags .tag{background:rgba(38,54,69,.2);color:#263645}
+.preview .rev b{color:#8a5d12}
+.preview .tags .tag{background:rgba(38,54,69,.2);color:#2b2a1f}
 .preview .pv{height:120px;margin:10px 0}
 .preview p{font-size:12px;line-height:1.55}
 .row.hide{display:none}
-.empty{padding:30px;text-align:center;color:#c7d5e0;display:none}
+.empty{padding:30px;text-align:center;color:#d8e0d9;display:none}
 
 /* coming soon */
-.soon{display:grid;grid-template-columns:1.2fr 1fr;background:linear-gradient(110deg,#0f1922,#26193a);box-shadow:0 0 7px #000;overflow:hidden}
+.soon{display:grid;grid-template-columns:1.2fr 1fr;background:linear-gradient(110deg,#101a17,#26193a);box-shadow:0 0 7px #000;overflow:hidden}
 @media (max-width:760px){.soon{grid-template-columns:1fr}}
 .soon .art{min-height:280px}
 .soon .sb{padding:26px}
 .badge{display:inline-block;font:700 11px "DM Mono",monospace;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,#c34c8a,#6b3fd1);padding:3px 10px;border-radius:2px;margin-bottom:12px}
 .soon h3{font:900 30px/1.2 "Noto Sans KR",sans-serif;color:#fff;margin-bottom:10px}
-.soon p{color:#b8c6d1;margin-bottom:14px}
+.soon p{color:#c4cfc6;margin-bottom:14px}
 .soon dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:12px;margin-bottom:18px}
 .soon dt{color:var(--dim);text-transform:uppercase}
 .soon dd{color:var(--blue)}
@@ -231,25 +219,25 @@ button{font:inherit;cursor:pointer;border:0}
 .btn:hover{filter:brightness(1.15);color:#fff}
 .btn.blue{background:linear-gradient(90deg,#47bfff 5%,#1a44c2 60%);color:#fff}
 .btn.dark{background:rgba(103,193,245,.2);color:#67c1f5}
-.btn.dark:hover{background:linear-gradient(90deg,#06bfff,#2d73ff);color:#fff}
+.btn.dark:hover{background:linear-gradient(90deg,#f2b84b,#c98a1e);color:#fff}
 .btn.wished{background:linear-gradient(90deg,#c34c8a,#6b3fd1);color:#fff}
 
 /* profile */
 .profile{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15));box-shadow:0 0 7px rgba(0,0,0,.5);padding:24px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:start}
 @media (max-width:760px){.profile{grid-template-columns:1fr}}
-.av{width:164px;height:164px;padding:3px;background:linear-gradient(135deg,#57cbde,#4171d6)}
+.av{width:164px;height:164px;padding:3px;background:linear-gradient(135deg,#f2b84b,#c98a1e)}
 .av img{width:100%;height:100%;display:block}
 .pname{font:400 24px "Noto Sans KR",sans-serif;color:#fff}
 .pname small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
-.psum{margin:12px 0;color:#b8c6d1;max-width:520px}
+.psum{margin:12px 0;color:#c4cfc6;max-width:520px}
 .badges{display:flex;flex-wrap:wrap;gap:8px}
 .bdg{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.25);padding:6px 10px 6px 6px;border-radius:3px;font-size:12px}
 .bdg i{font-style:normal;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 30%,#4d7ea8,#1b2f45);font-size:16px}
 .lvl{text-align:center;min-width:170px}
 .lvl .ring{display:inline-grid;place-items:center;width:44px;height:44px;border:2px solid #c02942;border-radius:50%;font:800 18px Manrope;color:#fff;margin-left:8px}
 .lvl .lt{font-size:22px;color:#fff;display:flex;align-items:center;justify-content:center}
-.lvl .xp{height:6px;background:#0e1621;margin:12px 0 4px;border-radius:3px;overflow:hidden}
-.lvl .xp div{height:100%;width:79%;background:linear-gradient(90deg,#57cbde,#4171d6)}
+.lvl .xp{height:6px;background:#0d1512;margin:12px 0 4px;border-radius:3px;overflow:hidden}
+.lvl .xp div{height:100%;width:79%;background:linear-gradient(90deg,#f2b84b,#c98a1e)}
 .lvl .xpt{font-size:11px;color:var(--muted)}
 .lvl .btn{margin-top:14px;width:100%;justify-content:center}
 .pstats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:6px}
@@ -262,8 +250,8 @@ button{font:inherit;cursor:pointer;border:0}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.75);display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px}
 .modal.on{display:flex}
 .page{width:min(940px,100%);background:var(--bg);box-shadow:0 0 30px #000;animation:fade .25s}
-.page .ph{padding:18px 20px 10px;background:linear-gradient(180deg,#0f1922,var(--bg))}
-.crumb{font-size:12px;color:#8f98a0;margin-bottom:4px}
+.page .ph{padding:18px 20px 10px;background:linear-gradient(180deg,#101a17,var(--bg))}
+.crumb{font-size:12px;color:#9aa89f;margin-bottom:4px}
 .page h2{font:400 26px "Noto Sans KR",sans-serif;color:#fff}
 .pg{display:grid;grid-template-columns:1fr 324px;gap:16px;padding:0 20px 20px}
 @media (max-width:760px){.pg{grid-template-columns:1fr}}
@@ -280,7 +268,7 @@ button{font:inherit;cursor:pointer;border:0}
 .close{float:right;background:transparent;color:#fff;font-size:26px;line-height:1}
 
 /* footer */
-footer{margin-top:70px;background:#171a21;padding:30px 0 40px;font-size:12px;color:#8f98a0}
+footer{margin-top:70px;background:#0e1512;padding:30px 0 40px;font-size:12px;color:#9aa89f}
 footer .w{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
 footer .brand b{font-size:18px}
 footer p{flex:1;min-width:260px}
@@ -296,7 +284,7 @@ footer .fl a:hover{color:#fff}
 <div class="top">
   <div class="w">
     <a class="brand" href="#">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#171a21" stroke="#66c0f4" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#66c0f4" stroke-width="8" stroke-linecap="round"/><path d="M24 70c8-7 16-7 24 0s16 7 28 0" fill="none" stroke="#66c0f4" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="32" r="8" fill="#66c0f4"/></svg>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0e1512" stroke="#f2b84b" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#f2b84b" stroke-width="8" stroke-linecap="round"/><path d="M24 70c8-7 16-7 24 0s16 7 28 0" fill="none" stroke="#f2b84b" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/><circle cx="66" cy="32" r="8" fill="#f2b84b"/></svg>
       <span><b>ESTEAM</b><small>EAST SEA TEAM</small></span>
     </a>
     <nav class="mainnav">
@@ -311,15 +299,15 @@ footer .fl a:hover{color:#fff}
 
 <main class="w">
   <div class="storenav">
-    <a class="keep" href="#featured">최근 작업물</a><a href="#offers">대표 프로젝트</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#soon">개발 중</a>
+    <a class="keep" href="#featured">최근 작업물</a><a href="#offers">대표 프로젝트</a><a href="#cats">분야</a><a href="#list">전체 목록</a><a href="#soon">대표 게임</a>
     <label class="search"><input id="q" placeholder="작업물 검색" aria-label="작업물 검색"><i>⌕</i></label>
   </div>
 
   <section class="intro" aria-labelledby="intro-title">
     <div class="eyebrow">PORTFOLIO / EAST SEA TEAM</div>
     <h1 id="intro-title">만든 것을 보여 주고,<br><span>다음 작업으로 이어갑니다.</span></h1>
-    <p>게임 개발, 테크 아트, AI를 활용한 제작 실험을 작업물 중심으로 기록합니다. 최근에 직접 만들고 다듬은 결과부터 확인해 보세요.</p>
-    <div class="meta"><span><b>최근 업데이트</b> 2026 · 12</span><span><b>주요 분야</b> Unity · AI · 3D</span><span><b>공개 방식</b> GitHub · Web</span></div>
+    <p>게임을 만들고, 화면과 시스템을 다듬고, 다음 이야기를 준비합니다. 공개할 수 있는 작업물만 골라 제작 과정과 결과를 기록합니다.</p>
+    <div class="meta"><span><b>대표 장르</b> 모바일 · 캐주얼 · 액션</span><span><b>주요 도구</b> Unity · C# · 2D</span><span><b>공개 기록</b> GitHub · Web</span></div>
   </section>
 
   <div class="sh" id="featured"><h2>최근 작업물</h2><span class="section-note">가장 최근에 업데이트한 프로젝트부터</span></div>
@@ -335,9 +323,8 @@ footer .fl a:hover{color:#fff}
   <div class="tablist" id="list">
     <div>
       <div class="tabs" id="tabs">
-        <button class="on" data-t="new">최근 업데이트</button>
+        <button class="on" data-t="new">최근 작업물</button>
         <button data-t="top">대표 작업물</button>
-        <button data-t="learn">강의·실습 자료</button>
       </div>
       <div class="rows" id="rows"></div>
       <div class="empty" id="empty">검색 결과가 없습니다. 🌊</div>
@@ -345,19 +332,19 @@ footer .fl a:hover{color:#fff}
     <aside class="preview" id="preview"></aside>
   </div>
 
-  <div class="sh" id="soon"><h2>개발 중인 작업</h2></div>
+  <div class="sh" id="soon"><h2>대표 게임</h2><span class="section-note">오늘 하루도, 한 집씩</span></div>
   <section class="soon">
-    <div class="art type" data-p="rings" style="--a:#f5b971;--b:#9d4edd;background:radial-gradient(circle at 78% 26%,#ffe7b8 0 5%,#f5b97155 5.5%,transparent 16%),radial-gradient(90% 70% at 0% 100%,#9d4edd66,transparent 60%),linear-gradient(170deg,#140c26,#2a1640 55%,#0b1220)"><span class="k">Coming Soon</span><span class="m">ESTEAM</span><span class="n" style="font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(28px,11cqw,84px);letter-spacing:.04em">심상공화전</span></div>
+    <div class="art img" style="background-image:url('img/haru-delivers.svg')"><span class="ttl">하루 배달합니다</span></div>
     <div class="sb">
-      <span class="badge">COMING SOON · 개발 중</span>
-      <h3>심상공화전</h3>
-      <p>무거운 부적을 하나씩 내려놓을 때마다 몸이 가벼워진다. 싸우던 길을 뛰어넘고, 닫혀 있던 길이 열린다. 가벼운 몸은 새로 얻는 것이 아니라 <b>되찾는 것</b>.</p>
+      <span class="badge">HARU DELIVERS · MOBILE GAME</span>
+      <h3>하루 배달합니다</h3>
+      <p>작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모읍니다. 한 손으로 즐기는 세로형 배달 게임입니다.</p>
       <dl>
-        <dt>엔진</dt><dd>Unity 6 · URP</dd>
-        <dt>플랫폼</dt><dd>Android · PC</dd>
-        <dt>제작</dt><dd>AI 바이브 코딩 · VARCO 3D · Blender</dd>
+        <dt>장르</dt><dd>세로 한 손 반방치 배달 게임</dd>
+        <dt>플랫폼</dt><dd>Android</dd>
+        <dt>제작</dt><dd>Unity · 2D 일러스트 · EastSea Studio</dd>
       </dl>
-      <button class="btn" id="wish">♡ 찜 목록에 추가</button>
+      <span class="btn dark">개발 기록 정리 중</span>
     </div>
   </section>
 
@@ -366,27 +353,25 @@ footer .fl a:hover{color:#fff}
     <div class="av"><img src="https://github.com/jes79.png" alt="Dylan Jeong 아바타"></div>
     <div>
       <div class="pname">Dylan Jeong <small>jes79 · 🇰🇷 동해 · East Sea Team</small></div>
-      <p class="psum">특정 엔진에 묶이지 않고, AI와 대화하며 게임을 만드는 <b>바이브 코딩</b>을 가르칩니다. 코드는 AI와 함께 쓰고, 3D 에셋은 AI로 생성하고, 사람은 기획 · 판단 · 완성도에 집중합니다.</p>
+      <p class="psum">게임을 기획하고, 플레이 감각과 화면의 완성도를 함께 다듬습니다. 아이디어가 작은 프로토타입에서 실제로 플레이할 수 있는 결과물로 이어지는 과정을 기록합니다.</p>
       <div class="badges">
-        <span class="bdg"><i>🤖</i>AI Vibe Coder</span>
-        <span class="bdg"><i>🎮</i>Unity 6</span>
-        <span class="bdg"><i>⚙️</i>Unreal Engine</span>
-        <span class="bdg"><i>🧊</i>VARCO 3D</span>
-        <span class="bdg"><i>✨</i>Claude Code</span>
-        <span class="bdg"><i>🎓</i>Instructor</span>
+        <span class="bdg"><i>🎮</i>Game Development</span>
+        <span class="bdg"><i>🛵</i>Mobile Games</span>
+        <span class="bdg"><i>⚙️</i>Unity 6</span>
+        <span class="bdg"><i>✦</i>Tech Art</span>
       </div>
     </div>
     <div class="lvl">
-      <div class="lt">레벨 <span class="ring">79</span></div>
+      <div class="lt">Game Dev</div>
       <div class="xp"><div></div></div>
-      <div class="xpt">다음 레벨까지 XP: 배우고 기록하기</div>
+      <div class="xpt">작업 기록은 GitHub에서 이어집니다</div>
       <a class="btn blue" href="https://github.com/jes79" target="_blank" rel="noopener">GitHub 작업물 보기</a>
     </div>
     <div class="pstats">
-      <div><b id="sGames">0</b><span>공개 작업물</span></div>
-      <div><b>182</b><span>AI 예제 씬</span></div>
-      <div><b>2</b><span>사용 엔진</span></div>
-      <div><b>∞</b><span>다음 아이디어</span></div>
+      <div><b id="sGames">5</b><span>공개 작업물</span></div>
+      <div><b>1</b><span>대표 게임</span></div>
+      <div><b>Unity</b><span>주요 엔진</span></div>
+      <div><b>∞</b><span>다음 이야기</span></div>
     </div>
   </section>
 </main>
@@ -395,37 +380,26 @@ footer .fl a:hover{color:#fff}
 
 <footer>
   <div class="w">
-    <span class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#8f98a0" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#8f98a0" stroke-width="8" stroke-linecap="round"/></svg><span><b style="color:#8f98a0">ESTEAM</b></span></span>
+    <span class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#9aa89f" stroke-width="6"/><path d="M16 56c10-12 21-12 31 0s21 12 37 0" fill="none" stroke="#9aa89f" stroke-width="8" stroke-linecap="round"/></svg><span><b style="color:#9aa89f">ESTEAM</b></span></span>
     <p>© <span id="yr"></span> East Sea Team · Dylan Jeong. 작업물과 제작 과정을 기록합니다.<br>
       ESTEAM은 개인 포트폴리오용 패러디 사이트이며 Valve Corporation 및 Steam과 관련이 없습니다.
-      <span class="fl"><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a><a href="https://jes79.github.io/project-grimoire/#world" target="_blank" rel="noopener">Grimoire</a></span>
+      <span class="fl"><a href="https://github.com/jes79" target="_blank" rel="noopener">GitHub</a></span>
     </p>
   </div>
 </footer>
 
 <script>
 const P=[
- {id:"genre",t:"GenreArcade",k:"Arcade Game",a:"#f97316",b:"#ef4444",pt:"lines",img:"img/genre-arcade.svg",tags:["아케이드","게임","Unity"],c:["game"],r:"GenreArcade",d:"아케이드 장르 게임을 제작하고 기록하는 대표 게임 프로젝트.",u:"2026-12-01",rev:"제작 중",feat:1},
- {id:"uifx",t:"UI Effects Playground",k:"UI · Shader FX",a:"#8b5cf6",b:"#22d3ee",pt:"scan",img:"img/ui-effects.svg",tags:["셰이더","UI FX","Unity 6"],c:["art"],r:"UI-Effects-Playground",d:"아이콘 아웃라인 펄스, 스켈레톤 로딩 쉬머 등 게임 UI 셰이더와 연출 효과 모음. 데모 씬 빌더로 바로 확인할 수 있습니다.",u:"2026-11-02",rev:"압도적으로 긍정적",feat:1},
- {id:"shader",t:"Shader StartUp",k:"Shader 101",a:"#facc15",b:"#f97316",pt:"rings",img:"img/shader-startup.svg",tags:["셰이더","입문"],c:["art","learn"],r:"ShaderStartUp_fin",d:"셰이더 입문 실습 프로젝트.",u:"2026-10-07",rev:"긍정적",feat:1},
- {id:"pipe",t:"AI-assisted Environment Pipeline",k:"AI · Tech Art",a:"#10b981",b:"#0ea5e9",pt:"dots",tags:["AI","파이프라인","테크 아트"],c:["ai","art"],r:"unity-ai-assisted-environment-pipeline",d:"AI를 개발 보조 도구로 활용하여 제작한 Unity 자동 배경 생성 및 테크니컬 아트 파이프라인.",u:"2026-07-20",rev:"매우 긍정적"},
- {id:"cyber",t:"Cyberpunk BG Template",k:"Unity 6.3 · URP",a:"#f43f5e",b:"#06b6d4",pt:"lines",img:"img/cyberpunk-bg.svg",tags:["환경","URP","템플릿"],c:["art"],r:"unity-cyberpunk-bg-template",d:"Unity 6.3 URP 사이버펑크 배경 제작 템플릿.",u:"2026-10-06",rev:"매우 긍정적",feat:1},
- {id:"vam",t:"LikeVamSur3D",k:"Survival Action",a:"#f97316",b:"#dc2626",pt:"lines",img:"img/likevamsur3d.svg",tags:["액션","서바이벌","Unity 6"],c:["game"],r:"LikeVamSur3D",d:"[Unity 6] 함께 만들어가는 3D 서바이벌 게임 개발 프로젝트.",u:"2026-08-30",rev:"긍정적",feat:1},
- {id:"turn",t:"Simple Turn Game",k:"Turn-based",a:"#60a5fa",b:"#a78bfa",pt:"grid",tags:["턴제","C#","예제"],c:["game","learn"],r:"SimpleTuneGame",d:"간단한 턴제 게임 예제.",u:"2026-10-05",rev:"긍정적"},
- {id:"base",t:"Unity Base",k:"Unity 기초",a:"#94a3b8",b:"#38bdf8",pt:"grid",tags:["Unity","기초","강의"],c:["learn"],r:"01_Unity_Base_fin",d:"유니티 핵심 기능 기초 학습.",u:"2026-09-26",rev:"매우 긍정적"},
- {id:"nyang",t:"nyang Bakery",k:"Casual",a:"#fbbf24",b:"#fb7185",pt:"dots",tags:["캐주얼","게임"],c:["game"],r:"nyangBakery",d:"고양이 베이커리 게임 프로젝트.",u:"2026-09-25",rev:"긍정적"},
- {id:"color",t:"ColorMan Run",k:"Runner",a:"#22d3ee",b:"#e879f9",pt:"scan",tags:["러너","셰이더"],c:["game","art"],r:"ColorManRun",d:"컬러 셰이더를 활용한 러너 게임 실습.",u:"2026-09-23",rev:"긍정적"},
- {id:"cs",t:"C# Practice Game",k:"First Release",a:"#a78bfa",b:"#6366f1",pt:"dots",tags:["C#","첫 출시 목표"],c:["game","learn"],r:"CSharpPracticeGame",d:"게임 출시를 목표로 한 첫 번째 프로젝트.",u:"2026-09-09",rev:"긍정적"},
- {id:"adv",t:"2D Adventure",k:"Platformer",a:"#84cc16",b:"#14b8a6",pt:"lines",tags:["2D","플랫포머"],c:["game","learn"],r:"Unity2DAdventureGame",d:"2D 플랫포머 어드벤처 게임 예제.",u:"2026-08-30",rev:"긍정적"},
- {id:"begin",t:"Beginners C#",k:"C# 입문",a:"#818cf8",b:"#22d3ee",pt:"grid",tags:["C#","입문","강의"],c:["learn"],r:"BeginnersCsharp",d:"처음 배우는 C# 프로그래밍.",u:"2026-08-28",rev:"매우 긍정적"},
- {id:"quick",t:"quickdesk",k:"Web",a:"#38bdf8",b:"#94a3b8",pt:"dots",tags:["웹","HTML"],c:["web"],r:"quickdesk",d:"웹 기반 미니 프로젝트.",u:"2026-08-23",rev:"긍정적"},
- {id:"envwf",t:"Environment Workflow",k:"Environment",a:"#34d399",b:"#a3e635",pt:"rings",tags:["환경","워크플로우"],c:["art","learn"],r:"UnityEnvironmentWorkflow",d:"Unity 환경 제작 실습과 GitHub 기록 관리를 함께 정리하는 워크플로우.",u:"2026-06-17",rev:"긍정적"}
+ {id:"haru",t:"하루 배달합니다",k:"Haru Delivers",a:"#f2b84b",b:"#315c4e",pt:"rings",img:"img/haru-delivers.svg",tags:["모바일","배달","Unity"],c:["game"],nolink:1,d:"작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모으는 세로형 한 손 배달 게임.",u:"2026-11-10",rev:"개발 중",feat:1},
+ {id:"pipe",t:"AI-assisted Environment Pipeline",k:"AI · Tech Art",a:"#10b981",b:"#0ea5e9",pt:"dots",tags:["AI","파이프라인","테크 아트"],c:["ai","art"],r:"unity-ai-assisted-environment-pipeline",d:"AI를 개발 보조 도구로 활용하여 제작한 Unity 자동 배경 생성 및 테크니컬 아트 파이프라인.",u:"2026-07-20",rev:"매우 긍정적",feat:1},
+ {id:"nyang",t:"nyang Bakery",k:"Casual Game",a:"#fbbf24",b:"#fb7185",pt:"dots",tags:["캐주얼","게임"],c:["game"],r:"nyangBakery",d:"고양이 베이커리 게임 프로젝트.",u:"2026-09-25",rev:"긍정적",feat:1},
+ {id:"quick",t:"quickdesk",k:"Web Tool",a:"#38bdf8",b:"#94a3b8",pt:"dots",tags:["웹","HTML"],c:["web"],r:"quickdesk",d:"웹 기반 미니 프로젝트.",u:"2026-08-23",rev:"긍정적"}
 ];
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const art=(p,cls="")=>p.img
   ?`<div class="art img ${cls}" style="background-image:url('${p.img}')"><span class="ttl">${esc(p.t)}</span></div>`
   :`<div class="art type ${cls}" data-p="${p.pt}" style="--a:${p.a};--b:${p.b}"><span class="k">${esc(p.k)}</span><span class="m">ESTEAM</span><span class="n">${esc(p.t)}</span></div>`;
-const price=()=>`<div class="pr"><span class="free">공개 링크</span></div>`;
+const price=p=>`<div class="pr"><span class="free">${p&&p.nolink?"준비 중":"공개 링크"}</span></div>`;
 const url=p=>p.live||`https://github.com/jes79/${p.r}`;
 const fmt=d=>{const [y,m,dd]=d.split("-");return `${y}년 ${+m}월 ${+dd}일`};
 
@@ -434,9 +408,9 @@ const F=P.filter(p=>p.feat);let fi=0,timer;
 $("#feat").innerHTML=F.map((p,i)=>`<div class="cap${i?"":" on"}" data-id="${p.id}">${art(p)}
   <div class="info"><h3>${esc(p.t)}</h3>
   ${p.shots?`<div class="shots">${p.shots.map(s=>`<div style="background-image:url('${s}')"></div>`).join("")}</div>`:`<p class="desc">${esc(p.d)}</p>`}
-  <div class="avail">공개 링크에서 확인</div>
+  <div class="avail">${p.nolink?"공개 준비 중":"공개 링크에서 확인"}</div>
   <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-  <div class="price"><span class="os">${p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub"}</span>${price(1)}</div></div></div>`).join("")+
+  <div class="price"><span class="os">${p.nolink?"🎮 Android · Unity":p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub"}</span>${price(p)}</div></div></div>`).join("")+
   `<button class="arrow l" aria-label="이전">‹</button><button class="arrow r" aria-label="다음">›</button>`;
 $("#dots").innerHTML=F.map((_,i)=>`<button class="${i?"":"on"}" aria-label="${i+1}번"></button>`).join("");
 function go(n){fi=(n+F.length)%F.length;document.querySelectorAll(".cap").forEach((c,i)=>c.classList.toggle("on",i===fi));document.querySelectorAll("#dots button").forEach((d,i)=>d.classList.toggle("on",i===fi));clearInterval(timer);timer=setInterval(()=>go(fi+1),6000)}
@@ -444,11 +418,11 @@ $(".arrow.l").onclick=()=>go(fi-1);$(".arrow.r").onclick=()=>go(fi+1);
 document.querySelectorAll("#dots button").forEach((d,i)=>d.onclick=()=>go(i));go(0);
 
 // offers
-const O=["genre","uifx","shader","cyber"].map(id=>P.find(p=>p.id===id));
-$("#offerGrid").innerHTML=O.map(p=>`<div class="offer" data-id="${p.id}">${art(p)}<div class="ob"><div class="lbl">대표 결과물</div><div class="sub">제작 과정과 결과를 함께 보기</div>${price()}</div></div>`).join("");
+const O=["haru","nyang","pipe"].map(id=>P.find(p=>p.id===id));
+$("#offerGrid").innerHTML=O.map(p=>`<div class="offer" data-id="${p.id}">${art(p)}<div class="ob"><div class="lbl">대표 작업물</div><div class="sub">${esc(p.d)}</div>${price(p)}</div></div>`).join("");
 
 // categories
-const C=[["ai","AI Vibe Coding","AI 바이브 코딩","#10b981","#0ea5e9","dots"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["game","Games","게임","#f97316","#dc2626","grid"],["learn","Courseware","강의 자료","#60a5fa","#94a3b8","rings"],["web","Web","웹","#38bdf8","#6366f1","scan"]];
+const C=[["game","Games","게임","#f97316","#dc2626","grid"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["ai","AI Pipeline","AI 제작","#10b981","#0ea5e9","dots"],["web","Web","웹","#38bdf8","#6366f1","scan"]];
 $("#catGrid").innerHTML=C.map(([k,en,n,a,b,pt])=>`<div class="catt art type" data-c="${k}" data-p="${pt}" style="--a:${a};--b:${b}"><span class="k">${en}</span><span class="n">${n}</span></div>`).join("");
 
 // list
@@ -457,17 +431,16 @@ function render(){
   const q=$("#q").value.trim().toLowerCase();
   let L=[...P];
   if(tab==="new")L.sort((a,b)=>b.u.localeCompare(a.u));
-  if(tab==="top")L=L.filter(p=>p.rev.includes("압도적")||p.rev.includes("매우"));
-  if(tab==="learn")L=L.filter(p=>p.c.includes("learn"));
+  if(tab==="top")L=L.filter(p=>p.feat);
   if(cat)L=L.filter(p=>p.c.includes(cat));
   if(q)L=L.filter(p=>(p.t+p.tags.join(" ")+p.d).toLowerCase().includes(q));
-  $("#rows").innerHTML=L.map(p=>`<div class="row" data-id="${p.id}">${art(p,"sm")}<div class="rb"><h4>${esc(p.t)}</h4><div class="rt">${p.tags.map(esc).join(", ")} · ${fmt(p.u)}</div></div>${price(0)}</div>`).join("");
+  $("#rows").innerHTML=L.map(p=>`<div class="row" data-id="${p.id}">${art(p,"sm")}<div class="rb"><h4>${esc(p.t)}</h4><div class="rt">${p.tags.map(esc).join(", ")} · ${fmt(p.u)}</div></div>${price(p)}</div>`).join("");
   $("#empty").style.display=L.length?"none":"block";
   if(L[0])show(L[0].id);else $("#preview").innerHTML="";
 }
 function show(id){const p=P.find(x=>x.id===id);
   document.querySelectorAll(".row").forEach(r=>r.classList.toggle("on",r.dataset.id===id));
-  $("#preview").innerHTML=`<h3>${esc(p.t)}</h3><div class="rev">사용자 평가: <b>${p.rev}</b></div><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${art(p,"pv")}<p>${esc(p.d)}</p>`;}
+  $("#preview").innerHTML=`<h3>${esc(p.t)}</h3><div class="rev">상태: <b>${p.rev}</b></div><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${art(p,"pv")}<p>${esc(p.d)}</p>`;}
 $("#rows").addEventListener("mouseover",e=>{const r=e.target.closest(".row");if(r)show(r.dataset.id)});
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;cat=null;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#q").addEventListener("input",()=>{render();});
@@ -479,9 +452,9 @@ render();
 function openPage(id){const p=P.find(x=>x.id===id);
   $("#page").innerHTML=`<div class="ph"><button class="close" aria-label="닫기">×</button><div class="crumb">모든 작업물 › ${esc(p.tags[0])} › ${esc(p.t)}</div><h2>${esc(p.t)}</h2></div>
   <div class="pg">${art(p)}<div class="side">${art(p)}<p>${esc(p.d)}</p>
-    <dl><dt>사용자 평가</dt><dd>${p.rev}</dd><dt>최근 업데이트</dt><dd>${fmt(p.u)}</dd><dt>개발자</dt><dd>East Sea Team (jes79)</dd><dt>배급사</dt><dd>GitHub</dd></dl>
+    <dl><dt>상태</dt><dd>${p.rev}</dd><dt>최근 업데이트</dt><dd>${fmt(p.u)}</dd><dt>제작</dt><dd>East Sea Team (jes79)</dd><dt>공개</dt><dd>${p.nolink?"준비 중":"GitHub"}</dd></dl>
     <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>
-  <div class="buy"><h3>${esc(p.t)} 확인하기</h3><div class="acts">${price()}<a class="btn" href="${url(p)}" target="_blank" rel="noopener">${p.live?"작업물 열기":"GitHub에서 보기"}</a></div></div>`;
+  <div class="buy"><h3>${esc(p.t)}</h3><div class="acts">${price(p)}${p.nolink?`<span class="btn dark">공개 준비 중</span>`:`<a class="btn" href="${url(p)}" target="_blank" rel="noopener">${p.live?"작업물 열기":"GitHub에서 보기"}</a>`}</div></div>`;
   $("#modal").classList.add("on");document.body.style.overflow="hidden";}
 function shut(){$("#modal").classList.remove("on");document.body.style.overflow=""}
 document.addEventListener("click",e=>{
@@ -490,9 +463,12 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
 
 // wishlist
-const wish=$("#wish");let wished=false;try{wished=localStorage.getItem("esteam-wish")==="1"}catch(e){}
-const paint=()=>{wish.classList.toggle("wished",wished);wish.textContent=wished?"♥ 찜 목록에 있음":"♡ 찜 목록에 추가"};paint();
-wish.onclick=()=>{wished=!wished;try{localStorage.setItem("esteam-wish",wished?"1":"0")}catch(e){}paint()};
+const wish=$("#wish");
+if(wish){
+  let wished=false;try{wished=localStorage.getItem("esteam-wish")==="1"}catch(e){}
+  const paint=()=>{wish.classList.toggle("wished",wished);wish.textContent=wished?"개발 목록에 있음":"개발 목록에 추가"};paint();
+  wish.onclick=()=>{wished=!wished;try{localStorage.setItem("esteam-wish",wished?"1":"0")}catch(e){}paint()};
+}
 
 // counters
 $("#sGames").textContent=P.length;
