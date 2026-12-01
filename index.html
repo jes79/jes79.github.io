@@ -171,7 +171,7 @@ button{font:inherit;cursor:pointer;border:0}
 .offer .ob .sub{color:#a9b8ae;line-height:1.5}
 .art.img{background-position:center;background-size:cover}
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 @media (max-width:860px){.cats{grid-template-columns:repeat(2,1fr)}}
 .catt{height:120px;border-radius:3px;cursor:pointer;transition:transform .15s,filter .15s}.catt:hover{transform:translateY(-3px);filter:brightness(1.15)}.catt .n{font-size:clamp(15px,10cqw,22px)}
 
@@ -370,12 +370,17 @@ footer .fl a:hover{color:#fff}
 
 <script>
 const P=[
- {id:"genre",t:"GenreArcade",k:"Arcade Game",a:"#f2b84b",b:"#5a2a14",pt:"lines",img:"img/genre-cover.jpg",shots:["img/genre-td.jpg","img/genre-farm.jpg","img/genre-rhythm.jpg","img/genre-rail.jpg"],tags:["장르 모작 18선","Unity 6","2D · 3D"],c:["genre"],nolink:1,d:"장르 대표작 18개를 2~3일에 하나씩 모작한 Unity 6 프로젝트. 서바이버, 플랫포머, 카트 레이싱, 덱빌딩, 타워 디펜스, 농장 시뮬레이션까지 하나의 프레임워크로 만들었습니다.",u:"2026-10-29",rev:"비공개 저장소",feat:1},
+ {id:"genre",t:"GenreArcade",k:"Arcade Game",a:"#f2b84b",b:"#5a2a14",pt:"lines",img:"img/genre-cover.jpg",shots:["img/genre-td.jpg","img/genre-farm.jpg","img/genre-rhythm.jpg","img/genre-rail.jpg"],tags:["장르 모작 18선","Unity 6","2D · 3D"],c:["genre"],nolink:1,os:"🖥️ Windows · Unity",d:"장르 대표작 18개를 2~3일에 하나씩 모작한 Unity 6 프로젝트. 서바이버, 플랫포머, 카트 레이싱, 덱빌딩, 타워 디펜스, 농장 시뮬레이션까지 하나의 프레임워크로 만들었습니다.",u:"2026-10-29",rev:"비공개 저장소",feat:1},
  {id:"haru",t:"하루 배달합니다",k:"Haru Delivers",a:"#f2b84b",b:"#315c4e",pt:"rings",img:"img/haru-cover.jpg",shots:["img/haru-title.jpg","img/haru-call.jpg","img/haru-garage.jpg","img/haru-cafe.jpg"],tags:["모바일","배달","Unity"],c:["game"],nolink:1,d:"작은 카페를 열기 위해 하루가 한 집씩 배달하며 창업자금을 모으는 세로형 한 손 배달 게임.",u:"2026-11-10",rev:"개발 중",feat:1},
  {id:"uifx",t:"UI Effects Playground",k:"UI · Shader FX",a:"#7fe0c8",b:"#1f3a33",pt:"scan",img:"img/ui-cover.jpg",shots:["img/ui-dissolve.jpg","img/ui-shimmer.jpg","img/ui-glow.jpg","img/ui-skeleton.jpg"],tags:["셰이더","UI FX","Unity 6"],c:["art"],r:"UI-Effects-Playground",d:"홀로그램, 디졸브, 글리치, 액체 채움 등 게임 UI 셰이더와 연출 효과를 씬 40개로 정리한 모음.",u:"2026-11-02",rev:"공개",feat:1},
  {id:"gloss",t:"Unity AI Glossary Playground",k:"182 Scenes",a:"#38bdf8",b:"#6366f1",pt:"grid",img:"img/0415_Hologram.jpg",shots:["img/0522_VFXGraph.jpg","img/1013_GPUInstancing.jpg","img/0516_AuraBuff.jpg","img/0706_FieldOfView.jpg"],tags:["AI","URP","Unity 6"],c:["engine"],r:"Unity-AI-Glossary-Playground",d:"유니티 AI 요청 용어 182개를 각각 동작하는 예제 씬으로 구현한 Unity 6 URP 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
  {id:"unreal",t:"Unreal AI Glossary Playground",k:"187 Levels · UE 5.8",a:"#9fe3f5",b:"#17303a",pt:"grid",img:"img/unreal-0000_Hub.jpg",shots:["img/unreal-0501.jpg","img/unreal-0518.jpg","img/unreal-1001.jpg","img/unreal-0412.jpg"],tags:["AI","Unreal","C++"],c:["engine"],r:"Unreal-AI-Glossary-Playground",d:"언리얼 AI 요청 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트.",u:"2026-10-28",rev:"공개",feat:1},
- {id:"shader",t:"Shader StartUp",k:"Shader",a:"#f2b84b",b:"#5c3d12",pt:"rings",img:"img/shader-cover.jpg",shots:["img/shader-sil.jpg","img/shader-sunset.jpg","img/shader-dissolve.jpg","img/shader-robot.jpg"],tags:["셰이더","Unity"],c:["art"],r:"ShaderStartUp_fin",d:"물 표면, 불, 실루엣, 디졸브까지 셰이더를 단계별로 직접 구현한 Unity 실습 프로젝트.",u:"2026-10-07",rev:"공개",feat:1}
+ {id:"shader",t:"Shader StartUp",k:"Shader",a:"#f2b84b",b:"#5c3d12",pt:"rings",img:"img/shader-cover.jpg",shots:["img/shader-sil.jpg","img/shader-sunset.jpg","img/shader-dissolve.jpg","img/shader-robot.jpg"],tags:["셰이더","Unity"],c:["art"],r:"ShaderStartUp_fin",d:"물 표면, 불, 실루엣, 디졸브까지 셰이더를 단계별로 직접 구현한 Unity 실습 프로젝트.",u:"2026-10-07",rev:"공개",feat:1},
+ {id:"blender",t:"Blender Tutorial Course",k:"Blender · Character Modeling",a:"#f59e0b",b:"#1e3a8a",pt:"rings",img:"img/blender-34.jpg",shots:["img/blender-front.jpg","img/blender-side.jpg","img/blender-back.jpg","img/blender-clay.jpg"],tags:["Blender","캐릭터 모델링","교안"],c:["blender"],nolink:1,os:"🧊 Blender 5.2 · 교안",d:"치비 캐릭터 베이스 메시를 단계별로 따라 만드는 Blender 모델링 교안. 슬라이더 실습과 2주 커리큘럼으로 구성했고, 이미지는 직접 만든 캐릭터를 렌더한 것입니다.",u:"2026-11-16",rev:"제작 중",feat:1},
+ {id:"m1",t:"M1 · 기획",k:"164h · 21일",a:"#f2b84b",b:"#3a2a0c",pt:"lines",img:"img/course-m1.jpg",tags:["교안","M1 기획","164시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"콘텐츠 레벨 디자인 80h, 시스템 기획 50h, 메타버스 게임 플랫폼 32h로 21일 교안을 짰습니다. 일마다 슬라이드, 실습지, 강사 준비 자료를 만들었습니다.",u:"2026-12-01",rev:"제작 중"},
+ {id:"m2",t:"M2 · 개발",k:"400h · 5개 서브모듈",a:"#38bdf8",b:"#0c2a3a",pt:"grid",img:"img/course-m2-cover.jpg",shots:["img/course-m2.jpg","img/course-m2-a32-after.jpg","img/course-m2-a34-lose.jpg","img/course-m2-a32-before.jpg"],tags:["교안","M2 개발","400시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"엔진 기초 120h, 게임 프로그래밍 168h, 그래픽 40h, 서버·네트워크 32h, VR·마무리 40h. FPS, 플랫포머, RPG, 2인 네트워크, VR 실습 프로젝트를 직접 만들어 수업에 씁니다.",u:"2026-11-27",rev:"제작 중",feat:1},
+ {id:"m3",t:"M3 · 팀 프로젝트 VR",k:"225h",a:"#10b981",b:"#0a2e22",pt:"scan",img:"img/course-m3.jpg",tags:["교안","M3 팀 프로젝트","225시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"HMD 실습 17h, VR 팀별 프로젝트 200h, 취업 특강 8h. 팀 운영 틀과 평가 기준을 정리한 지도까지 마쳤고, 날별 교안은 다음 단계입니다.",u:"2026-11-26",rev:"설계 중"},
+ {id:"m4",t:"M4 · 아트",k:"390h · 8개 서브모듈",a:"#e11d48",b:"#3a0c1a",pt:"dots",img:"img/course-m4.jpg",tags:["교안","M4 아트","390시간"],c:["course"],nolink:1,os:"🎓 AI 시대 게임 개발 과정",d:"2D 컨셉, 픽셀 아트, 3D 모델링·텍스처·애니메이션, AI 아트 활용, 스타일 통일까지 8개 서브모듈의 시수와 유닛을 설계했습니다.",u:"2026-11-20",rev:"설계 중"}
 ];
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const art=(p,cls="")=>p.img
@@ -392,7 +397,7 @@ $("#feat").innerHTML=F.map((p,i)=>`<div class="cap${i?"":" on"}" data-id="${p.id
   ${p.shots?`<div class="shots">${p.shots.map(s=>`<div style="background-image:url('${s}')"></div>`).join("")}</div>`:`<p class="desc">${esc(p.d)}</p>`}
   <div class="avail">${p.nolink?"공개 준비 중":"공개 링크에서 확인"}</div>
   <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-  <div class="price"><span class="os">${p.nolink?"🎮 Android · Unity":p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub"}</span>${price(p)}</div></div></div>`).join("")+
+  <div class="price"><span class="os">${p.os||(p.nolink?"🎮 Android · Unity":p.live?"🌐 Web · GitHub Pages":"🎮 Unity · GitHub")}</span>${price(p)}</div></div></div>`).join("")+
   `<button class="arrow l" aria-label="이전">‹</button><button class="arrow r" aria-label="다음">›</button>`;
 $("#dots").innerHTML=F.map((_,i)=>`<button class="${i?"":"on"}" aria-label="${i+1}번"></button>`).join("");
 function go(n){fi=(n+F.length)%F.length;document.querySelectorAll(".cap").forEach((c,i)=>c.classList.toggle("on",i===fi));document.querySelectorAll("#dots button").forEach((d,i)=>d.classList.toggle("on",i===fi));clearInterval(timer);timer=setInterval(()=>go(fi+1),6000)}
@@ -401,7 +406,7 @@ document.querySelectorAll("#dots button").forEach((d,i)=>d.onclick=()=>go(i));go
 
 // offers
 // categories
-const C=[["game","Games","게임","#f2b84b","#c2410c","grid"],["genre","Genre Remakes","장르 모작","#f97316","#7c2d12","lines"],["engine","Engine","엔진","#10b981","#0ea5e9","dots"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["blender","Blender","블렌더","#f59e0b","#2563eb","rings"]].filter(([k])=>P.some(p=>p.c.includes(k)));
+const C=[["game","Games","게임","#f2b84b","#c2410c","grid"],["genre","Genre Remakes","장르 모작","#f97316","#7c2d12","lines"],["engine","Engine","엔진","#10b981","#0ea5e9","dots"],["art","Tech Art","테크 아트","#e11d48","#8b5cf6","lines"],["blender","Blender","블렌더","#f59e0b","#1e3a8a","rings"],["course","Course","교안","#a78bfa","#4338ca","grid"]].filter(([k])=>P.some(p=>p.c.includes(k)));
 $("#catGrid").innerHTML=C.map(([k,en,n,a,b,pt])=>`<div class="catt art type" data-c="${k}" data-p="${pt}" style="--a:${a};--b:${b}"><span class="k">${en}</span><span class="n">${n}</span></div>`).join("");
 
 // list
