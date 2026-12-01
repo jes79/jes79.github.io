@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ESTEAM · Dylan Jeong — Game Developer · Technical Artist</title>
-<meta name="description" content="ESTEAM(East Sea Team) Dylan Jeong의 포트폴리오. Unity·Unreal 게임 개발, 테크 아트, 1,400시간 게임 개발 과정 설계.">
+<meta name="description" content="ESTEAM(East Sea Team) Dylan Jeong의 포트폴리오. Unity·Unreal 게임 개발, 테크 아트, 제작 파이프라인.">
 <meta property="og:title" content="ESTEAM · Dylan Jeong">
-<meta property="og:description" content="장르 모작 18편, 엔진 예제 369개, 1,400시간 커리큘럼. 플레이 가능한 결과물로 보여 줍니다.">
+<meta property="og:description" content="장르 모작 18편, 엔진 레벨 · 씬 369개, UI 연출 40종. 플레이 가능한 결과물로 보여 줍니다.">
 <meta property="og:image" content="https://jes79.github.io/img/ga-all.jpg">
 <meta name="theme-color" content="#07111f">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%2307111f' stroke='%23ffa21f' stroke-width='8'/><path d='M18 58c10-12 20-12 30 0s20 12 34 0' fill='none' stroke='%23ffa21f' stroke-width='9' stroke-linecap='round'/></svg>">
@@ -162,24 +162,15 @@ section{padding:72px 0 24px}
 .log .p span{display:block;color:var(--mut);font-size:13px;word-break:keep-all}
 .log .r{font-family:var(--hud);font-weight:700;color:var(--txt);white-space:nowrap;text-align:right}
 
-/* curriculum */
-.cur{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
-.mods{display:grid;gap:12px}
-.mod{background:var(--line);padding:1px;clip-path:var(--cut)}
-.mod .in{clip-path:var(--cut);background:var(--panel2);padding:18px 20px;display:grid;grid-template-columns:64px 1fr auto;gap:4px 16px;align-items:center}
-.mod .k{font-family:var(--hud);font-size:30px;font-weight:700;grid-row:span 2;line-height:1}
-.mod h4{font-size:17px;font-weight:800}
-.mod .h{font-family:var(--hud);font-size:20px;font-weight:700;text-align:right;grid-row:span 2}
-.mod .h small{font-size:11px;color:var(--mut);letter-spacing:.14em}
-.mod p{color:var(--mut);font-size:13px;word-break:keep-all}
-.mod .parts{grid-column:1/-1;display:flex;height:6px;gap:2px;margin-top:10px}
-.mod .parts i{display:block;height:100%}
-.curside .screen{cursor:default}
-.deliv{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.deliv div{border:1px solid var(--line);padding:12px 14px;background:#0b1a2c99}
-.deliv b{font-family:var(--hud);font-size:22px;color:var(--amber);display:block;line-height:1.1}
-.deliv span{font-size:13px;color:var(--mut);word-break:keep-all}
-
+/* gallery */
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:8px}
+.gi{position:relative;border:1px solid var(--line);background:#000 center/cover no-repeat;cursor:pointer;overflow:hidden;padding:0;transition:border-color .2s}
+.gi.b{grid-column:span 2;grid-row:span 2}
+.gi.t{grid-row:span 2}
+.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#07111fe0);opacity:0;transition:opacity .2s}
+.gi span{position:absolute;left:10px;bottom:8px;z-index:1;font-family:var(--hud);font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--txt);text-align:left;opacity:0;transform:translateY(6px);transition:all .2s}
+.gi:hover,.gi:focus-visible{border-color:var(--amber);outline:0}
+.gi:hover::after,.gi:hover span,.gi:focus-visible::after,.gi:focus-visible span{opacity:1;transform:none}
 /* profile */
 .prof{background:var(--line);padding:1px;clip-path:var(--cut)}
 .prof>.in{clip-path:var(--cut);background:var(--panel2);padding:32px;display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
@@ -246,8 +237,9 @@ footer .cs{color:var(--dim)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.screen .sl{transition:none}}
 
 @media (max-width:1020px){
-  .hero .w,.eng,.cur,.cb{grid-template-columns:minmax(0,1fr)}
+  .hero .w,.eng,.cb{grid-template-columns:minmax(0,1fr)}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wall{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:120px}
   .card.big{grid-column:span 2;grid-row:auto}
   .card.big .th{aspect-ratio:16/9;min-height:0}
   .prof>.in{grid-template-columns:140px 1fr}
@@ -256,6 +248,7 @@ footer .cs{color:var(--dim)}
 }
 @media (max-width:640px){
   .grid{grid-template-columns:minmax(0,1fr)}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:110px}
   .card.big{grid-column:auto}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stats div:nth-child(2){border-right:0}
@@ -283,7 +276,7 @@ footer .cs{color:var(--dim)}
     <nav aria-label="섹션">
       <a href="#works"><i>01</i>WORKS</a>
       <a href="#engine"><i>02</i>ENGINE LOG</a>
-      <a href="#curriculum"><i>03</i>CURRICULUM</a>
+      <a href="#gallery"><i>03</i>GALLERY</a>
       <a href="#profile"><i>04</i>PROFILE</a>
     </nav>
     <div class="sys">
@@ -299,13 +292,13 @@ footer .cs{color:var(--dim)}
       <div class="rv">
         <span class="cs am">EAST SEA TEAM // PORTFOLIO 2026</span>
         <h1>기획부터 빌드까지,<br><em>플레이되는 결과물</em>로<br>보여 줍니다.</h1>
-        <p class="lead">Unity와 Unreal Engine으로 게임과 엔진 예제를 만들고, 셰이더와 연출을 다듬습니다. 그 제작 과정을 1,400시간짜리 게임 개발 과정으로 설계해 가르칩니다.</p>
-        <div class="roles"><span>GAME DEVELOPER</span><span>TECHNICAL ARTIST</span><span>CURRICULUM DESIGNER</span></div>
+        <p class="lead">Unity와 Unreal Engine으로 게임과 엔진 예제를 만들고, 셰이더와 연출을 다듬습니다. 레벨 · 에셋 · 캡처까지 코드로 자동화해, 짧은 기간에 플레이할 수 있는 결과물을 만듭니다.</p>
+        <div class="roles"><span>GAME DEVELOPER</span><span>TECHNICAL ARTIST</span><span>TOOLS &amp; PIPELINE</span></div>
         <div class="stats">
           <div><b>18</b><span>Genre Remakes</span></div>
-          <div><b>369</b><span>Engine Demos</span></div>
+          <div><b>369</b><span>Levels · Scenes</span></div>
           <div><b>40</b><span>UI FX Scenes</span></div>
-          <div><b>1,400<small>h</small></b><span>Curriculum</span></div>
+          <div><b>10</b><span>Engine Projects</span></div>
         </div>
       </div>
       <div class="heroart rv">
@@ -342,24 +335,10 @@ footer .cs{color:var(--dim)}
     </div>
   </section>
 
-  <section id="curriculum">
+  <section id="gallery">
     <div class="w">
-      <div class="sh rv"><div><span class="cs">Section 03 // Curriculum</span><h2>AI 시대 게임 개발 과정 · 1,400시간</h2></div><span class="bar"></span><p>국비 KDT 33주 과정을 기획 · 개발 · 팀 프로젝트 · 아트 · 포트폴리오 순서로 다시 짜고, 수업 자료와 실습 프로젝트를 직접 만들었습니다.</p></div>
-      <div class="cur">
-        <div class="mods rv" id="mods"></div>
-        <div class="curside rv">
-          <div class="screen"><div class="in"><div class="sl on" style="background-image:url('img/course-m2-cover.jpg')"></div><div class="scan"></div>
-            <div class="hudl"><span class="tagbox am">M2 LAB // FPS</span><span class="tagbox">UNITY 6000.6.7f1</span></div>
-            <div class="cap"><div><h3>M2 실습 프로젝트 실제 화면</h3><p>수업에서 학생이 단계별로 완성하는 FPS 실습. 적 처치 · 승패 판정 · HUD까지.</p></div></div>
-          </div></div>
-          <div class="deliv">
-            <div><b>21<small style="font-size:.5em">일</small></b><span>M1 일별 슬라이드 · 실습지 · 강사 준비 자료</span></div>
-            <div><b>5<small style="font-size:.5em">종</small></b><span>M2 실습 프로젝트: FPS · 플랫포머 · RPG · 2인 네트워크 · VR</span></div>
-            <div><b>10<small style="font-size:.5em">문항</small></b><span>M3 팀 프로젝트 평가 기준과 팀 운영 틀</span></div>
-            <div><b>8<small style="font-size:.5em">개</small></b><span>M4 아트 서브모듈과 유닛 구성</span></div>
-          </div>
-        </div>
-      </div>
+      <div class="sh rv"><div><span class="cs">Section 03 // Gallery</span><h2>플레이 화면</h2></div><span class="bar"></span><p>각 작업의 실제 실행 화면입니다. 누르면 해당 작업을 자세히 볼 수 있습니다.</p></div>
+      <div class="wall rv" id="wall"></div>
     </div>
   </section>
 
@@ -372,7 +351,7 @@ footer .cs{color:var(--dim)}
           <span class="cs am">OPERATOR // JES79</span>
           <h3>Dylan Jeong</h3>
           <div class="id">EAST SEA TEAM · KOREA</div>
-          <p class="sum">게임 개발자이자 게임 개발 강사입니다. 직접 만든 게임과 예제를 교재로 쓰고, AI 도구를 제작 과정에 넣어 짧은 기간에 플레이할 수 있는 결과물을 만드는 방식을 씁니다. 레벨 · 에셋 · 캡처를 코드로 자동 생성하는 파이프라인을 선호합니다.</p>
+          <p class="sum">게임 개발자이자 테크니컬 아티스트입니다. Unity와 Unreal로 게임플레이와 엔진 기능을 구현하고, 셰이더와 UI 연출을 다듬습니다. AI 도구를 제작 과정에 넣고 레벨 · 에셋 · 캡처를 코드로 자동 생성하는 파이프라인으로, 짧은 기간에 플레이할 수 있는 결과물을 만듭니다.</p>
           <a class="gh" href="https://github.com/jes79" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g data-i="github"></g></svg>GITHUB · JES79</a>
         </div>
         <div class="caps" id="caps"></div>
@@ -409,12 +388,12 @@ const ICON={
 const icon=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g>${ICON.frame}${ICON[n]}</g></svg>`;
 document.querySelectorAll("g[data-i]").forEach(g=>g.innerHTML=ICON.frame+ICON[g.dataset.i]);
 
-const CAT={game:"GAME",engine:"ENGINE",art:"TECH ART",tool:"TOOL",edu:"CURRICULUM"};
+const CAT={game:"GAME",engine:"ENGINE",art:"TECH ART",tool:"TOOL"};
 const W=[
  {id:"genre",n:"W-01",cat:"game",big:1,t:"GenreArcade",en:"18 Genre Remakes · Unity 6",eng:"UNITY 6000.6",
   img:"img/ga-07.jpg",hero:"img/ga-14.jpg",
   d:"장르 대표작 18편의 핵심 재미를 한 편씩 다시 만든 Unity 6 프로젝트. 하나의 공통 프레임워크 위에 서바이버부터 소울라이크 보스전까지 얹었습니다.",
-  goal:"장르마다 무엇이 재미의 핵심인지 플레이 가능한 형태로 빠르게 재현하고, 기획 수업의 비교 시연 자료로 씁니다.",
+  goal:"장르마다 무엇이 재미의 핵심인지 찾아, 플레이 가능한 형태로 빠르게 재현합니다.",
   m:["18","GAMES"],chips:["Unity 6","C#","URP","2D · 3D"],
   gal:["img/ga-all.jpg","img/ga-14.jpg","img/ga-07.jpg","img/ga-09.jpg","img/ga-04.jpg","img/ga-08.jpg","img/ga-12.jpg","img/ga-15.jpg","img/ga-02.jpg","img/ga-13.jpg","img/ga-10.jpg","img/ga-01.jpg","img/ga-17.jpg"],
   mets:[["18","편 장르 모작"],["1","통합 Windows 빌드"],["9 · 8 · 1","2D · 3D · 2.5D"]],
@@ -427,15 +406,15 @@ const W=[
  {id:"unreal",n:"W-02",cat:"engine",t:"Unreal AI Glossary",en:"187 Levels · UE 5.8 C++",eng:"UNREAL 5.8",
   img:"img/unreal-0501.jpg",hero:"img/unreal-0518.jpg",
   d:"게임 개발 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트. 레벨과 에셋을 모두 코드로 생성합니다.",
-  goal:"용어만으로는 전달되지 않는 엔진 기능을 켜고 끄며 비교하는 레벨로 만들어, AI에게 정확하게 요청하는 법을 가르칩니다.",
+  goal:"용어만으로는 전달되지 않는 엔진 기능을, 켜고 끄며 차이를 확인하는 레벨로 만듭니다.",
   m:["187","LEVELS"],chips:["UE 5.8","C++","Niagara","GAS"],
   gal:["img/unreal-0000_Hub.jpg","img/unreal-0501.jpg","img/unreal-0518.jpg","img/unreal-0503.jpg","img/unreal-0211.jpg","img/unreal-1001.jpg","img/unreal-1007.jpg","img/unreal-0412.jpg","img/unreal-0404.jpg","img/unreal-1012.jpg","img/unreal-1018.jpg","img/unreal-0703.jpg","img/unreal-0609.jpg"],
   mets:[["187","예제 레벨"],["11","분야"],["0","손으로 만든 레벨"]],
-  role:"C++ 프레임워크 · 레벨/에셋 생성 빌더 · 강의 모드 설계",
+  role:"C++ 프레임워크 · 레벨/에셋 생성 빌더 · 설명 오버레이 설계",
   hi:["레벨 · 머티리얼 · Niagara · 사운드 · Behavior Tree · StateTree · Level Sequence를 C++ 빌더가 생성",
       "Lumen · Nanite · Enhanced Input · GAS · PCG · MetaSounds · Chaos Destruction 등 엔진 기능을 레벨 단위로 비교 시연",
       "에디터 전용 기능이 필요한 14개는 Motion Matching 포즈 DB, World Partition 스트리밍 규칙 등으로 직접 구현",
-      "강의 모드: 단계별 설명 오버레이, 프레젠터 리모컨 대응, 레벨 간 진행 유지"]},
+      "설명 오버레이: 단계별 해설, 프레젠터 리모컨으로 넘기기, 레벨이 바뀌어도 진행 유지"]},
  {id:"unity",n:"W-03",cat:"engine",t:"Unity AI Glossary",en:"182 Scenes · Unity 6 URP",eng:"UNITY 6000.6",
   img:"img/0415_Hologram.jpg",hero:"img/0522_VFXGraph.jpg",
   d:"Unity 용어 182개를 켜기/끄기 비교가 되는 예제 씬으로 만든 Unity 6 URP 프로젝트. 씬 · 텍스처 · 사운드까지 에디터 스크립트로 생성합니다.",
@@ -471,16 +450,16 @@ const W=[
   hi:["홀로그램 스캔라인, 디졸브, 글리치, 액체 채움, 유리 굴절, 크로매틱 애버레이션 등 UI 전용 셰이더",
       "셰이더 파라미터를 DOTween으로 트윈하는 제어 스크립트 구조로 연출과 셰이더를 분리",
       "20번 이후 씬은 에디터 스크립트로 다시 만들 수 있고, 데모용 이미지도 코드로 생성"]},
- {id:"companion",n:"W-06",cat:"tool",t:"강의 동반자",en:"Lecture Companion · Desktop App",eng:"UNITY 6000.6",
+ {id:"companion",n:"W-06",cat:"tool",t:"데스크톱 동반자",en:"Desktop Companion · Unity App",eng:"UNITY 6000.6",
   img:"img/comp-break.jpg",hero:"img/comp-break.jpg",
-  d:"수업 중 화면 위를 걸어 다니다 쉬는 시간과 점심을 알려 주는 Unity 데스크톱 앱. 오리지널 마스코트 3종을 고를 수 있고, 강의실 화면에 띄워 두는 용도로 만들었습니다.",
-  goal:"강사가 시계를 보지 않아도 쉬는 시간 · 점심이 자연스럽게 안내되게 합니다.",
+  d:"화면 위를 걸어 다니다 쉬는 시간과 점심을 알려 주는 Unity 데스크톱 앱. 오리지널 마스코트 3종 중에서 고를 수 있습니다.",
+  goal:"작업하는 동안 시계를 보지 않아도 쉬는 시간과 점심이 자연스럽게 안내되게 합니다.",
   m:["3","SKINS"],chips:["Unity 6","Windows","Desktop","Pixel Anim"],
   gal:["img/comp-break.jpg","img/comp-mascot.jpg","img/comp-kitten.jpg","img/comp-panel.jpg"],
   mets:[["3종","오리지널 마스코트"],["21","포즈 애니메이션"],["Win64","데스크톱 빌드"]],
   role:"기획 · Unity 데스크톱 클라이언트 · 캐릭터 애니메이션 · 배포 검증",
   hi:["투명 창 위 마스코트가 작업 표시줄을 걷고, 쉬는 시간 · 점심에는 큰 그림과 알림으로 전환",
-      "첫 수업 시각 · 수업/휴식 분 · 교시 · 점심을 설정하는 시간표 관리 창",
+      "시작 시각 · 작업/휴식 분 · 횟수 · 점심을 설정하는 시간표 관리 창",
       "걷기 · 하품 · 털 고르기 등 포즈 21종을 크기별 스프라이트로 제작",
       "검증을 통과한 빌드만 실행되도록 EXE/DLL 해시를 확인하는 배포 구조"]},
  {id:"shader",n:"W-07",cat:"art",t:"Shader StartUp",en:"Shader Fundamentals · ShaderLab",eng:"UNITY 6000.6",
@@ -493,48 +472,24 @@ const W=[
   role:"셰이더 작성 · 실습 단계 설계",
   hi:["텍스처 Lerp, UV 흐름, 노이즈 기반 불꽃, 버텍스 컬러 마스크 순서로 쌓아 올린 단계형 구성",
       "노멀 맵 두 장을 흘려 만든 물 표면과 반사로 마무리",
-      "MatCap · 림 라이트 · 디졸브를 캐릭터 모델에 적용해 비교"]},
- {id:"course",n:"W-08",cat:"edu",t:"AI 시대 게임 개발 과정",en:"1,400h Curriculum Design",eng:"UNITY · AI",
-  img:"img/course-m2-cover.jpg",hero:"img/course-m2-cover.jpg",
-  d:"33주 1,400시간 국비 과정을 AI 도구를 쓰는 제작 흐름에 맞춰 다시 설계했습니다. 일별 수업 자료와 실습 프로젝트를 직접 만듭니다.",
-  goal:"AI 도구를 쓰는 제작 흐름에 맞춰, 수료할 때 학생마다 포트폴리오가 남는 과정을 만듭니다.",
-  m:["1,400","HOURS"],chips:["교육 설계","Unity","AI 활용"],
-  gal:["img/course-m2-cover.jpg","img/course-m2-a32-after.jpg","img/course-m2-a34-lose.jpg"],
-  mets:[["1,400h","전체 과정"],["5종","M2 실습 게임"],["21일","M1 일별 자료"]],
-  role:"과정 설계 · 교안 · 실습 프로젝트 제작 · 평가 기준 설계",
-  hi:["기획(M1) → 개발(M2) → 팀 프로젝트 · VR(M3) → 아트(M4) → 팀 프로젝트 2 · 포트폴리오(M5) 순서로 공식 과목 시수에 맞춰 재구성",
-      "M1 21일치 슬라이드 · 실습지 · 강사 준비 자료",
-      "M2 실습 게임 5종(FPS · 플랫포머 · RPG · 2인 네트워크 · VR)을 시작판과 완성판으로 제작",
-      "M3 팀 프로젝트 평가 10문항을 Git 기록 · 기획서 · 시연 증거와 연결"],
-  link:"#curriculum"}
-];
-
-const MODS=[
- {k:"M1",t:"기획",h:164,c:"#ffa21f",d:"콘텐츠 레벨 디자인 · 시스템 기획 · 메타버스 게임 플랫폼",p:[80,50,32,2]},
- {k:"M2",t:"개발",h:400,c:"#3fd8ff",d:"엔진 기초 · 게임 프로그래밍 · 그래픽 · 서버/네트워크 · VR",p:[120,168,40,32,40]},
- {k:"M3",t:"팀 프로젝트 · VR",h:225,c:"#2fd6b5",d:"HMD 실습 · VR 팀별 프로젝트 · 취업 특강",p:[17,200,8]},
- {k:"M4",t:"아트",h:390,c:"#ff4b6e",d:"2D 컨셉 · 픽셀 아트 · 3D 모델링/텍스처/애니메이션 · AI 아트 · 스타일 통일",p:[40,80,40,70,40,40,50,30]},
- {k:"M5",t:"팀 프로젝트 2 · 포트폴리오",h:221,c:"#b07cff",d:"에셋 확정 · 제작 스프린트 · 포트폴리오 패키징 · 출시 · 발표",p:[20,100,60,40]}
+      "MatCap · 림 라이트 · 디졸브를 캐릭터 모델에 적용해 비교"]}
 ];
 
 const LOG=[
- ["2026-11-27","un","Unity 6000.6.7f1 · URP","M2 실습 프로젝트","FPS · 플랫포머 · RPG · 2인 네트워크 · VR","5 LABS","course"],
- ["2026-11-21","un","Unity 6000.6.7f1 · Win64","강의 동반자","투명 데스크톱 창 · 해시 검증 배포","3 SKINS","companion"],
+ ["2026-11-21","un","Unity 6000.6.7f1 · Win64","데스크톱 동반자","투명 데스크톱 창 · 해시 검증 배포","3 SKINS","companion"],
  ["2026-11-13","un","Unity 6000.6.7f1 · Android","하루 배달합니다","세로 모바일 · 카페 창업 성장","6 STAGES","haru"],
  ["2026-11-02","un","Unity 6000.6 · URP","UI Effects Playground","Shader Graph · HLSL · DOTween","40 SCENES","uifx"],
  ["2026-10-29","un","Unity 6000.6.4f1","GenreArcade","장르 모작 프레임워크 · Windows 빌드","18 GAMES","genre"],
  ["2026-10-29","hd","Unity 6000.6 · HDRP 17.6","HDRP Study","시네마틱 연출 · Cinemachine · Timeline · Recorder","CINEMATIC",null],
- ["2026-10-29","un","Unity 6000.6.7f1 · URP","AI Skills Lab","AI 코딩 플러그인 사용 전후 비교 예제","LAB",null],
  ["2026-10-28","ue","Unreal Engine 5.8 · C++","Unreal AI Glossary","Lumen · Nanite · Niagara · GAS · PCG","187 LEVELS","unreal"],
  ["2026-10-28","un","Unity 6000.6.4f1 · URP 17.6","Unity AI Glossary","VFX Graph · Cinemachine · AI Navigation","182 SCENES","unity"],
  ["2026-10-28","un","Unity · URP","SemiReal Ink Character Shader","세미리얼 + 먹 아웃라인 · 피부 SSS · 재질 판별","SHADER",null],
- ["2026-10-18","un","Unity 6 · NGO 2.13","Network Lesson","Netcode 접속 · 예측 · 보정 · Relay","NETCODE",null],
  ["2026-10-07","un","Unity 6000.6.0f1","Shader StartUp","ShaderLab · Surface Shader","13 SCENES","shader"],
  ["2026-10-06","un","Unity 6.3 · URP","Cyberpunk BG Template","사이버펑크 배경 제작 템플릿","TEMPLATE",null]
 ];
 
 const ENG=[
- {t:"UNITY 6",n:12,u:"PROJECTS",p:"6000.6.x · URP · HDRP · Android · Win64. 게임, 예제, 셰이더, 데스크톱 앱, 네트워크.",c:"var(--cyan)",w:92},
+ {t:"UNITY 6",n:9,u:"PROJECTS",p:"6000.6.x · URP · HDRP · Android · Win64. 게임, 엔진 예제, 셰이더, 데스크톱 앱.",c:"var(--cyan)",w:92},
  {t:"UNREAL 5.8",n:1,u:"PROJECT",p:"C++ · 187 레벨 · 에셋 코드 생성. Lumen · Nanite · Niagara · GAS · PCG.",c:"var(--amber)",w:40},
  {t:"LANGUAGES",n:4,u:"",p:"C# · C++ · HLSL/ShaderLab · Python(빌드 · 캡처 자동화)",c:"var(--teal)",w:60}
 ];
@@ -544,7 +499,7 @@ const CAPS=[
  ["cube","ENGINE","Unreal 5 C++, GAS · StateTree · Niagara · PCG, 에디터 빌더와 커맨드렛"],
  ["spark","TECH ART","HLSL · Shader Graph · URP/HDRP, UI 셰이더, VFX · 포스트 프로세싱"],
  ["robot","PIPELINE","AI 활용 제작, 씬 · 에셋 · 스크린샷 자동 생성, 배치 빌드 · 검증"],
- ["training","EDUCATION","1,400시간 과정 설계, 실습 프로젝트 · 평가 기준 · 강의 도구 제작"]
+ ["monitor","PLATFORM","Windows · Android 빌드, 투명 창 데스크톱 앱, 세로 모바일 UI"]
 ];
 
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -589,10 +544,10 @@ $("#logRows").innerHTML=LOG.map(([d,k,e,p,s,r,id])=>`<tr${id?` data-id="${id}" t
 $("#logRows").addEventListener("click",e=>{const r=e.target.closest("tr[data-id]");if(r)openCase(r.dataset.id)});
 $("#logRows").addEventListener("keydown",e=>{const r=e.target.closest("tr[data-id]");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openCase(r.dataset.id)}});
 
-/* curriculum */
-$("#mods").innerHTML=MODS.map(m=>{const t=m.p.reduce((a,b)=>a+b,0);return `<div class="mod"><div class="in">
-  <span class="k" style="color:${m.c}">${m.k}</span><h4>${m.t}</h4><span class="h">${m.h}<small> H</small></span><p>${m.d}</p>
-  <div class="parts">${m.p.map((h,i)=>`<i style="flex:${h};background:${m.c};opacity:${1-i*.09}" title="${h}h"></i>`).join("")}</div></div></div>`}).join("");
+/* gallery */
+const GAL=[["ga-14","genre","b"],["unreal-0501","unreal",""],["haru-title","haru","t"],["0522_VFXGraph","unity",""],["ga-09","genre",""],["ui-cover","uifx",""],["unreal-1007","unreal","b"],["comp-break","companion",""],["ga-12","genre",""],["haru-cafe","haru","t"],["unity-0501_ParticleSystem","unity",""],["ga-04","genre",""],["unreal-0211","unreal",""],["ga-15","genre",""],["ui-dissolve","uifx",""],["shader-cover","shader",""],["ga-08","genre",""],["unreal-1012","unreal",""],["ga-13","genre",""],["unreal-0518","unreal",""],["1013_GPUInstancing","unity",""],["ga-02","genre",""]];
+$("#wall").innerHTML=GAL.map(([f,id,c])=>{const w=W.find(x=>x.id===id);return `<button class="gi ${c}" data-id="${id}" style="background-image:url('img/${f}.jpg')" aria-label="${esc(w.t)} 화면 자세히 보기"><span>${w.n} · ${esc(w.t)}</span></button>`}).join("");
+$("#wall").addEventListener("click",e=>{const b=e.target.closest(".gi");if(b)openCase(b.dataset.id)});
 
 /* profile caps */
 $("#caps").innerHTML=CAPS.map(([i,t,d])=>`<div class="cap">${icon(i)}<b>${t}</b><span>${d}</span></div>`).join("");
@@ -633,7 +588,7 @@ document.addEventListener("keydown",e=>{if(!$("#modal").classList.contains("on")
 /* nav highlight + reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in-view");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
-const secs=["works","engine","curriculum","profile"].map(id=>document.getElementById(id));
+const secs=["works","engine","gallery","profile"].map(id=>document.getElementById(id));
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
 secs.forEach(s=>so.observe(s));
 $("#yr").textContent=new Date().getFullYear();
