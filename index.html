@@ -124,6 +124,7 @@ section{padding:72px 0 24px}
 .card .en{font-family:var(--hud);font-size:11px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
 .card h3{font-size:19px;font-weight:800;line-height:1.3}
 .card p{color:var(--mut);font-size:14px;word-break:keep-all;flex:1}
+.card .orig{font-size:12px;color:var(--cyan);margin-top:-4px}
 .card .ft{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
 .chips{display:flex;flex-wrap:wrap;gap:5px}
 .chips span{font-family:var(--hud);font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--mut);border:1px solid var(--line);padding:2px 7px}
@@ -131,36 +132,27 @@ section{padding:72px 0 24px}
 .metric b{font-family:var(--hud);font-size:26px;font-weight:700;color:var(--amber)}
 .metric span{display:block;font-family:var(--hud);font-size:10px;letter-spacing:.16em;color:var(--mut);margin-top:4px}
 .card.big{grid-column:span 2;grid-row:span 2}
-.card.big .th{aspect-ratio:auto;flex:1;min-height:340px}
+.card.big .th{aspect-ratio:auto;flex:1 1 auto;min-height:340px}
+.card.big .bd{flex:0 0 auto}
 .card.big h3{font-size:26px}
 
-/* engine log */
-.eng{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
-.engs{display:grid;gap:12px}
-.ecard{background:var(--line);padding:1px;clip-path:var(--cut)}
-.ecard .in{clip-path:var(--cut);background:var(--panel2);padding:18px 20px}
-.ecard .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.ecard h4{font-family:var(--hud);font-size:20px;font-weight:700;letter-spacing:.06em}
-.ecard .n{font-family:var(--hud);font-size:30px;font-weight:700;color:var(--amber);line-height:1}
-.ecard .n small{font-size:12px;color:var(--mut);letter-spacing:.14em;margin-left:4px}
-.ecard p{color:var(--mut);font-size:13px;margin-top:8px;word-break:keep-all}
-.meter{height:4px;background:#ffffff12;margin-top:12px}
-.meter i{display:block;height:100%;background:var(--cyan)}
-.log{background:var(--line);padding:1px;clip-path:var(--cut)}
-.log .in{clip-path:var(--cut);background:var(--panel2);overflow-x:auto}
-.log table{width:100%;border-collapse:collapse;font-size:14px}
-.log th{font-family:var(--hud);font-size:11px;letter-spacing:.16em;color:var(--dim);text-align:left;font-weight:600;padding:14px 16px;border-bottom:1px solid var(--line2)}
-.log td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-.log tr:last-child td{border-bottom:0}
-.log tbody tr{transition:background .15s}
-.log tbody tr:hover{background:#3fd8ff0d}
-.log tbody tr[data-id]{cursor:pointer}
-.log .d{font-family:var(--mono);font-size:12px;color:var(--mut);white-space:nowrap}
-.log .e{font-family:var(--hud);font-weight:600;letter-spacing:.04em;white-space:nowrap}
-.log .e.un{color:var(--cyan)} .log .e.ue{color:var(--amber)} .log .e.hd{color:var(--teal)}
-.log .p b{font-weight:700}
-.log .p span{display:block;color:var(--mut);font-size:13px;word-break:keep-all}
-.log .r{font-family:var(--hud);font-weight:700;color:var(--txt);white-space:nowrap;text-align:right}
+/* es engine */
+.esgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
+.esgrid .rv{position:relative}
+.esspec{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-top:14px;background:#0b1a2c99}
+.esspec div{padding:12px 14px;border-right:1px solid var(--line)}
+.esspec div:last-child{border-right:0}
+.esspec b{font-family:var(--hud);font-size:26px;font-weight:700;color:var(--amber);display:block;line-height:1.1}
+.esspec b small{font-size:.5em}
+.esspec span{font-size:12px;color:var(--mut)}
+.eslog{display:grid;gap:8px;max-height:640px;overflow-y:auto;padding-right:4px}
+.esc{display:grid;grid-template-columns:120px 1fr;gap:14px;text-align:left;background:var(--panel2);border:1px solid var(--line);padding:8px;color:var(--txt);cursor:pointer;font:inherit;transition:border-color .15s,background .15s}
+.esc:hover,.esc:focus-visible{border-color:var(--amber);background:#11283f;outline:0}
+.esc .th{aspect-ratio:16/10;background:#000 center/cover no-repeat;border:1px solid var(--line)}
+.esc .bd{display:flex;flex-direction:column;gap:2px;min-width:0}
+.esc .cs{font-size:10px}
+.esc b{font-size:15px;font-weight:800}
+.esc .p{font-size:13px;color:var(--mut);word-break:keep-all;line-height:1.5}
 
 /* gallery */
 .wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:8px}
@@ -237,7 +229,7 @@ footer .cs{color:var(--dim)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.screen .sl{transition:none}}
 
 @media (max-width:1020px){
-  .hero .w,.eng,.cb{grid-template-columns:minmax(0,1fr)}
+  .hero .w,.esgrid,.cb{grid-template-columns:minmax(0,1fr)}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wall{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:120px}
   .card.big{grid-column:span 2;grid-row:auto}
@@ -257,7 +249,8 @@ footer .cs{color:var(--dim)}
   .prof>.in{grid-template-columns:minmax(0,1fr);padding:22px}
   .av{width:120px}
   .cap{grid-template-columns:24px 1fr}.cap span{grid-column:2}
-  .log .hide-s{display:none}
+  .esspec{grid-template-columns:repeat(2,1fr)}.esspec div:nth-child(2){border-right:0}.esspec div:nth-child(n+3){border-top:1px solid var(--line)}
+  .esc{grid-template-columns:96px 1fr}
   .titles{grid-template-columns:1fr}
   .status{display:none}
   .modal{padding:0}
@@ -275,7 +268,7 @@ footer .cs{color:var(--dim)}
     </a>
     <nav aria-label="섹션">
       <a href="#works"><i>01</i>WORKS</a>
-      <a href="#engine"><i>02</i>ENGINE LOG</a>
+      <a href="#engine"><i>02</i>ES ENGINE</a>
       <a href="#gallery"><i>03</i>GALLERY</a>
       <a href="#profile"><i>04</i>PROFILE</a>
     </nav>
@@ -298,7 +291,7 @@ footer .cs{color:var(--dim)}
           <div><b>18</b><span>Genre Remakes</span></div>
           <div><b>369</b><span>Levels · Scenes</span></div>
           <div><b>40</b><span>UI FX Scenes</span></div>
-          <div><b>10</b><span>Engine Projects</span></div>
+          <div><b>24</b><span>Works</span></div>
         </div>
       </div>
       <div class="heroart rv">
@@ -324,13 +317,21 @@ footer .cs{color:var(--dim)}
 
   <section id="engine">
     <div class="w">
-      <div class="sh rv"><div><span class="cs">Section 02 // Engine Log</span><h2>엔진 기록</h2></div><span class="bar"></span><p>어떤 엔진과 버전으로 무엇을 만들었는지, 저장소 기록 기준으로 정리했습니다.</p></div>
-      <div class="eng">
-        <div class="engs rv" id="engs"></div>
-        <div class="log rv"><div class="in"><table>
-          <thead><tr><th>DATE</th><th>ENGINE</th><th>PROJECT</th><th class="hide-s" style="text-align:right">RECORD</th></tr></thead>
-          <tbody id="logRows"></tbody>
-        </table></div></div>
+      <div class="sh rv"><div><span class="cs">Section 02 // ES Engine</span><h2>이에스 엔진 연구 기록</h2></div><span class="bar"></span><p>말로 지시하고 켜진 게임에서 바로 확인하는 1인 개발용 엔진. Rust · Bevy 0.20 위에 AI 조종, 재료 공방 직결, AI 플레이 테스터를 얹었습니다.</p></div>
+      <div class="esgrid">
+        <div class="rv">
+          <span class="corner tl"></span>
+          <div class="screen" id="esMain" role="button" tabindex="0" aria-label="이에스 엔진 자세히 보기"><div class="in"><div class="sl on" style="background-image:url('img/es/model-high.jpg')"></div><div class="scan"></div>
+            <div class="hudl"><span class="tagbox am">ES-01 // ENGINE</span><span class="tagbox">BEVY 0.20 · RUST</span></div>
+            <div class="cap"><div><h3>3D 생성 모델을 이에스 엔진에서 렌더</h3><p>게임용 3.7만 삼각형 · basic 약 257 FPS</p></div><span class="go">VIEW LOG ›</span></div></div></div>
+          <div class="esspec">
+            <div><b>52</b><span>AI 조종 도구</span></div>
+            <div><b>2</b><span>내보낸 게임 · Win/Web</span></div>
+            <div><b>1<small>초</small></b><span>공방 그림 반영</span></div>
+            <div><b>8</b><span>기록된 이정표</span></div>
+          </div>
+        </div>
+        <div class="eslog rv" id="esLog"></div>
       </div>
     </div>
   </section>
@@ -388,22 +389,10 @@ const ICON={
 const icon=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g>${ICON.frame}${ICON[n]}</g></svg>`;
 document.querySelectorAll("g[data-i]").forEach(g=>g.innerHTML=ICON.frame+ICON[g.dataset.i]);
 
-const CAT={game:"GAME",engine:"ENGINE",art:"TECH ART",tool:"TOOL"};
+const CAT={arcade:"GENRE ARCADE",game:"GAME",engine:"ENGINE",art:"TECH ART",tool:"TOOL"};
 const W=[
- {id:"genre",n:"W-01",cat:"game",big:1,t:"GenreArcade",en:"18 Genre Remakes · Unity 6",eng:"UNITY 6000.6",
-  img:"img/ga-07.jpg",hero:"img/ga-14.jpg",
-  d:"장르 대표작 18편의 핵심 재미를 한 편씩 다시 만든 Unity 6 프로젝트. 하나의 공통 프레임워크 위에 서바이버부터 소울라이크 보스전까지 얹었습니다.",
-  goal:"장르마다 무엇이 재미의 핵심인지 찾아, 플레이 가능한 형태로 빠르게 재현합니다.",
-  m:["18","GAMES"],chips:["Unity 6","C#","URP","2D · 3D"],
-  gal:["img/ga-all.jpg","img/ga-14.jpg","img/ga-07.jpg","img/ga-09.jpg","img/ga-04.jpg","img/ga-08.jpg","img/ga-12.jpg","img/ga-15.jpg","img/ga-02.jpg","img/ga-13.jpg","img/ga-10.jpg","img/ga-01.jpg","img/ga-17.jpg"],
-  mets:[["18","편 장르 모작"],["1","통합 Windows 빌드"],["9 · 8 · 1","2D · 3D · 2.5D"]],
-  role:"기획 · 게임플레이 프로그래밍 · 공통 프레임워크 설계 · 빌드",
-  hi:["공통 프레임워크(Services · EventBus · Fx · Sound · 입력 · 세션)를 먼저 만들고, 게임마다 별도 어셈블리로 분리해 서로 영향을 주지 않게 구성",
-      "스토리 · 대사 · 카메라 연출은 코드가 아닌 ScenarioAsset 데이터로 관리",
-      "서드파티 패키지 없이 Unity 기본 기능만 쓰고, 프레임당 할당 금지와 생성 오브젝트 풀링을 공통 규칙으로 적용",
-      "18편을 하나의 Windows 빌드로 묶고, 실행 인자로 원하는 게임을 바로 시작"],
-  titles:[["Survivor Knight","서바이버 액션"],["Star Wing","레일 슈팅"],["Summit Dash","플랫포머"],["Underworld Run","액션 로그라이크"],["Melon Merge","머지 퍼즐"],["Spire Deck","덱빌딩"],["Turbo Kart","카트 레이싱"],["Kingdom Defense","타워 디펜스"],["Monster Battle","턴제 몬스터 RPG"],["Danmaku Spell","탄막 슈팅"],["Ash Boss","소울라이크 보스전"],["Harvest Valley","농장 시뮬레이션"],["Elemental Fantasy","오픈필드 액션 RPG"],["Neon Strike","히어로 슈터"],["Beat Rush","리듬"],["Cold Hallway","1인칭 호러"],["Hollow Deeps","메트로배니아"],["Island Town","마을 꾸미기"]]},
- {id:"unreal",n:"W-02",cat:"engine",t:"Unreal AI Glossary",en:"187 Levels · UE 5.8 C++",eng:"UNREAL 5.8",
+ {"id": "g14", "n": "GA-14", "cat": "arcade", "t": "Neon Strike", "en": "히어로 슈터 (FPS) · 3D", "eng": "UNITY 6000.6", "img": "img/ga/14-1.jpg", "hero": "img/ga/14-1.jpg", "d": "네온 옥상에서 요원 '벡스'가 코어를 지키고 스파이크를 설치한 뒤, 거대 메크 '저거넛 MK-IV'를 궁극기로 쓰러뜨리는 1인칭 히어로 슈터.", "goal": "원작 '발로란트 · 오버워치'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["2", "라운드 + 보스"], "chips": ["Unity 6", "C#", "URP 3D", "히어로 슈터 (FPS)"], "gal": ["img/ga/14-1.jpg", "img/ga/14-3.jpg", "img/ga/14-4.jpg", "img/ga/14-2.jpg", "img/ga/14-0.jpg"], "mets": [["2", "라운드 + 보스"], ["25%", "보스 장갑 잠금"], ["12", "애니메이션 클립"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["조준 · 재장전 · 대시 · 수류탄 · 방어벽 · 궁극기 레일건 '라이트폴'", "라운드 1 방어 → 라운드 2 설치 → 보스전으로 이어지는 흐름", "보스는 체력 25%에서 장갑을 잠가 궁극기로만 끝낼 수 있음"], "orig": "발로란트 · 오버워치", "big": 1},
+ {id:"unreal",n:"W-01",cat:"engine",t:"Unreal AI Glossary",en:"187 Levels · UE 5.8 C++",eng:"UNREAL 5.8",
   img:"img/unreal-0501.jpg",hero:"img/unreal-0518.jpg",
   d:"게임 개발 용어 187개를 각각 동작하는 예제 레벨로 구현한 UE 5.8 C++ 프로젝트. 레벨과 에셋을 모두 코드로 생성합니다.",
   goal:"용어만으로는 전달되지 않는 엔진 기능을, 켜고 끄며 차이를 확인하는 레벨로 만듭니다.",
@@ -415,19 +404,9 @@ const W=[
       "Lumen · Nanite · Enhanced Input · GAS · PCG · MetaSounds · Chaos Destruction 등 엔진 기능을 레벨 단위로 비교 시연",
       "에디터 전용 기능이 필요한 14개는 Motion Matching 포즈 DB, World Partition 스트리밍 규칙 등으로 직접 구현",
       "설명 오버레이: 단계별 해설, 프레젠터 리모컨으로 넘기기, 레벨이 바뀌어도 진행 유지"]},
- {id:"unity",n:"W-03",cat:"engine",t:"Unity AI Glossary",en:"182 Scenes · Unity 6 URP",eng:"UNITY 6000.6",
-  img:"img/0415_Hologram.jpg",hero:"img/0522_VFXGraph.jpg",
-  d:"Unity 용어 182개를 켜기/끄기 비교가 되는 예제 씬으로 만든 Unity 6 URP 프로젝트. 씬 · 텍스처 · 사운드까지 에디터 스크립트로 생성합니다.",
-  goal:"AI에게 기능을 요청할 때 필요한 용어 182개를, 바로 실행해 차이를 확인할 수 있는 씬으로 만듭니다.",
-  m:["182","SCENES"],chips:["Unity 6","URP 17.6","HLSL","VFX"],
-  gal:["img/unity-0000_Hub.jpg","img/0415_Hologram.jpg","img/0522_VFXGraph.jpg","img/unity-0501_ParticleSystem.jpg","img/0516_AuraBuff.jpg","img/1013_GPUInstancing.jpg","img/unity-0615_Minimap.jpg","img/0706_FieldOfView.jpg","img/unity-0711_AStar.jpg"],
-  mets:[["182","예제 씬"],["163","런타임 데모"],["11","분야"]],
-  role:"씬 빌더 · 데모 스크립트 · 셰이더 · 검증 도구",
-  hi:["Build All Scenes 한 번으로 씬 · 머티리얼 · 생성 에셋 전체를 다시 만들고 Build Settings까지 등록",
-      "셰이더 컴파일 오류 · Missing Script · 분홍 머티리얼을 잡는 일괄 검증 도구",
-      "자동 스크린샷 플레이어로 문서 이미지를 생성하고, 정보 패널이 데모를 가리는지 자동 점검",
-      "GPU 입자 5만 개 포탈, GPU Instancing 나무 1,000그루, A* 길찾기 등 기능별 실측 데모"]},
- {id:"haru",n:"W-04",cat:"game",t:"하루 배달합니다",en:"Haru Delivers · Mobile",eng:"UNITY 6000.6",
+ {"id": "g07", "n": "GA-07", "cat": "arcade", "t": "Turbo Kart", "en": "카트 레이싱 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/07-3.jpg", "hero": "img/ga/07-3.jpg", "d": "신스웨이브 노을 트랙에서 AI 라이벌 5명과 3바퀴를 도는 카트 레이싱.", "goal": "원작 '마리오 카트'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["6", "카트"], "chips": ["Unity 6", "C#", "URP 3D", "카트 레이싱"], "gal": ["img/ga/07-3.jpg", "img/ga/07-0.jpg", "img/ga/07-1.jpg", "img/ga/07-2.jpg", "img/ga/07-4.jpg"], "mets": [["6", "카트"], ["3", "바퀴"], ["3분", "한 경기"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["드리프트로 충전하는 미니 터보 (파랑 → 주황 → 보라 불꽃)", "부스트 패드와 아이템 상자 (버섯 · 초록 등껍질 · 바나나), 출발 직전 로켓 스타트", "카트 6대는 VARCO 3D 모델, 트랙 · 그림 · 소리는 코드로 생성"], "orig": "마리오 카트"},
+ {"id": "sr", "n": "W-06", "cat": "art", "t": "SemiReal Ink Character Shader", "en": "Semi-real · 3-Point Light · Ink Outline", "eng": "UNITY 6000.6 URP", "img": "img/sr-overview_wipe.jpg", "hero": "img/sr-overview_wipe.jpg", "d": "조선 스팀펑크 캐릭터에 입힌 세미리얼 + 3포인트 조명 + 먹 아웃라인 셰이더. 원본(URP Lit)과 가운데 선을 끌어 반씩 비교하는 뷰어가 들어 있습니다.", "goal": "피부 · 천 · 금속 · 보석이 한 텍스처에 섞인 캐릭터를 재질마다 다르게 그리고, 원본과 바로 비교해 확인합니다.", "m": ["4", "COMPARE MODES"], "chips": ["URP 17.6", "HLSL", "SSS", "Outline"], "gal": ["img/sr-overview_wipe.jpg", "img/sr-face_wipe.jpg", "img/sr-gold_embroidery_wipe.jpg", "img/sr-material_masks.jpg", "img/sr-side_by_side.jpg"], "mets": [["4", "비교 모드"], ["4", "재질 판별"], ["3", "포인트 조명"]], "role": "셰이더 작성 · 비교 뷰어 · 장면 빌더", "hi": ["피부 SSS(붉은 반그림자 · 얇은 곳 투과광) · 천 광택 · 금속 BRDF와 반사 프로브 · 보석 재질을 픽셀 단위로 분리", "마스크 맵(R 금속 · G 보석 · B 은) 또는 색상 · 채도 · 밝기 기반 자동 판별", "키는 장면 라이트, 필 · 림은 셰이더 안에서 카메라 기준으로 고정되는 3포인트 조명", "와이프 · 나란히 · 원본만 · 새 셰이더만 비교 모드와 재질 판별 보기, 붓 느낌 먹 아웃라인"]},
+ {id:"haru",n:"W-03",cat:"game",t:"하루 배달합니다",en:"Haru Delivers · Mobile",eng:"UNITY 6000.6",
   img:"img/haru-cover.jpg",hero:"img/haru-cover.jpg",
   d:"작은 카페를 열려는 하루가 한 집씩 배달하며 창업자금을 모으는 안드로이드용 세로 한 손 반방치 배달 게임.",
   goal:"짧게 켜서 한 손으로 즐기는 모바일 게임에서, 직접 배달하는 손맛과 켜 두기만 해도 쌓이는 보상을 함께 설계합니다.",
@@ -439,7 +418,22 @@ const W=[
       "공동현관 비밀번호, 배달 요청 퍼즐, 문 앞 사진 등 짧은 손맛 이벤트",
       "창업자금이 쌓일 때마다 가게가 한 단계씩 완성되는 6단계 카페 성장과 개업 카드",
       "보상형 광고와 광고 제거 구매만 쓰는 비강제 수익 모델"]},
- {id:"uifx",n:"W-05",cat:"art",t:"UI Effects Playground",en:"40 UI Motion & Shader Scenes",eng:"UNITY 6 URP",
+ {"id": "g11", "n": "GA-11", "cat": "arcade", "t": "Ash Boss", "en": "소울라이크 보스전 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/11-3.jpg", "hero": "img/ga/11-3.jpg", "d": "축복의 자리에서 출발해 안개 문을 지나 '잿빛 수문장 모그레이브'와 싸우는 3인칭 보스전.", "goal": "원작 '엘든 링'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["2", "페이즈"], "chips": ["Unity 6", "C#", "URP 3D", "소울라이크 보스전"], "gal": ["img/ga/11-3.jpg", "img/ga/11-1.jpg", "img/ga/11-2.jpg", "img/ga/11-4.jpg", "img/ga/11-0.jpg"], "mets": [["2", "페이즈"], ["16", "애니메이션 클립"], ["3분", "한 판"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["약공격 3타 · 차지 강공격 · 무적 구르기 · 회복약 · 스태미나", "체력 50%에서 컷신과 함께 2페이즈 (불타는 대검, 불씨 폭풍)", "캐릭터 · 무기는 리깅된 VARCO 3D 모델, 클립 16개 추출, 이펙트는 모두 코드"], "orig": "엘든 링"},
+ {id:"unity",n:"W-02",cat:"engine",t:"Unity AI Glossary",en:"182 Scenes · Unity 6 URP",eng:"UNITY 6000.6",
+  img:"img/0415_Hologram.jpg",hero:"img/0522_VFXGraph.jpg",
+  d:"Unity 용어 182개를 켜기/끄기 비교가 되는 예제 씬으로 만든 Unity 6 URP 프로젝트. 씬 · 텍스처 · 사운드까지 에디터 스크립트로 생성합니다.",
+  goal:"AI에게 기능을 요청할 때 필요한 용어 182개를, 바로 실행해 차이를 확인할 수 있는 씬으로 만듭니다.",
+  m:["182","SCENES"],chips:["Unity 6","URP 17.6","HLSL","VFX"],
+  gal:["img/unity-0000_Hub.jpg","img/0415_Hologram.jpg","img/0522_VFXGraph.jpg","img/unity-0501_ParticleSystem.jpg","img/0516_AuraBuff.jpg","img/1013_GPUInstancing.jpg","img/unity-0615_Minimap.jpg","img/0706_FieldOfView.jpg","img/unity-0711_AStar.jpg"],
+  mets:[["182","예제 씬"],["163","런타임 데모"],["11","분야"]],
+  role:"씬 빌더 · 데모 스크립트 · 셰이더 · 검증 도구",
+  hi:["Build All Scenes 한 번으로 씬 · 머티리얼 · 생성 에셋 전체를 다시 만들고 Build Settings까지 등록",
+      "셰이더 컴파일 오류 · Missing Script · 분홍 머티리얼을 잡는 일괄 검증 도구",
+      "자동 스크린샷 플레이어로 문서 이미지를 생성하고, 정보 패널이 데모를 가리는지 자동 점검",
+      "GPU 입자 5만 개 포탈, GPU Instancing 나무 1,000그루, A* 길찾기 등 기능별 실측 데모"]},
+ {"id": "g09", "n": "GA-09", "cat": "arcade", "t": "Monster Battle", "en": "턴제 몬스터 RPG · 2D", "eng": "UNITY 6000.6", "img": "img/ga/09-0.jpg", "hero": "img/ga/09-0.jpg", "d": "기술 4개 · 가방 · 교체 · 도망 중에서 고르는 턴제 몬스터 배틀. 상성에 따라 효과가 갈리고, 라이벌의 몬스터 2마리를 이기면 승리합니다.", "goal": "원작 '포켓몬스터'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["4", "기술 칸"], "chips": ["Unity 6", "C#", "URP 2D", "턴제 몬스터 RPG"], "gal": ["img/ga/09-0.jpg", "img/ga/09-4.jpg", "img/ga/09-1.jpg", "img/ga/09-2.jpg", "img/ga/09-3.jpg"], "mets": [["4", "기술 칸"], ["2", "라이벌 몬스터"], ["턴제", "속도 순 행동"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["속도 순서 · 상성표 · 경험치와 레벨 업", "HP가 줄어드는 잔상 막대, 타자기 메시지, 치명타 때 확대 연출", "자체 후처리 룩과 보스전 전용 룩"], "orig": "포켓몬스터"},
+ {"id": "g04", "n": "GA-04", "cat": "arcade", "t": "Underworld Run", "en": "액션 로그라이크 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/04-1.jpg", "hero": "img/ga/04-1.jpg", "d": "타르타로스의 방 4개를 돌파하고 첫 번째 복수의 여신 '메가이라'와 싸우는 쿼터뷰 액션 로그라이크.", "goal": "원작 '하데스'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["4", "방"], "chips": ["Unity 6", "C#", "URP 3D", "액션 로그라이크"], "gal": ["img/ga/04-1.jpg", "img/ga/04-0.jpg", "img/ga/04-2.jpg", "img/ga/04-3.jpg", "img/ga/04-4.jpg"], "mets": [["4", "방"], ["3", "신의 은혜"], ["2", "보스 페이즈"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["3타 콤보 · 특수기 · 투척 · 무적 대시 · 대시 직후 강공격", "제우스 · 헤스티아 · 데메테르의 은혜를 고르면 공격 이펙트가 바뀜", "문에 표시된 보상을 보고 다음 방을 고르는 구조, 예고가 있는 보스 2페이즈"], "orig": "하데스"},
+ {id:"uifx",n:"W-04",cat:"art",t:"UI Effects Playground",en:"40 UI Motion & Shader Scenes",eng:"UNITY 6 URP",
   img:"img/ui-cover.jpg",hero:"img/ui-cover.jpg",
   d:"게임 UI 연출 40가지를 씬 하나씩으로 만든 모음. 애니메이션 22종은 DOTween으로, 셰이더 18종은 커스텀 UI 셰이더로 구현했습니다.",
   goal:"게임 UI에 자주 쓰는 연출을 씬 단위 레시피로 정리해, 다른 프로젝트에 바로 옮겨 쓸 수 있게 합니다.",
@@ -450,53 +444,28 @@ const W=[
   hi:["홀로그램 스캔라인, 디졸브, 글리치, 액체 채움, 유리 굴절, 크로매틱 애버레이션 등 UI 전용 셰이더",
       "셰이더 파라미터를 DOTween으로 트윈하는 제어 스크립트 구조로 연출과 셰이더를 분리",
       "20번 이후 씬은 에디터 스크립트로 다시 만들 수 있고, 데모용 이미지도 코드로 생성"]},
- {id:"companion",n:"W-06",cat:"tool",t:"데스크톱 동반자",en:"Desktop Companion · Unity App",eng:"UNITY 6000.6",
-  img:"img/comp-break.jpg",hero:"img/comp-break.jpg",
-  d:"화면 위를 걸어 다니다 쉬는 시간과 점심을 알려 주는 Unity 데스크톱 앱. 오리지널 마스코트 3종 중에서 고를 수 있습니다.",
-  goal:"작업하는 동안 시계를 보지 않아도 쉬는 시간과 점심이 자연스럽게 안내되게 합니다.",
-  m:["3","SKINS"],chips:["Unity 6","Windows","Desktop","Pixel Anim"],
-  gal:["img/comp-break.jpg","img/comp-mascot.jpg","img/comp-kitten.jpg","img/comp-panel.jpg"],
-  mets:[["3종","오리지널 마스코트"],["21","포즈 애니메이션"],["Win64","데스크톱 빌드"]],
-  role:"기획 · Unity 데스크톱 클라이언트 · 캐릭터 애니메이션 · 배포 검증",
-  hi:["투명 창 위 마스코트가 작업 표시줄을 걷고, 쉬는 시간 · 점심에는 큰 그림과 알림으로 전환",
-      "시작 시각 · 작업/휴식 분 · 횟수 · 점심을 설정하는 시간표 관리 창",
-      "걷기 · 하품 · 털 고르기 등 포즈 21종을 크기별 스프라이트로 제작",
-      "검증을 통과한 빌드만 실행되도록 EXE/DLL 해시를 확인하는 배포 구조"]},
- {id:"shader",n:"W-07",cat:"art",t:"Shader StartUp",en:"Shader Fundamentals · ShaderLab",eng:"UNITY 6000.6",
-  img:"img/shader-cover.jpg",hero:"img/shader-cover.jpg",
-  d:"물 표면, 불, 실루엣, 디졸브, 버텍스 컬러 마스크까지 셰이더를 단계별로 직접 작성한 실습 프로젝트.",
-  goal:"노드 없이 코드로 셰이더를 쓰며 UV · 노멀 · 라이팅 같은 렌더링 기초를 손에 익힙니다.",
-  m:["13","SHADER SCENES"],chips:["ShaderLab","HLSL","Surface Shader"],
-  gal:["img/shader-cover.jpg","img/shader-sil.jpg","img/shader-sunset.jpg","img/shader-dissolve.jpg","img/shader-robot.jpg"],
-  mets:[["13","실습 씬"],["Lerp · UV","기초부터"],["Water","최종 실습"]],
-  role:"셰이더 작성 · 실습 단계 설계",
-  hi:["텍스처 Lerp, UV 흐름, 노이즈 기반 불꽃, 버텍스 컬러 마스크 순서로 쌓아 올린 단계형 구성",
-      "노멀 맵 두 장을 흘려 만든 물 표면과 반사로 마무리",
-      "MatCap · 림 라이트 · 디졸브를 캐릭터 모델에 적용해 비교"]}
+ {"id": "g13", "n": "GA-13", "cat": "arcade", "t": "Elemental Fantasy", "en": "오픈필드 액션 RPG · 3D", "eng": "UNITY 6000.6", "img": "img/ga/13-2.jpg", "hero": "img/ga/13-2.jpg", "d": "불 · 물 · 번개 원소 캐릭터 3명을 바꿔 가며 들판을 지나 '유적 골렘'을 깨우는 툰 셰이딩 액션 RPG.", "goal": "원작 '원신'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["3", "파티원"], "chips": ["Unity 6", "C#", "URP 3D", "오픈필드 액션 RPG"], "gal": ["img/ga/13-2.jpg", "img/ga/13-0.jpg", "img/ga/13-1.jpg", "img/ga/13-3.jpg", "img/ga/13-4.jpg"], "mets": [["3", "파티원"], ["32", "애니메이션 클립"], ["2", "보스 페이즈"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["원소 스킬 · 원소 폭발 · 캐릭터 교체 · 무적 대시", "웨이포인트 · 상자 · 슬라임 무리 · 고블린 캠프 · 2페이즈 보스", "승리 뒤 별똥별이 금빛으로 바뀌는 기원 연출, VARCO 3D 리그 5개 · 클립 32개"], "orig": "원신"},
+ {"id": "g08", "n": "GA-08", "cat": "arcade", "t": "Kingdom Defense", "en": "타워 디펜스 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/08-0.jpg", "hero": "img/ga/08-0.jpg", "d": "구불구불한 길로 오는 적을 탑과 영웅으로 막는 타워 디펜스. 6웨이브를 버티고 7웨이브 보스를 잡으면 승리합니다.", "goal": "원작 '킹덤 러시'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["4", "탑 종류"], "chips": ["Unity 6", "C#", "URP 2D", "타워 디펜스"], "gal": ["img/ga/08-0.jpg", "img/ga/08-2.jpg", "img/ga/08-3.jpg", "img/ga/08-4.jpg", "img/ga/08-1.jpg"], "mets": [["4", "탑 종류"], ["7", "웨이브"], ["1", "영웅"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["받침대를 누르면 열리는 원형 메뉴로 궁수 · 마법사 · 포병 · 병영 건설, 업그레이드 · 판매", "영웅을 움직여 새는 길을 막고, 다음 웨이브를 일찍 부르면 보너스 골드", "보스 등장 · 처치 카메라 연출, 빛 웅덩이와 구름 그림자"], "orig": "킹덤 러시"},
+ {"id": "companion", "n": "W-05", "cat": "tool", "t": "데스크톱 동반자", "en": "Desktop Companion · Unity App", "eng": "UNITY 6000.6", "img": "img/comp-skins.jpg", "hero": "img/comp-skins.jpg", "d": "화면 위를 걷다가 쉬는 시간과 점심을 작전 보고 말투로 알려 주는 Unity 데스크톱 앱. 하늘 · 크림 · 남색 오리지널 마스코트 3종 중에서 고릅니다.", "goal": "작업하는 동안 시계를 보지 않아도 쉬는 시간과 점심이 자연스럽게 안내되게 합니다.", "m": ["3", "SKINS"], "chips": ["Unity 6", "Windows", "Desktop", "2D Anim"], "gal": ["img/comp-skins.jpg", "img/comp-alert.jpg", "img/comp-B.jpg", "img/comp-A.jpg", "img/comp-C.jpg", "img/comp-icon.jpg"], "mets": [["3종", "오리지널 마스코트"], ["21", "포즈 × 2프레임"], ["11/27", "최신 배포"]], "role": "기획 · Unity 데스크톱 클라이언트 · 캐릭터 애니메이션 · 배포 검증", "hi": ["투명 창 위 마스코트가 작업 표시줄을 걷고, 알림 때는 큰 그림과 작전 보고 대사로 전환", "모습마다 걷기 · 하품 · 털 고르기 등 포즈 21종을 2프레임 키 그림으로 제작", "시작 시각 · 작업/휴식 분 · 횟수 · 점심을 설정하는 시간표 관리 창", "검증을 통과한 빌드만 실행되도록 EXE/DLL 해시 확인, Windows 앱 아이콘 적용"]},
+ {"id": "g15", "n": "GA-15", "cat": "arcade", "t": "Beat Rush", "en": "리듬 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/15-3.jpg", "hero": "img/ga/15-3.jpg", "d": "다가오는 링이 원과 겹칠 때 누르는 리듬 게임. 도시 무대 위 마스코트와 관객이 박자에 맞춰 움직입니다.", "goal": "원작 'osu! · 리듬 세상'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["45ms", "PERFECT 판정"], "chips": ["Unity 6", "C#", "URP 2D", "리듬"], "gal": ["img/ga/15-3.jpg", "img/ga/15-4.jpg", "img/ga/15-1.jpg", "img/ga/15-2.jpg", "img/ga/15-0.jpg"], "mets": [["45ms", "PERFECT 판정"], ["2배", "피버 점수"], ["50", "콤보마다 연출"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["오디오 DSP 시간 기준 판정: PERFECT 45ms · GREAT 100ms · MISS 150ms", "길게 누르는 슬라이더 노트, 피버 모드에서 점수 2배", "박자에 맞춘 카메라 킥 · 배경 펄스 · 응원봉, 실수하면 마스코트가 삐침"], "orig": "osu! · 리듬 세상"},
+ {"id": "g02", "n": "GA-02", "cat": "arcade", "t": "Star Wing", "en": "레일 슈팅 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/02-4.jpg", "hero": "img/ga/02-4.jpg", "d": "황혼의 행성 위를 저공비행하며 적 편대 3개를 부수고, 궤도 항모 '리바이어선'의 원자로 4개와 코어를 터뜨리는 3D 레일 슈팅.", "goal": "원작 '스타폭스'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["3", "적 편대"], "chips": ["Unity 6", "C#", "URP 3D", "레일 슈팅"], "gal": ["img/ga/02-4.jpg", "img/ga/02-1.jpg", "img/ga/02-2.jpg", "img/ga/02-3.jpg", "img/ga/02-0.jpg"], "mets": [["3", "적 편대"], ["4", "동시 잠금 표적"], ["2.5분", "한 판"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["발사 버튼을 누르고 있으면 최대 4개 표적을 잠가 유도 노바 폭탄 발사", "배럴 롤로 적 탄을 되받아치기, 부스트 때 시야각 변화와 속도선", "기체 · 항모는 VARCO 3D 모델, 나머지 그림과 소리는 코드로 생성"], "orig": "스타폭스"},
+ {"id": "g12", "n": "GA-12", "cat": "arcade", "t": "Harvest Valley", "en": "농장 시뮬레이션 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/12-2.jpg", "hero": "img/ga/12-2.jpg", "d": "땅을 갈고 씨를 심고 물을 주고 거둬서 출하하는 농장 시뮬레이션. 축제 날까지 4,000골드를 모으면 승리합니다.", "goal": "원작 '스타듀 밸리'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["4,000g", "목표"], "chips": ["Unity 6", "C#", "URP 2D", "농장 시뮬레이션"], "gal": ["img/ga/12-2.jpg", "img/ga/12-0.jpg", "img/ga/12-1.jpg", "img/ga/12-3.jpg", "img/ga/12-4.jpg"], "mets": [["4,000g", "목표"], ["4", "시간대 룩"], ["6~20시", "하루"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["시계에 맞춰 아침 · 저녁 · 밤 · 축제 룩이 섞이는 조명", "물 준 작물이 아침마다 한 단계 자라고, 밤에 출하 정산", "Y 정렬 · 신 광선 · 구름 그림자 · 창문 불빛"], "orig": "스타듀 밸리"},
+ {"id": "g10", "n": "GA-10", "cat": "arcade", "t": "Danmaku Spell", "en": "탄막 슈팅 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/10-3.jpg", "hero": "img/ga/10-3.jpg", "d": "작은 판정으로 촘촘한 탄막을 피하며 요정을 쏘고, 스펠 카드를 선언하는 보스와 싸우는 세로 탄막 슈팅.", "goal": "원작 '동방 프로젝트'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["3", "전용 룩"], "chips": ["Unity 6", "C#", "URP 2D", "탄막 슈팅"], "gal": ["img/ga/10-3.jpg", "img/ga/10-4.jpg", "img/ga/10-1.jpg", "img/ga/10-2.jpg", "img/ga/10-0.jpg"], "mets": [["3", "전용 룩"], ["스펠 카드", "보스 패턴"], ["2D", "세로 슈팅"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["탄을 스치면 점수가 오르는 그레이즈, 파워 · 포인트 아이템, 폭탄", "스펠 카드 배경 · 초상 컷인 · 타이머 · 획득 보너스", "기본 · 스펠 카드 · 폭탄(색수차 · 렌즈 흔들림) 세 가지 후처리 룩"], "orig": "동방 프로젝트"},
+ {"id": "g18", "n": "GA-18", "cat": "arcade", "t": "Island Town", "en": "마을 꾸미기 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/18-2.jpg", "hero": "img/ga/18-2.jpg", "d": "바다를 누르면 섬이 솟고, 블록을 쌓으면 이웃에 맞춰 집 · 다리 · 지붕 · 계단이 저절로 모양을 바꾸는 디오라마.", "goal": "원작 '타운스케이퍼'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["3", "건설 막"], "chips": ["Unity 6", "C#", "URP 3D", "마을 꾸미기"], "gal": ["img/ga/18-2.jpg", "img/ga/18-1.jpg", "img/ga/18-3.jpg", "img/ga/18-4.jpg", "img/ga/18-0.jpg"], "mets": [["3", "건설 막"], ["자동", "블록 모양"], ["낮→밤", "하루"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["이웃 블록을 보고 벽 · 창 · 문 · 박공 지붕 · 아치 · 다리를 자동으로 결정", "아침에서 노을, 밤까지 하루가 흐르고 창과 가로등이 하나씩 켜짐", "틸트 시프트 연출과 밤바다 불꽃놀이"], "orig": "타운스케이퍼"},
+ {"id": "g17", "n": "GA-17", "cat": "arcade", "t": "Hollow Deeps", "en": "메트로배니아 · 2.5D", "eng": "UNITY 6000.6", "img": "img/ga/17-3.jpg", "hero": "img/ga/17-3.jpg", "d": "어두운 동굴을 달리고 베고 대시하며 '이끼 수문장'까지 내려가는 2.5D 액션 플랫포머.", "goal": "원작 '할로우 나이트'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["2.5D", "렌더"], "chips": ["Unity 6", "C#", "URP 3D", "메트로배니아"], "gal": ["img/ga/17-3.jpg", "img/ga/17-4.jpg", "img/ga/17-2.jpg", "img/ga/17-1.jpg", "img/ga/17-0.jpg"], "mets": [["2.5D", "렌더"], ["33", "회복에 드는 영혼"], ["1", "보스"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["못 베기 · 위아래 베기 포고 · 대시 · 영혼으로 회복 · 벤치 휴식", "패럴랙스 · 실루엣 · 안개 · 빛줄기로 깊이가 있는 동굴", "히트 스톱 · 화면 흔들림 · 색수차 타격감"], "orig": "할로우 나이트"},
+ {"id": "g01", "n": "GA-01", "cat": "arcade", "t": "Survivor Knight", "en": "서바이버 액션 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/01-1.jpg", "hero": "img/ga/01-1.jpg", "d": "몰려드는 적을 자동 공격으로 버티며 영혼을 모아 축복을 고르는 다크 판타지 서바이버. 2분을 버티면 보스 '이클립스 킹'이 나옵니다.", "goal": "원작 '뱀파이어 서바이버즈'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["2분", "생존 후 보스전"], "chips": ["Unity 6", "C#", "URP 2D", "서바이버 액션"], "gal": ["img/ga/01-1.jpg", "img/ga/01-2.jpg", "img/ga/01-3.jpg", "img/ga/01-4.jpg", "img/ga/01-0.jpg"], "mets": [["2분", "생존 후 보스전"], ["3갈래", "축복 선택"], ["0", "외부 에셋"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["점점 거세지는 적 무리를 피하며 경험치를 모으고, 힘 · 속도 · 자석 축복 중 하나를 고르는 반복 구조", "그림과 소리를 모두 프로젝트 안에서 생성 (외부 그림 · 패키지 · 폰트 · 소리 없음)", "URP 2D 네온 룩: 절제된 블룸 · ACES · 대비 · 비네트 전용 후처리"], "orig": "뱀파이어 서바이버즈"},
+ {"id": "g06", "n": "GA-06", "cat": "arcade", "t": "Spire Deck", "en": "덱빌딩 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/06-3.jpg", "hero": "img/ga/06-3.jpg", "d": "매 턴 에너지 3, 카드 5장으로 적의 의도를 읽고 싸우는 로그라이크 덱빌딩.", "goal": "원작 '슬레이 더 스파이어'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["11", "카드"], "chips": ["Unity 6", "C#", "URP 2D", "덱빌딩"], "gal": ["img/ga/06-3.jpg", "img/ga/06-4.jpg", "img/ga/06-1.jpg", "img/ga/06-0.jpg", "img/ga/06-2.jpg"], "mets": [["11", "카드"], ["3 · 5", "에너지 · 드로우"], ["1", "보스"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["카드를 끌어 적에게 놓는 곡선 조준선과 부채꼴 손패", "갈림길 지도와 3장 중 1장을 고르는 카드 보상", "보스 등장 · 큰 공격 예고 · 처치 때 카메라 연출, 자동 플레이 AI"], "orig": "슬레이 더 스파이어"},
+ {"id": "g05", "n": "GA-05", "cat": "arcade", "t": "Melon Merge", "en": "머지 퍼즐 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/05-4.jpg", "hero": "img/ga/05-4.jpg", "d": "같은 과일 두 개가 닿으면 한 단계 큰 과일이 되는 물리 머지 퍼즐. 11단계를 거쳐 수박을 만들면 승리합니다.", "goal": "원작 '수박 게임'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["11", "과일 단계"], "chips": ["Unity 6", "C#", "URP 2D", "머지 퍼즐"], "gal": ["img/ga/05-4.jpg", "img/ga/05-3.jpg", "img/ga/05-2.jpg", "img/ga/05-1.jpg", "img/ga/05-0.jpg"], "mets": [["11", "과일 단계"], ["3초", "선 위 패배 판정"], ["2D", "물리 퍼즐"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["도달한 단계를 밝혀 주는 11단계 진화 링", "연쇄 합치기 카운터 · 피버 · 행운 드롭", "합칠 때 과일 색 즙이 튀는 타격감, 위험할 때 경고 표시"], "orig": "수박 게임"},
+ {"id": "g03", "n": "GA-03", "cat": "arcade", "t": "Summit Dash", "en": "플랫포머 · 2D", "eng": "UNITY 6000.6", "img": "img/ga/03-1.jpg", "hero": "img/ga/03-1.jpg", "d": "한 화면짜리 방을 대시와 벽 오르기로 넘어 정상까지 오르는 정밀 플랫포머. 뒤쫓는 그림자, 지퍼 블록, 스프링이 나옵니다.", "goal": "원작 '셀레스트'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["8", "그림 교체 슬롯"], "chips": ["Unity 6", "C#", "URP 2D", "플랫포머"], "gal": ["img/ga/03-1.jpg", "img/ga/03-4.jpg", "img/ga/03-2.jpg", "img/ga/03-3.jpg", "img/ga/03-0.jpg"], "mets": [["8", "그림 교체 슬롯"], ["2D", "픽셀 룩"], ["1", "정상 깃발"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["대시 색이 머리카락 색으로 드러나는 캐릭터 연출", "캐릭터 · 소품 그림을 교체 슬롯 8개로 분리하고 메뉴 한 번으로 다시 가져오기", "바위 타일 · 위험물 · 이펙트는 코드로 생성"], "orig": "셀레스트"},
+ {"id": "g16", "n": "GA-16", "cat": "arcade", "t": "Cold Hallway", "en": "1인칭 호러 · 3D", "eng": "UNITY 6000.6", "img": "img/ga/16-2.jpg", "hero": "img/ga/16-2.jpg", "d": "ㄱ자 복도를 돌 때마다 무언가 달라지는 1인칭 호러 루프. 다섯 번째 루프 끝에 현관이 열리면 탈출합니다.", "goal": "원작 'P.T.'의 핵심 재미를 짧은 한 판 안에 플레이할 수 있게 다시 만들었습니다.", "m": ["5", "루프"], "chips": ["Unity 6", "C#", "URP 3D", "1인칭 호러"], "gal": ["img/ga/16-2.jpg", "img/ga/16-0.jpg", "img/ga/16-1.jpg", "img/ga/16-3.jpg"], "mets": [["5", "루프"], ["1", "복도"], ["0", "유혈 표현"]], "role": "게임플레이 프로그래밍 · 연출 · 아트 연결 · 빌드", "hi": ["루프마다 라디오 · 초상화 · 붉은 조명 · 손전등만 남는 어둠으로 변화", "그 루프의 사건이 끝나야 열리는 문으로 진행을 제어", "잔인함 없이 분위기로 무서운 연출, 소리와 이펙트는 모두 코드"], "orig": "P.T."},
+ {"id": "es", "n": "ES-01", "cat": "engine", "hidden": 1, "t": "이에스 엔진 (ES Engine)", "en": "AI-Controlled Engine · Rust · Bevy 0.20", "eng": "ES ENGINE", "img": "img/es/model-high.jpg", "hero": "img/es/model-high.jpg", "d": "말로 지시하고 켜진 게임에서 바로 확인하는 1인 개발용 엔진 연구. Bevy 0.20 위에 AI 조종과 재료 공방 직결, AI 플레이 테스터를 얹었습니다.", "goal": "기존 엔진에 없는 두 가지, 켜진 게임에 재료를 바로 넣는 공방 직결과 스스로 레벨을 검사하는 AI 플레이 테스터를 검증합니다.", "m": ["52", "AI TOOLS"], "chips": ["Rust", "Bevy 0.20", "BRP", "MCP"], "gal": ["img/es/model-high.jpg", "img/es/site.jpg", "img/es/art-before.jpg", "img/es/art-after.jpg", "img/es/jump-impossible.jpg", "img/es/maze-factory.jpg", "img/es/model-orig.jpg", "img/es/web-jump.jpg", "img/es/win-maze.jpg", "img/es/autorig.jpg", "img/es/tile-maze.jpg", "img/es/tile-goal.jpg"], "mets": [["52", "AI 조종 도구"], ["2", "내보낸 게임"], ["257", "FPS · 3.7만 삼각형"]], "role": "연구 방향 · AI 조종 연결 · 공방 직결 · 자동 테스터와 레벨 공장 설계", "hi": ["AI가 켜진 게임의 화면을 찍고, 이름 붙은 값을 읽고 바꾸고, 키를 누르는 원격 조종 (BRP + bevy_brp_mcp)", "레벨을 글 파일로 두고, 길을 계산해 직접 플레이하는 테스터가 깰 수 없는 레벨까지 잡아냄", "난이도별 미로를 만들고 검사해 통과한 것만 남기는 AI 레벨 공장", "미로 · 점프 두 게임을 Windows 실행 파일과 브라우저(Wasm)로 내보냄"]}
 ];
 
-const LOG=[
- ["2026-11-21","un","Unity 6000.6.7f1 · Win64","데스크톱 동반자","투명 데스크톱 창 · 해시 검증 배포","3 SKINS","companion"],
- ["2026-11-13","un","Unity 6000.6.7f1 · Android","하루 배달합니다","세로 모바일 · 카페 창업 성장","6 STAGES","haru"],
- ["2026-11-02","un","Unity 6000.6 · URP","UI Effects Playground","Shader Graph · HLSL · DOTween","40 SCENES","uifx"],
- ["2026-10-29","un","Unity 6000.6.4f1","GenreArcade","장르 모작 프레임워크 · Windows 빌드","18 GAMES","genre"],
- ["2026-10-29","hd","Unity 6000.6 · HDRP 17.6","HDRP Study","시네마틱 연출 · Cinemachine · Timeline · Recorder","CINEMATIC",null],
- ["2026-10-28","ue","Unreal Engine 5.8 · C++","Unreal AI Glossary","Lumen · Nanite · Niagara · GAS · PCG","187 LEVELS","unreal"],
- ["2026-10-28","un","Unity 6000.6.4f1 · URP 17.6","Unity AI Glossary","VFX Graph · Cinemachine · AI Navigation","182 SCENES","unity"],
- ["2026-10-28","un","Unity · URP","SemiReal Ink Character Shader","세미리얼 + 먹 아웃라인 · 피부 SSS · 재질 판별","SHADER",null],
- ["2026-10-07","un","Unity 6000.6.0f1","Shader StartUp","ShaderLab · Surface Shader","13 SCENES","shader"],
- ["2026-10-06","un","Unity 6.3 · URP","Cyberpunk BG Template","사이버펑크 배경 제작 템플릿","TEMPLATE",null]
-];
-
-const ENG=[
- {t:"UNITY 6",n:9,u:"PROJECTS",p:"6000.6.x · URP · HDRP · Android · Win64. 게임, 엔진 예제, 셰이더, 데스크톱 앱.",c:"var(--cyan)",w:92},
- {t:"UNREAL 5.8",n:1,u:"PROJECT",p:"C++ · 187 레벨 · 에셋 코드 생성. Lumen · Nanite · Niagara · GAS · PCG.",c:"var(--amber)",w:40},
- {t:"LANGUAGES",n:4,u:"",p:"C# · C++ · HLSL/ShaderLab · Python(빌드 · 캡처 자동화)",c:"var(--teal)",w:60}
-];
+const ESLOG=[["2026-11-24", "ES-LOG 01", "AI가 조종하는 엔진", "Bevy 0.20 위에 원격 통로(BRP)와 AI 연결 부품을 얹어, AI가 켜진 게임의 화면을 찍고 값을 바꾸고 키를 누릅니다. 도구 52개.", "img/es/site.jpg", 1], ["2026-11-26", "ES-LOG 02", "재료 공방 직결", "게임을 켜 둔 채 공방 그림으로 캐릭터 파일을 바꾸면 1초 안에 화면에 반영됩니다.", "img/es/art-after.jpg", 3], ["2026-11-27", "ES-LOG 03", "AI 플레이 테스터", "레벨을 글 파일로 두고, 길을 스스로 계산해 키를 누르는 테스터가 보고서를 씁니다. 깰 수 없는 레벨도 잡아냅니다.", "img/es/jump-impossible.jpg", 4], ["2026-11-27", "ES-LOG 04", "AI 레벨 공장", "난이도별로 미로를 만들고 길 계산으로 검사해, 깰 수 있는 것만 남긴 뒤 실제로 플레이해 묶음 보고서를 씁니다.", "img/es/maze-factory.jpg", 5], ["2026-11-27", "ES-LOG 05", "3D 생성 모델 올리기", "로컬에서 생성한 3D 모델을 추가 부품 없이 불러왔습니다. 게임용 3.7만 삼각형 모델이 basic 약 257 FPS, high 약 200 FPS.", "img/es/model-high.jpg", 0], ["2026-11-27", "ES-LOG 06", "Windows · 웹 내보내기", "미로 · 점프 두 게임을 Windows 실행 파일과 브라우저(Wasm)로 내보내고, 조작감을 10회씩 재서 개발 빌드와 같은 범위인지 확인했습니다.", "img/es/web-jump.jpg", 7], ["2026-11-28", "ES-LOG 07", "값 저장 · 되돌리기 · 도구 시험", "이름 붙은 값을 저장하고 최대 64묶음까지 되돌립니다. 물리 · 인스펙터 · 타일맵 · 이펙트 · 오디오 · 입력 오픈소스 6종을 시험했습니다.", "img/es/autorig.jpg", 9], ["2026-11-30", "ES-LOG 08", "타일맵 + 이펙트", "미로를 타일맵으로 다시 그리고, 웹(WebGL2)에서도 도는 자체 스프라이트 이펙트를 두 게임에 넣었습니다.", "img/es/tile-goal.jpg", 11]];
 
 const CAPS=[
  ["arcade","GAMEPLAY","Unity C# 2D · 3D · 모바일, 장르별 핵심 루프 구현, 풀링 · 이벤트 기반 구조"],
- ["cube","ENGINE","Unreal 5 C++, GAS · StateTree · Niagara · PCG, 에디터 빌더와 커맨드렛"],
+ ["cube","ENGINE","Unreal 5 C++ · Rust/Bevy(이에스 엔진), GAS · Niagara · PCG, AI 원격 조종과 자동 테스트"],
  ["spark","TECH ART","HLSL · Shader Graph · URP/HDRP, UI 셰이더, VFX · 포스트 프로세싱"],
  ["robot","PIPELINE","AI 활용 제작, 씬 · 에셋 · 스크린샷 자동 생성, 배치 빌드 · 검증"],
  ["monitor","PLATFORM","Windows · Android 빌드, 투명 창 데스크톱 앱, 세로 모바일 UI"]
@@ -505,7 +474,7 @@ const CAPS=[
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 /* hero rotator */
-const HERO=["genre","unreal","haru","unity","uifx"].map(id=>W.find(w=>w.id===id));
+const HERO=["g14","unreal","g07","sr","haru","g11"].map(id=>W.find(w=>w.id===id));
 const hin=$("#heroIn");
 hin.insertAdjacentHTML("afterbegin",HERO.map((w,i)=>`<div class="sl${i?"":" on"}" style="background-image:url('${w.hero}')"></div>`).join(""));
 $("#heroPips").innerHTML=HERO.map((w,i)=>`<button class="${i?"":"on"}" aria-label="${esc(w.t)}"></button>`).join("");
@@ -522,39 +491,39 @@ $("#heroScreen").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault
 hero(0);
 
 /* filters + grid */
-const cats=["all",...Object.keys(CAT).filter(k=>W.some(w=>w.cat===k))];
+const VW=W.filter(w=>!w.hidden);
+const cats=["all",...Object.keys(CAT).filter(k=>VW.some(w=>w.cat===k))];
 let cur="all";
-$("#filters").innerHTML=cats.map(k=>`<button role="tab" data-k="${k}" aria-selected="${k==="all"}" tabindex="${k==="all"?0:-1}" class="${k==="all"?"on":""}">${k==="all"?"ALL":CAT[k]}<b>${k==="all"?W.length:W.filter(w=>w.cat===k).length}</b></button>`).join("");
+$("#filters").innerHTML=cats.map(k=>`<button role="tab" data-k="${k}" aria-selected="${k==="all"}" tabindex="${k==="all"?0:-1}" class="${k==="all"?"on":""}">${k==="all"?"ALL":CAT[k]}<b>${k==="all"?VW.length:VW.filter(w=>w.cat===k).length}</b></button>`).join("");
 function pick(b){cur=b.dataset.k;$("#filters").querySelectorAll("button").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1});grid()}
 $("#filters").onclick=e=>{const b=e.target.closest("button");if(b)pick(b)};
 $("#filters").onkeydown=e=>{const bs=[...$("#filters").querySelectorAll("button")],i=bs.indexOf(document.activeElement);if(i<0)return;let n=null;if(e.key==="ArrowRight")n=(i+1)%bs.length;if(e.key==="ArrowLeft")n=(i-1+bs.length)%bs.length;if(e.key==="Home")n=0;if(e.key==="End")n=bs.length-1;if(n===null)return;e.preventDefault();bs[n].focus();pick(bs[n])};
-function grid(){const L=W.filter(w=>cur==="all"||w.cat===cur);
+function grid(){const L=VW.filter(w=>cur==="all"||w.cat===cur);
   $("#grid").innerHTML=L.map(w=>`<article class="card${w.big&&cur==="all"?" big":""}" data-id="${w.id}" tabindex="0" role="button" aria-label="${esc(w.t)} 자세히 보기"><div class="in">
     <div class="th"><div style="background-image:url('${w.img}')"></div><span class="tagbox">${CAT[w.cat]}</span><span class="num">${w.n}</span></div>
-    <div class="bd"><span class="en">${esc(w.en)}</span><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p>
+    <div class="bd"><span class="en">${esc(w.en)}</span><h3>${esc(w.t)}</h3>${w.orig?`<span class="orig">원작 · ${esc(w.orig)}</span>`:""}<p>${esc(w.d)}</p>
     <div class="ft"><div class="chips">${w.chips.map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="metric"><b>${w.m[0]}</b><span>${w.m[1]}</span></div></div></div></div></article>`).join("");}
 grid();
 $("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openCase(c.dataset.id)});
 const act=e=>e.key==="Enter"||e.key===" ";
 $("#grid").addEventListener("keydown",e=>{const c=e.target.closest(".card");if(c&&act(e)){e.preventDefault();openCase(c.dataset.id)}});
 
-/* engine log */
-$("#engs").innerHTML=ENG.map(e=>`<div class="ecard"><div class="in"><div class="row"><h4>${e.t}</h4><span class="n">${e.n}<small>${e.u}</small></span></div><p>${e.p}</p><div class="meter"><i style="width:${e.w}%;background:${e.c}"></i></div></div></div>`).join("");
-$("#logRows").innerHTML=LOG.map(([d,k,e,p,s,r,id])=>`<tr${id?` data-id="${id}" tabindex="0" role="button" aria-label="${esc(p)} 자세히 보기"`:""}><td class="d">${d}</td><td class="e ${k}">${esc(e)}</td><td class="p"><b>${esc(p)}</b><span>${esc(s)}</span></td><td class="r hide-s">${r}</td></tr>`).join("");
-$("#logRows").addEventListener("click",e=>{const r=e.target.closest("tr[data-id]");if(r)openCase(r.dataset.id)});
-$("#logRows").addEventListener("keydown",e=>{const r=e.target.closest("tr[data-id]");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openCase(r.dataset.id)}});
+/* es engine */
+$("#esLog").innerHTML=ESLOG.map(([d,c,t,p,img,gi])=>`<button class="esc" data-g="${gi}" aria-label="${esc(t)} 화면 보기"><span class="th" style="background-image:url('${img}')"></span><span class="bd"><span class="cs">${c} · ${d}</span><b>${esc(t)}</b><span class="p">${esc(p)}</span></span></button>`).join("");
+$("#esLog").addEventListener("click",e=>{const b=e.target.closest(".esc");if(b)openCase("es",+b.dataset.g)});
+$("#esMain").onclick=()=>openCase("es",0);
 
 /* gallery */
-const GAL=[["ga-14","genre","b"],["unreal-0501","unreal",""],["haru-title","haru","t"],["0522_VFXGraph","unity",""],["ga-09","genre",""],["ui-cover","uifx",""],["unreal-1007","unreal","b"],["comp-break","companion",""],["ga-12","genre",""],["haru-cafe","haru","t"],["unity-0501_ParticleSystem","unity",""],["ga-04","genre",""],["unreal-0211","unreal",""],["ga-15","genre",""],["ui-dissolve","uifx",""],["shader-cover","shader",""],["ga-08","genre",""],["unreal-1012","unreal",""],["ga-13","genre",""],["unreal-0518","unreal",""],["1013_GPUInstancing","unity",""],["ga-02","genre",""]];
-$("#wall").innerHTML=GAL.map(([f,id,c])=>{const w=W.find(x=>x.id===id);return `<button class="gi ${c}" data-id="${id}" style="background-image:url('img/${f}.jpg')" aria-label="${esc(w.t)} 화면 자세히 보기"><span>${w.n} · ${esc(w.t)}</span></button>`}).join("");
-$("#wall").addEventListener("click",e=>{const b=e.target.closest(".gi");if(b)openCase(b.dataset.id)});
+const GAL=[["ga/14-1", "g14", "b"], ["unreal-0501", "unreal", ""], ["haru-title", "haru", "t"], ["sr-face_wipe", "sr", ""], ["ga/09-0", "g09", ""], ["ga/07-3", "g07", ""], ["ga/11-3", "g11", "b"], ["comp-alert", "companion", ""], ["ga/12-2", "g12", ""], ["haru-cafe", "haru", "t"], ["0522_VFXGraph", "unity", ""], ["ga/04-1", "g04", ""], ["ga/18-2", "g18", ""], ["ga/15-3", "g15", ""], ["ui-cover", "uifx", ""], ["sr-gold_embroidery_wipe", "sr", ""], ["ga/08-0", "g08", ""], ["unreal-1007", "unreal", ""], ["ga/13-0", "g13", ""], ["ga/02-4", "g02", ""], ["ga/17-3", "g17", ""], ["ga/10-3", "g10", ""], ["unreal-0211", "unreal", ""], ["ga/06-3", "g06", ""]];
+$("#wall").innerHTML=GAL.map(([f,id,c])=>{const w=W.find(x=>x.id===id);return `<button class="gi ${c}" data-id="${id}" data-f="${f}" style="background-image:url('img/${f}.jpg')" aria-label="${esc(w.t)} 화면 자세히 보기"><span>${w.n} · ${esc(w.t)}</span></button>`}).join("");
+$("#wall").addEventListener("click",e=>{const b=e.target.closest(".gi");if(b){const w=W.find(x=>x.id===b.dataset.id);openCase(b.dataset.id,Math.max(0,w.gal.indexOf("img/"+b.dataset.f+".jpg")))}});
 
 /* profile caps */
 $("#caps").innerHTML=CAPS.map(([i,t,d])=>`<div class="cap">${icon(i)}<b>${t}</b><span>${d}</span></div>`).join("");
 
 /* case study */
 let gi=0,gw=null,back=null;
-function openCase(id){const w=W.find(x=>x.id===id);if(!w)return;gw=w;gi=0;back=document.activeElement;
+function openCase(id,start){const w=W.find(x=>x.id===id);if(!w)return;gw=w;gi=start||0;back=document.activeElement;
   $("#case").innerHTML=`<div class="ch"><span class="cs am">${w.n} // ${CAT[w.cat]} // ${esc(w.eng)}</span><button class="x" aria-label="닫기">×</button></div>
   <div class="cb">
     <div><div class="viewer"><img id="vImg" alt=""><button class="nav l" aria-label="이전 이미지">‹</button><button class="nav r" aria-label="다음 이미지">›</button><span class="cnt" id="vCnt"></span></div>
@@ -562,7 +531,7 @@ function openCase(id){const w=W.find(x=>x.id===id);if(!w)return;gw=w;gi=0;back=d
       ${w.titles?`<div class="blk" style="margin-top:20px"><span class="cs">TITLES // 18</span><div class="titles">${w.titles.map((t,i)=>`<span><i>${String(i+1).padStart(2,"0")}</i>${esc(t[0])} · ${esc(t[1])}</span>`).join("")}</div></div>`:""}
     </div>
     <div class="info">
-      <span class="en">${esc(w.en)}</span><h2 id="caseTitle">${esc(w.t)}</h2>
+      <span class="en">${esc(w.en)}</span><h2 id="caseTitle">${esc(w.t)}</h2>${w.orig?`<span class="orig" style="color:var(--cyan);font-size:14px">원작 · ${esc(w.orig)}</span>`:""}
       <p class="sum">${esc(w.d)}</p>
       <div class="mets">${w.mets.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("")}</div>
       ${w.goal?`<div class="blk"><span class="cs">GOAL</span><p class="role">${esc(w.goal)}</p></div>`:""}
@@ -572,7 +541,7 @@ function openCase(id){const w=W.find(x=>x.id===id);if(!w)return;gw=w;gi=0;back=d
       ${w.link?`<a class="gh" href="${w.link}" data-close>과정 구성 보기 ›</a>`:`<div class="access">${icon("lock")}<span><b>PRIVATE BUILD</b> · 소스와 빌드는 비공개입니다. 시연은 요청 시 진행합니다.</span></div>`}
     </div>
   </div>`;
-  show(0);
+  show(gi);
   $("#modal").classList.add("on");$("#modal").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("#case .x").focus();}
 function show(i){const g=gw.gal;gi=(i+g.length)%g.length;$("#vImg").src=g[gi];$("#vImg").alt=`${gw.t} 화면 ${gi+1}`;$("#vCnt").textContent=`${String(gi+1).padStart(2,"0")} / ${String(g.length).padStart(2,"0")}`;
   document.querySelectorAll(".thumbs button").forEach((b,j)=>b.classList.toggle("on",j===gi));}
